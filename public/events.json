@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-26T11:51:31.200256Z",
-  "total_events": 1292,
+  "generated_at": "2026-11-27T11:42:32.826294Z",
+  "total_events": 1293,
   "total_libraries": 62,
   "events": [
     {
@@ -38,309 +38,6 @@
       "state": "Ohio",
       "state_full": "Ohio",
       "city": "Harrison"
-    },
-    {
-      "id": "6a83662cb2047800299385d7",
-      "title": "Books & Company",
-      "library": "Halifax Public Libraries",
-      "library_slug": "halifax",
-      "description": "Storytime is for grown-ups, too!Join us to listen to a good book being read aloud, and a chance to discuss the book and engage in conversation. Bring your knitting if you like, enjoy a cup of tea, relax, and listen to a story read aloud for an hour or so. Then, we'll open the floor to a discussion about the book, for anyone willing to participate. Each session will feature a different book, so there might be an old favourite or something new.",
-      "link": "https://halifax.bibliocommons.com/events/6a83662cb2047800299385d7",
-      "image": "http://halifax.bibliocommons.com/events/uploads/images/full/809172b4a797fb0bf480e9ab93270e74/Biblio-Events-V2-760x230-Hobbies&Interests.jpg",
-      "start_date": "2026-11-26T18:30:00+00:00",
-      "end_date": "2026-11-26T19:30:00+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "Musquodoboit Harbour Public Library",
-        "street": "Trunk 7",
-        "number": "7900",
-        "city": "Musquodoboit Harbour",
-        "state": "NS",
-        "zip": "B0J 2L0",
-        "details": ""
-      },
-      "registration": {
-        "required": false,
-        "full": false,
-        "capacity": "",
-        "registered": ""
-      },
-      "categories": [
-        "Hobbies & Interests",
-        "Socials & Clubs",
-        "Adults",
-        "English"
-      ],
-      "book": null,
-      "state": "NS",
-      "state_full": "Nova Scotia",
-      "city": "Musquodoboit Harbour"
-    },
-    {
-      "id": "693f66c276261f28005f29be",
-      "title": "Scrabble Club",
-      "library": "Christchurch City Libraries NgÄ Kete WÄnanga o Åtautahi",
-      "library_slug": "christchurch",
-      "description": "Come along to our Scrabble club every Friday at 10am -12 midday. No obligation, just come along when you can and join our friendly group. All materials are supplied. Free no bookings required.",
-      "link": "https://christchurch.bibliocommons.com/events/693f66c276261f28005f29be",
-      "image": "http://christchurch.bibliocommons.com/events/uploads/images/full/d5ce1ad9d0ab52d775d26e2aa9832d27/scrabble.jpg",
-      "start_date": "2026-11-26T21:00:00+00:00",
-      "end_date": "2026-11-26T23:00:00+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "Linwood Library",
-        "street": "1st Floor Eastgate Shopping Centre, Buckleys Road",
-        "number": "",
-        "city": "Linwood",
-        "state": "Christchurch",
-        "zip": "8062",
-        "details": ""
-      },
-      "registration": {
-        "required": false,
-        "full": false,
-        "capacity": "",
-        "registered": ""
-      },
-      "categories": [
-        "Game Together",
-        "Adults (ages 18+)",
-        "Older adults (ages 60+)",
-        "English"
-      ],
-      "book": null,
-      "state": "Christchurch",
-      "state_full": "Christchurch",
-      "city": "Linwood"
-    },
-    {
-      "id": "6a636d724523092f003244e7",
-      "title": "ABC Book Club",
-      "library": "SDG Library",
-      "library_slug": "sdglibrary",
-      "description": "Come and meet fellow book lovers and participate in a lively discussion of popular books! Monthly books are listed below. If you need a copy of the book, please speak to Branch staff before the meeting. September: There There by Tommy Orange October: SDG READS 2026 - She Didn't See It Coming by Shari Lapena November: The Spirit of Scatarie by Lesley Crewe",
-      "link": "https://sdglibrary.bibliocommons.com/events/6a636d724523092f003244e7",
-      "image": "http://sdglibrary.bibliocommons.com/events/uploads/images/full/99aeded991cd8030fdef75189cc720bc/4.png",
-      "start_date": "2026-11-26T21:15:00+00:00",
-      "end_date": "2026-11-26T23:30:00+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "Avonmore Branch",
-        "street": "Fairview Dr",
-        "number": "16299",
-        "city": "Avonmore",
-        "state": "ON",
-        "zip": "K0C 1C0",
-        "details": ""
-      },
-      "registration": {
-        "required": true,
-        "full": false,
-        "capacity": "11",
-        "registered": "0"
-      },
-      "categories": [
-        "Book Clubs",
-        "Adults",
-        "Seniors",
-        "English"
-      ],
-      "book": null,
-      "state": "ON",
-      "state_full": "Ontario",
-      "city": "Avonmore"
-    },
-    {
-      "id": "6a622f980ed7b4521ed6f101",
-      "title": "Book Club: Cairnview",
-      "library": "SDG Library",
-      "library_slug": "sdglibrary",
-      "description": "Meet fellow book lovers and participate in a lively discussion of popular books! All are welcome. September: The Lost Bookshop by Evie Woods October: TBA November: The Four Winds by Kristin Hannah",
-      "link": "https://sdglibrary.bibliocommons.com/events/6a622f980ed7b4521ed6f101",
-      "image": "http://sdglibrary.bibliocommons.com/events/uploads/images/full/99aeded991cd8030fdef75189cc720bc/4.png",
-      "start_date": "2026-11-26T23:30:00+00:00",
-      "end_date": "2026-11-27T01:00:00+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "Lancaster Branch",
-        "street": "Military Road",
-        "number": "195",
-        "city": "Lancaster",
-        "state": "Ontario",
-        "zip": "K0C 1N0",
-        "details": ""
-      },
-      "registration": {
-        "required": true,
-        "full": false,
-        "capacity": "12",
-        "registered": "1"
-      },
-      "categories": [
-        "Book Clubs",
-        "Adults",
-        "Seniors",
-        "English"
-      ],
-      "book": null,
-      "state": "Ontario",
-      "state_full": "Ontario",
-      "city": "Lancaster"
-    },
-    {
-      "id": "6ac42532e06996003a818dd2",
-      "title": "Book Clubs of EPL: Bring Your Own! Thrillers and Suspense",
-      "library": "Edmonton Public Library",
-      "library_slug": "epl",
-      "description": "Love reading? Love to talk about books you've read? Come join us for lively discussions on all types of fiction and non-fiction. We'll feature different titles and authors each month. Come and share your impressions, thoughts and interpretations of a book you have read and hear about all the books everyone else has read too. THEME: Thrillers and Suspense",
-      "link": "https://epl.bibliocommons.com/events/6ac42532e06996003a818dd2",
-      "image": "http://epl.bibliocommons.com/events/uploads/images/full/95cd1a49f5f18d94290bfa673ac63ed1/2020-10-29%2021_31_44-BookClubs_Relaunch_PROOFS_OCT2020_V2.pdf%20-%20Adobe%20Acrobat%20Reader%20DC.png",
-      "start_date": "2026-11-27T01:00:00+00:00",
-      "end_date": "2026-11-27T02:00:00+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "Riverbend",
-        "street": "Riverbend Square, Rabbit Hill Road and Terwillegar Drive",
-        "number": "460",
-        "city": "Edmonton",
-        "state": "AB",
-        "zip": "T6R 2X2",
-        "details": ""
-      },
-      "registration": {
-        "required": true,
-        "full": false,
-        "capacity": "15",
-        "registered": "4"
-      },
-      "categories": [
-        "Book Clubs",
-        "Adult",
-        "English"
-      ],
-      "book": null,
-      "state": "AB",
-      "state_full": "Alberta",
-      "city": "Edmonton"
-    },
-    {
-      "id": "6ab1834f65abe8002a7b04b2",
-      "title": "Book Clubs of EPL: Remarkably Bright Creatures",
-      "library": "Edmonton Public Library",
-      "library_slug": "epl",
-      "description": "Love reading? Love to talk about books you've read? Join our book club for spirited discussions on a wide range of fiction and non-fiction. Each month we'll tackle a new title. Whether you loved it, loathed it, or left it unfinished, we want to hear your take. Come share your impressions and connect with fellow readers! This week we will be reading Remarkably Bright Creatures by Shelby Van Pelt.",
-      "link": "https://epl.bibliocommons.com/events/6ab1834f65abe8002a7b04b2",
-      "image": "http://epl.bibliocommons.com/events/uploads/images/full/95cd1a49f5f18d94290bfa673ac63ed1/2020-10-29%2021_31_44-BookClubs_Relaunch_PROOFS_OCT2020_V2.pdf%20-%20Adobe%20Acrobat%20Reader%20DC.png",
-      "start_date": "2026-11-27T01:00:00+00:00",
-      "end_date": "2026-11-27T02:00:00+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "Calder",
-        "street": "131 Avenue NW",
-        "number": "12710",
-        "city": "Edmonton",
-        "state": "AB",
-        "zip": "T5L 2Z6",
-        "details": ""
-      },
-      "registration": {
-        "required": true,
-        "full": false,
-        "capacity": "15",
-        "registered": "6"
-      },
-      "categories": [
-        "Book Clubs",
-        "Adult",
-        "English"
-      ],
-      "book": {
-        "title": "Remarkably Bright Creatures by Shelby Van Pelt"
-      },
-      "state": "AB",
-      "state_full": "Alberta",
-      "city": "Edmonton"
-    },
-    {
-      "id": "6a8f615e29a7dd0d6746e986",
-      "title": "Shirley Minecraft Club - 8-13 years - Term 4 - Fully Booked",
-      "library": "Christchurch City Libraries NgÄ Kete WÄnanga o Åtautahi",
-      "library_slug": "christchurch",
-      "description": "Join us at Shirley Library to explore the creative world of Minecraft. Build a virtual world and navigate the ever-changing Minecraft landscape with fellow gamers! No need to bring your own device, we use library iPads to take on the challenge of Minecraft Education Edition. Special information: To really enjoy this club, you will need a basic understanding of Minecraft. Term 4 2026 - You will be booked for the entire term. Fridays (weekly) 3:30pm to 4:30pm16, 23, 30 October6, 13, 20, 27 November4, 11, 18 December Ages: 8-13 years Cost: $FREEBookings required: Book Here! - From Thursday 03 September, 7pm",
-      "link": "https://christchurch.bibliocommons.com/events/6a8f615e29a7dd0d6746e986",
-      "image": "http://christchurch.bibliocommons.com/events/uploads/images/full/2433c4b70da683fc536dc085e4fdf50b/Minecraft-Club-AR.jpg",
-      "start_date": "2026-11-27T02:30:00+00:00",
-      "end_date": "2026-11-27T03:30:00+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "Shirley Library",
-        "street": "Marshland Road",
-        "number": "36",
-        "city": "Shirley",
-        "state": "Christchurch",
-        "zip": "8061",
-        "details": "36 Marshland Road\nShirley, Christchurch 8061"
-      },
-      "registration": {
-        "required": true,
-        "full": true,
-        "capacity": "10",
-        "registered": ""
-      },
-      "categories": [
-        "After School Bookable Programmes",
-        "Game Together",
-        "Technology",
-        "Kids (ages 5-12)",
-        "Teens (ages 12-18)",
-        "English"
-      ],
-      "book": null,
-      "state": "Christchurch",
-      "state_full": "Christchurch",
-      "city": "Shirley"
-    },
-    {
-      "id": "692e30d151da852800c460d3",
-      "title": "Te Kāhui Ōhua",
-      "library": "Christchurch City Libraries NgÄ Kete WÄnanga o Åtautahi",
-      "library_slug": "christchurch",
-      "description": "Nau mai haere mai ki Te Kāhui Ōhua! Te Kāhui Ōhua is a casual, monthly reading group that celebrates our Ngā Pounamu Māori Collection. Each month you’ll choose any book from the collection to read - Fiction or Non-Fiction, in English or Te Reo - and share your reads with the rest of the group. All are welcome, bring the whānau! Free! No registration or preparation required!",
-      "link": "https://christchurch.bibliocommons.com/events/692e30d151da852800c460d3",
-      "image": "http://christchurch.bibliocommons.com/events/uploads/images/full/35edc8d9b2dd4c210b9612cb2c1547d6/Bookclubweb.png",
-      "start_date": "2026-11-27T04:30:00+00:00",
-      "end_date": "2026-11-27T05:30:00+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "Tūranga",
-        "street": "Cathedral Square",
-        "number": "60",
-        "city": "Central Christchurch",
-        "state": "Christchurch",
-        "zip": "8011",
-        "details": "Ngā Pounamu Māori Collection | Waruwarutū, Tuakiri | Level 2"
-      },
-      "registration": {
-        "required": false,
-        "full": false,
-        "capacity": "",
-        "registered": ""
-      },
-      "categories": [
-        "Read Together: Book Clubs",
-        "Books and reading",
-        "Culture and language",
-        "Te Ao Māori",
-        "Adults (ages 18+)",
-        "New adults (ages 18-24)",
-        "Older adults (ages 60+)",
-        "English",
-        "Māori"
-      ],
-      "book": null,
-      "state": "Christchurch",
-      "state_full": "Christchurch",
-      "city": "Central Christchurch"
     },
     {
       "id": "6aa183dc8cf597003f924401",
@@ -438,9 +135,9 @@
       },
       "registration": {
         "required": true,
-        "full": true,
+        "full": false,
         "capacity": "15",
-        "registered": "15"
+        "registered": "14"
       },
       "categories": [
         "Book Clubs",
@@ -476,9 +173,9 @@
       },
       "registration": {
         "required": true,
-        "full": true,
+        "full": false,
         "capacity": "15",
-        "registered": "15"
+        "registered": "14"
       },
       "categories": [
         "Book Clubs",
@@ -2857,7 +2554,7 @@
       "library_slug": "rdpl",
       "description": "Program will take place online via Google Meets. Join library staff to discuss selected romance titles! Fall 2026 titles: September 28 - Funny You Should Ask by Elissa Sussman October 26 - The Blonde Identity by Ally Carter November 30 - The Game Changer by Lana Ferguson December 21 - Choose your own holiday romance Join the Happy Ever After Facebook group or email cbrown@rdpl.org for the meeting link. New members are always welcome!",
       "link": "https://rdpl.bibliocommons.com/events/6a679b5cf213992f00c7675d",
-      "image": "http://rdpl.bibliocommons.com/events/uploads/images/full/1beaffffb6580f39ee3453469eac3ca0/BiblioEventsHeaders-New2024(1780x890px)(6).png",
+      "image": "http://rdpl.bibliocommons.com/events/uploads/images/full/dbd0a75ca0c9425d29e63ae57325d00e/BiblioEventsHeaders-New2024(1780x890px)(9).png",
       "start_date": "2026-12-01T01:00:00+00:00",
       "end_date": "2026-12-01T02:00:00+00:00",
       "is_virtual": true,
@@ -3755,7 +3452,7 @@
         "required": true,
         "full": false,
         "capacity": "25",
-        "registered": "15"
+        "registered": "16"
       },
       "categories": [
         "Book Clubs",
@@ -5452,7 +5149,7 @@
       "library_slug": "rdpl",
       "description": "Across cultures and communities, death is frequently surrounded by silence and uncertainty. Many of us are taught to avoid conversations about loss, grief, and dying. We aim to change that, one book at a time, with hand-selected titles that will comfort, inspire and educate. This book club is for anyone interested in gathering to discuss books related to dying. Fall 2026 Titles:September 1 - Under the Whispering Door by TJ Klune October 6 - Every Note Played by Lisa Genova November 3 - Death Interrupted by Blair Bigham December 1 - How to Survive A Bear Attack by Claire Cameron",
       "link": "https://rdpl.bibliocommons.com/events/6a67b3429943bdf31ea1f6df",
-      "image": "http://rdpl.bibliocommons.com/events/uploads/images/full/1beaffffb6580f39ee3453469eac3ca0/BiblioEventsHeaders-New2024(1780x890px)(6).png",
+      "image": "http://rdpl.bibliocommons.com/events/uploads/images/full/dbd0a75ca0c9425d29e63ae57325d00e/BiblioEventsHeaders-New2024(1780x890px)(9).png",
       "start_date": "2026-12-02T00:30:00+00:00",
       "end_date": "2026-12-02T02:00:00+00:00",
       "is_virtual": false,
@@ -6078,7 +5775,7 @@
       "title": "Neurodivergent Book Club",
       "library": "Christchurch City Libraries NgÄ Kete WÄnanga o Åtautahi",
       "library_slug": "christchurch",
-      "description": "Come and join our book group for neurodivergent adults at Tūranga. However you identify with the neurodivergent label, you are welcome! This is a space to chat about the books and media you love, connect with like-minded people, and maybe find a new special interest. Each month features a broad theme, but there are no strict rules. Fiction, non-fiction, and other formats are welcome. It’s all about coming together and being our authentic selves. Friendly library staff will be on hand to help guide you and share their knowledge about library collections, resources, and programming. Our first theme for August is: Adaptations. This could mean the book version of your favourite movie, a re-imagining of another story, or translations from other languages or cultures.",
+      "description": "Come and join our book group for neurodivergent adults at Tūranga. However you identify with the neurodivergent label, you are welcome! This is a space to chat about the books and media you love, connect with like-minded people, and maybe find a new special interest. Each month features a broad theme, but there are no strict rules. Fiction, non-fiction, and other formats are welcome. It’s all about coming together and being our authentic selves. Friendly library staff will be on hand to help guide you and share their knowledge about library collections, resources, and programming. Our Theme for December is Special Interests. Bring along a book to share with the group, this could be a passing interest or lifelong commitment.",
       "link": "https://christchurch.bibliocommons.com/events/6a62ab6588e9bf280032ec86",
       "image": "http://christchurch.bibliocommons.com/events/uploads/images/full/eb9e448f300289fef6bd1f53c4d09221/Bookclub2.jpg",
       "start_date": "2026-12-02T05:00:00+00:00",
@@ -9260,7 +8957,7 @@
         "required": true,
         "full": false,
         "capacity": "15",
-        "registered": "0"
+        "registered": "9"
       },
       "categories": [
         "Books & Reading",
@@ -9524,6 +9221,43 @@
       "city": "Tucson"
     },
     {
+      "id": "693f66c276261f28005f29bf",
+      "title": "Scrabble Club",
+      "library": "Christchurch City Libraries NgÄ Kete WÄnanga o Åtautahi",
+      "library_slug": "christchurch",
+      "description": "Come along to our Scrabble club every Friday at 10am -12 midday. No obligation, just come along when you can and join our friendly group. All materials are supplied. Free no bookings required.",
+      "link": "https://christchurch.bibliocommons.com/events/693f66c276261f28005f29bf",
+      "image": "http://christchurch.bibliocommons.com/events/uploads/images/full/d5ce1ad9d0ab52d775d26e2aa9832d27/scrabble.jpg",
+      "start_date": "2026-12-03T21:00:00+00:00",
+      "end_date": "2026-12-03T23:00:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Linwood Library",
+        "street": "1st Floor Eastgate Shopping Centre, Buckleys Road",
+        "number": "",
+        "city": "Linwood",
+        "state": "Christchurch",
+        "zip": "8062",
+        "details": ""
+      },
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "",
+        "registered": ""
+      },
+      "categories": [
+        "Game Together",
+        "Adults (ages 18+)",
+        "Older adults (ages 60+)",
+        "English"
+      ],
+      "book": null,
+      "state": "Christchurch",
+      "state_full": "Christchurch",
+      "city": "Linwood"
+    },
+    {
       "id": "69c7f6379057005337d0ef19",
       "title": "Teen Geek Club",
       "library": "Charlotte Mecklenburg Library",
@@ -9640,6 +9374,44 @@
       "state": "GA",
       "state_full": "Georgia",
       "city": "Atlanta"
+    },
+    {
+      "id": "692e0cf8a2f9562900e6cb14",
+      "title": "Fendalton Library Book Club",
+      "library": "Christchurch City Libraries NgÄ Kete WÄnanga o Åtautahi",
+      "library_slug": "christchurch",
+      "description": "Discuss your favourite books and authors with other book lovers. Our group is informal and we enjoy serendipity in both fiction and non-fiction books. No booking required just come along when you like. Held on the first Friday on the month at 11am. View all book clubs and reading groups at the library.",
+      "link": "https://christchurch.bibliocommons.com/events/692e0cf8a2f9562900e6cb14",
+      "image": "http://christchurch.bibliocommons.com/events/uploads/images/full/a29659fa9cdaa3936207567290024a22/books-reading.jpg",
+      "start_date": "2026-12-03T22:00:00+00:00",
+      "end_date": "2026-12-03T23:00:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Fendalton Library",
+        "street": "Jeffreys Road",
+        "number": "4",
+        "city": "Fendalton",
+        "state": "Christchurch",
+        "zip": "8053",
+        "details": ""
+      },
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "",
+        "registered": ""
+      },
+      "categories": [
+        "Read Together: Book Clubs",
+        "Books and reading",
+        "Adults (ages 18+)",
+        "Older adults (ages 60+)",
+        "English"
+      ],
+      "book": null,
+      "state": "Christchurch",
+      "state_full": "Christchurch",
+      "city": "Fendalton"
     },
     {
       "id": "6aaae505f9ed2e0038512c32",
@@ -10232,7 +10004,7 @@
         "required": true,
         "full": false,
         "capacity": "30",
-        "registered": "2"
+        "registered": "3"
       },
       "categories": [
         "Book Discussions & Movies",
@@ -10736,6 +10508,45 @@
       "state": "California",
       "state_full": "California",
       "city": "San Jose"
+    },
+    {
+      "id": "6a8f615e29a7dd0d6746e987",
+      "title": "Shirley Minecraft Club - 8-13 years - Term 4 - Fully Booked",
+      "library": "Christchurch City Libraries NgÄ Kete WÄnanga o Åtautahi",
+      "library_slug": "christchurch",
+      "description": "Join us at Shirley Library to explore the creative world of Minecraft. Build a virtual world and navigate the ever-changing Minecraft landscape with fellow gamers! No need to bring your own device, we use library iPads to take on the challenge of Minecraft Education Edition. Special information: To really enjoy this club, you will need a basic understanding of Minecraft. Term 4 2026 - You will be booked for the entire term. Fridays (weekly) 3:30pm to 4:30pm16, 23, 30 October6, 13, 20, 27 November4, 11, 18 December Ages: 8-13 years Cost: $FREEBookings required: Book Here! - From Thursday 03 September, 7pm",
+      "link": "https://christchurch.bibliocommons.com/events/6a8f615e29a7dd0d6746e987",
+      "image": "http://christchurch.bibliocommons.com/events/uploads/images/full/2433c4b70da683fc536dc085e4fdf50b/Minecraft-Club-AR.jpg",
+      "start_date": "2026-12-04T02:30:00+00:00",
+      "end_date": "2026-12-04T03:30:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Shirley Library",
+        "street": "Marshland Road",
+        "number": "36",
+        "city": "Shirley",
+        "state": "Christchurch",
+        "zip": "8061",
+        "details": "36 Marshland Road\nShirley, Christchurch 8061"
+      },
+      "registration": {
+        "required": true,
+        "full": true,
+        "capacity": "10",
+        "registered": ""
+      },
+      "categories": [
+        "After School Bookable Programmes",
+        "Game Together",
+        "Technology",
+        "Kids (ages 5-12)",
+        "Teens (ages 12-18)",
+        "English"
+      ],
+      "book": null,
+      "state": "Christchurch",
+      "state_full": "Christchurch",
+      "city": "Shirley"
     },
     {
       "id": "6ae0af12901b02002cc564da",
@@ -12111,7 +11922,7 @@
         "required": true,
         "full": false,
         "capacity": "30",
-        "registered": "3"
+        "registered": "4"
       },
       "categories": [
         "Book Clubs & Author Visits",
@@ -12525,7 +12336,7 @@
       },
       "registration": {
         "required": true,
-        "full": false,
+        "full": true,
         "capacity": "",
         "registered": ""
       },
@@ -13048,9 +12859,9 @@
       },
       "registration": {
         "required": true,
-        "full": false,
+        "full": true,
         "capacity": "10",
-        "registered": "9"
+        "registered": "10"
       },
       "categories": [
         "Books/Literature",
@@ -14970,7 +14781,7 @@
         "required": true,
         "full": true,
         "capacity": "20",
-        "registered": "25"
+        "registered": "23"
       },
       "categories": [
         "Book & Movie Clubs",
@@ -15308,7 +15119,7 @@
         "required": true,
         "full": false,
         "capacity": "15",
-        "registered": "9"
+        "registered": "11"
       },
       "categories": [
         "Books on Tap",
@@ -17254,7 +17065,7 @@
         "required": true,
         "full": false,
         "capacity": "50",
-        "registered": "38"
+        "registered": "40"
       },
       "categories": [
         "Lifelong Learning",
@@ -20010,7 +19821,7 @@
       "library_slug": "rdpl",
       "description": "Love to read? Want to share your latest great read or find great recommendations? This book club is for you! New members are always welcome!",
       "link": "https://rdpl.bibliocommons.com/events/6a5e7eb9cca66c2f00a4c440",
-      "image": "http://rdpl.bibliocommons.com/events/uploads/images/full/1beaffffb6580f39ee3453469eac3ca0/BiblioEventsHeaders-New2024(1780x890px)(6).png",
+      "image": "http://rdpl.bibliocommons.com/events/uploads/images/full/dbd0a75ca0c9425d29e63ae57325d00e/BiblioEventsHeaders-New2024(1780x890px)(9).png",
       "start_date": "2026-12-11T01:00:00+00:00",
       "end_date": "2026-12-11T02:00:00+00:00",
       "is_virtual": false,
@@ -22911,8 +22722,8 @@
       },
       "registration": {
         "required": true,
-        "full": false,
-        "capacity": "19",
+        "full": true,
+        "capacity": "17",
         "registered": "17"
       },
       "categories": [
@@ -23418,7 +23229,7 @@
         "required": true,
         "full": false,
         "capacity": "10",
-        "registered": "2"
+        "registered": "3"
       },
       "categories": [
         "Book Club",
@@ -24090,7 +23901,7 @@
       "library_slug": "rdpl",
       "description": "Ages 16+. Presented in partnership with Red Deer Native Friendship Society. Join the Red Deer Native Friendship Society and library staff to discuss books by Indigenous authors that explore the history, culture and experiences of Indigenous and Two Spirit peoples. Selections available in multiple formats. Fall 2026 Picks: September 15 - Moon of the Turning Leaves by Waubgeshig Rice October 20 - The Buffalo Hunter Hunter by Stephen Graham Jones November 17 - Halfbreed by Maria Campbell December 15 - A Steady Brightness of Being edited by Sarah Sinclair and Stephanie Sinclair",
       "link": "https://rdpl.bibliocommons.com/events/6a5e9056cca66c2f00a4c9e5",
-      "image": "http://rdpl.bibliocommons.com/events/uploads/images/full/1beaffffb6580f39ee3453469eac3ca0/BiblioEventsHeaders-New2024(1780x890px)(6).png",
+      "image": "http://rdpl.bibliocommons.com/events/uploads/images/full/dbd0a75ca0c9425d29e63ae57325d00e/BiblioEventsHeaders-New2024(1780x890px)(9).png",
       "start_date": "2026-12-16T00:00:00+00:00",
       "end_date": "2026-12-16T01:30:00+00:00",
       "is_virtual": false,
@@ -25112,7 +24923,7 @@
         "required": true,
         "full": false,
         "capacity": "15",
-        "registered": "9"
+        "registered": "10"
       },
       "categories": [
         "Book Club",
@@ -25497,6 +25308,43 @@
       "state": "Michigan",
       "state_full": "Michigan",
       "city": "Twin Lake"
+    },
+    {
+      "id": "6ad62743de300e00451b6032",
+      "title": "Read Between the Wines Book Discussion",
+      "library": "Greene County Public Library",
+      "library_slug": "greenelibrary",
+      "description": "This month we will each read a book of our own choice and discuss with the group. Jamestown features Read Between the Wines at the Jamestown Library!",
+      "link": "https://greenelibrary.bibliocommons.com/events/6ad62743de300e00451b6032",
+      "image": "http://greenelibrary.bibliocommons.com/events/uploads/images/full/aed591055cca6acb1c947dd053e0b03a/GCPLBookClub01.png",
+      "start_date": "2026-12-16T23:00:00+00:00",
+      "end_date": "2026-12-17T00:00:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Jamestown Community Library",
+        "street": "Seaman Drive",
+        "number": "86",
+        "city": "Jamestown",
+        "state": "OH",
+        "zip": "45335",
+        "details": ""
+      },
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "15",
+        "registered": ""
+      },
+      "categories": [
+        "Book Club",
+        "In Person",
+        "Adults",
+        "English"
+      ],
+      "book": null,
+      "state": "OH",
+      "state_full": "Ohio",
+      "city": "Jamestown"
     },
     {
       "id": "6aea2b76fb96d55bb88879fd",
@@ -26002,7 +25850,7 @@
       "library_slug": "rdpl",
       "description": "You're among friends! Voted as this season's favourites, come join us for a fun, casual evening of discussion and friendship. What We're Reading This Month: December 16 - Theo of Golden by Allen Levi",
       "link": "https://rdpl.bibliocommons.com/events/6a68da06c7e02e3d006c30c6",
-      "image": "http://rdpl.bibliocommons.com/events/uploads/images/full/1beaffffb6580f39ee3453469eac3ca0/BiblioEventsHeaders-New2024(1780x890px)(6).png",
+      "image": "http://rdpl.bibliocommons.com/events/uploads/images/full/dbd0a75ca0c9425d29e63ae57325d00e/BiblioEventsHeaders-New2024(1780x890px)(9).png",
       "start_date": "2026-12-17T00:30:00+00:00",
       "end_date": "2026-12-17T02:00:00+00:00",
       "is_virtual": false,
@@ -26595,7 +26443,7 @@
         "required": true,
         "full": false,
         "capacity": "15",
-        "registered": "6"
+        "registered": "7"
       },
       "categories": [
         "Book Club",
@@ -28720,13 +28568,51 @@
       "city": "Edmonton"
     },
     {
+      "id": "6acff139035faf0033dcad5d",
+      "title": "Book Clubs of EPL: When the Moon Hits Your Eye",
+      "library": "Edmonton Public Library",
+      "library_slug": "epl",
+      "description": "Love reading? Love to talk about books you've read? Join our book club for spirited discussions on a wide range of fiction and non-fiction. Each month we'll tackle a new title. Whether you loved it, loathed it, or left it unfinished, we want to hear your take. Come share your impressions and connect with fellow readers! This month we will be reading When the Moon Hits Your Eye by John Scalzi.\"The moon has turned into cheese. Now humanity has to deal with it. For some it's an opportunity. For others it's a moment to question their faith: In God, in science, in everything. Still others try to keep the world running in the face of absurdity and uncertainty. And then there are the billions looking to the sky and wondering how a thing that was always just there is now ... something absolutely impossible. Astronauts and billionaires, comedians and bank executives, professors and presidents, teenagers and terminal patients at the end of their lives -- over the length of an entire lunar cycle, each get their moment in the moonlight. To panic, to plan, to wonder and to pray, to laugh and to grieve. All in a kaleidoscopic novel that goes all the places you'd expect, and then to so many places you wouldn't. It's a wild moonage daydream. Ride this rocket.\"Love EPL? A free library card gives you access to even more programs, books, eBooks, streaming services, learning tools, and more for every stage of life.",
+      "link": "https://epl.bibliocommons.com/events/6acff139035faf0033dcad5d",
+      "image": "http://epl.bibliocommons.com/events/uploads/images/full/95cd1a49f5f18d94290bfa673ac63ed1/2020-10-29%2021_31_44-BookClubs_Relaunch_PROOFS_OCT2020_V2.pdf%20-%20Adobe%20Acrobat%20Reader%20DC.png",
+      "start_date": "2026-12-22T01:00:00+00:00",
+      "end_date": "2026-12-22T02:00:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Whitemud Crossing",
+        "street": "4211 - 106 Street",
+        "number": "145 Whitemud Crossing Shopping Centre,",
+        "city": "Edmonton",
+        "state": "AB",
+        "zip": "T6J 6L7",
+        "details": ""
+      },
+      "registration": {
+        "required": true,
+        "full": false,
+        "capacity": "15",
+        "registered": "11"
+      },
+      "categories": [
+        "Book Clubs",
+        "Adult",
+        "English"
+      ],
+      "book": {
+        "title": "When the Moon Hits Your Eye"
+      },
+      "state": "AB",
+      "state_full": "Alberta",
+      "city": "Edmonton"
+    },
+    {
       "id": "6a679b5cf213992f00c7675e",
       "title": "Happy Ever After Book Club",
       "library": "Red Deer Public Library",
       "library_slug": "rdpl",
       "description": "Program will take place online via Google Meets. Join library staff to discuss selected romance titles! Fall 2026 titles: September 28 - Funny You Should Ask by Elissa Sussman October 26 - The Blonde Identity by Ally Carter November 30 - The Game Changer by Lana Ferguson December 21 - Choose your own holiday romance Join the Happy Ever After Facebook group or email cbrown@rdpl.org for the meeting link. New members are always welcome!",
       "link": "https://rdpl.bibliocommons.com/events/6a679b5cf213992f00c7675e",
-      "image": "http://rdpl.bibliocommons.com/events/uploads/images/full/1beaffffb6580f39ee3453469eac3ca0/BiblioEventsHeaders-New2024(1780x890px)(6).png",
+      "image": "http://rdpl.bibliocommons.com/events/uploads/images/full/dbd0a75ca0c9425d29e63ae57325d00e/BiblioEventsHeaders-New2024(1780x890px)(9).png",
       "start_date": "2026-12-22T01:00:00+00:00",
       "end_date": "2026-12-22T02:00:00+00:00",
       "is_virtual": true,
@@ -29220,13 +29106,49 @@
       "city": "Tacoma"
     },
     {
+      "id": "6abe96f396ec3a003ad7858a",
+      "title": "Book Clubs of EPL: Bring Your Own Book!",
+      "library": "Edmonton Public Library",
+      "library_slug": "epl",
+      "description": "Love reading? Love to talk about books you've read? Come join us for lively discussions on all types of fiction and non-fiction. We'll feature different titles and authors each month. Come and share your impressions, thoughts and interpretations of a book you have read and hear about all the books everyone else has read too.Some months we will have a theme to go with the books, but for this month anything goes. Bring any book that you love!",
+      "link": "https://epl.bibliocommons.com/events/6abe96f396ec3a003ad7858a",
+      "image": "http://epl.bibliocommons.com/events/uploads/images/full/95cd1a49f5f18d94290bfa673ac63ed1/2020-10-29%2021_31_44-BookClubs_Relaunch_PROOFS_OCT2020_V2.pdf%20-%20Adobe%20Acrobat%20Reader%20DC.png",
+      "start_date": "2026-12-24T01:00:00+00:00",
+      "end_date": "2026-12-24T02:00:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Londonderry",
+        "street": "Londonderry Mall, 137 Ave 66 St NW",
+        "number": "Suite 166",
+        "city": "Edmonton",
+        "state": "AB",
+        "zip": "T5C 3C8",
+        "details": "Program Room"
+      },
+      "registration": {
+        "required": true,
+        "full": false,
+        "capacity": "15",
+        "registered": "4"
+      },
+      "categories": [
+        "Book Clubs",
+        "Adult",
+        "English"
+      ],
+      "book": null,
+      "state": "AB",
+      "state_full": "Alberta",
+      "city": "Edmonton"
+    },
+    {
       "id": "6a68e9c0c7e02e3d006c35f8",
       "title": "Page to Screen Book Club",
       "library": "Red Deer Public Library",
       "library_slug": "rdpl",
       "description": "Do you love seeing your favourite books adapted on screen? Join this book club to discuss books that became films or tv shows. Talk about the changes, which is better, and everything in between. Fall 2026 Titles September 30 - Jurassic Park by Michael Crichton October 28 - The Hunger Games by Suzanne Collins November 25 - Rita Hayworth and Shawshank Redemption by Stephen King December 23 - A Christmas Carol by Charles Dickens",
       "link": "https://rdpl.bibliocommons.com/events/6a68e9c0c7e02e3d006c35f8",
-      "image": "http://rdpl.bibliocommons.com/events/uploads/images/full/1beaffffb6580f39ee3453469eac3ca0/BiblioEventsHeaders-New2024(1780x890px)(6).png",
+      "image": "http://rdpl.bibliocommons.com/events/uploads/images/full/dbd0a75ca0c9425d29e63ae57325d00e/BiblioEventsHeaders-New2024(1780x890px)(9).png",
       "start_date": "2026-12-24T01:00:00+00:00",
       "end_date": "2026-12-24T02:00:00+00:00",
       "is_virtual": false,
@@ -30053,7 +29975,7 @@
       },
       "registration": {
         "required": true,
-        "full": false,
+        "full": true,
         "capacity": "",
         "registered": ""
       },
@@ -30479,7 +30401,7 @@
       "library_slug": "rdpl",
       "description": "Across cultures and communities, death is frequently surrounded by silence and uncertainty. Many of us are taught to avoid conversations about loss, grief, and dying. We aim to change that, one book at a time, with hand-selected titles that will comfort, inspire and educate. This book club is for anyone interested in gathering to discuss books related to dying. Winter 2027 Titles: January 5 - Martyr! by Kaveh AkbarFebruary 2 - Lucid Dying by Sam ParinaMarch 2 - Heartwood by Barbara Becker",
       "link": "https://rdpl.bibliocommons.com/events/6b071933c0fd33003af46690",
-      "image": "http://rdpl.bibliocommons.com/events/uploads/images/full/1beaffffb6580f39ee3453469eac3ca0/BiblioEventsHeaders-New2024(1780x890px)(6).png",
+      "image": "http://rdpl.bibliocommons.com/events/uploads/images/full/dbd0a75ca0c9425d29e63ae57325d00e/BiblioEventsHeaders-New2024(1780x890px)(9).png",
       "start_date": "2027-01-06T00:30:00+00:00",
       "end_date": "2027-01-06T02:00:00+00:00",
       "is_virtual": false,
@@ -34324,7 +34246,7 @@
       "library_slug": "rdpl",
       "description": "Love to read? Want to share your latest great read or find great recommendations? This book club is for you! New members are always welcome!",
       "link": "https://rdpl.bibliocommons.com/events/6a5e7eca88e9bf28003222de",
-      "image": "http://rdpl.bibliocommons.com/events/uploads/images/full/1beaffffb6580f39ee3453469eac3ca0/BiblioEventsHeaders-New2024(1780x890px)(6).png",
+      "image": "http://rdpl.bibliocommons.com/events/uploads/images/full/dbd0a75ca0c9425d29e63ae57325d00e/BiblioEventsHeaders-New2024(1780x890px)(9).png",
       "start_date": "2027-01-15T01:00:00+00:00",
       "end_date": "2027-01-15T02:00:00+00:00",
       "is_virtual": false,
@@ -35123,7 +35045,7 @@
         "required": true,
         "full": false,
         "capacity": "15",
-        "registered": "3"
+        "registered": "4"
       },
       "categories": [
         "Book Club",
@@ -35289,7 +35211,7 @@
       "library_slug": "rdpl",
       "description": "Ages 16+. Presented in partnership with Red Deer Native Friendship Society. Join the Red Deer Native Friendship Society and library staff to discuss books by Indigenous authors that explore the history, culture and experiences of Indigenous and Two Spirit peoples. Selections available in multiple formats.Registration is recommended (but not required). Winter 2027 Picks: January 19 - Jonny Appleseed by Joshua Whitehead February 16 - The Cree Word for Love: Sâkihitowin by Tracey Lindberg March 16 - Hunting by Stars by Cherie Dimaline",
       "link": "https://rdpl.bibliocommons.com/events/6b05fd8f7c779d002c921c6f",
-      "image": "http://rdpl.bibliocommons.com/events/uploads/images/full/1beaffffb6580f39ee3453469eac3ca0/BiblioEventsHeaders-New2024(1780x890px)(6).png",
+      "image": "http://rdpl.bibliocommons.com/events/uploads/images/full/dbd0a75ca0c9425d29e63ae57325d00e/BiblioEventsHeaders-New2024(1780x890px)(9).png",
       "start_date": "2027-01-20T00:00:00+00:00",
       "end_date": "2027-01-20T01:30:00+00:00",
       "is_virtual": false,
@@ -35761,7 +35683,7 @@
         "required": true,
         "full": false,
         "capacity": "15",
-        "registered": "2"
+        "registered": "3"
       },
       "categories": [
         "Book Club",
@@ -36004,7 +35926,7 @@
       "library_slug": "rdpl",
       "description": "You're among friends! Voted as this season's favourites, come join us for a fun, casual evening of discussion and friendship. Winter 2027 Titles: January 20 - The Frozen River by Ariel Lawhon February 17 - The Correspondent by Virginia Evans March 17 - Say Nothing: A True Story of Murder and Memory in Northern Ireland by Patrick Radden Keefe",
       "link": "https://rdpl.bibliocommons.com/events/6b0736cb7c779d002c925319",
-      "image": "http://rdpl.bibliocommons.com/events/uploads/images/full/1beaffffb6580f39ee3453469eac3ca0/BiblioEventsHeaders-New2024(1780x890px)(6).png",
+      "image": "http://rdpl.bibliocommons.com/events/uploads/images/full/dbd0a75ca0c9425d29e63ae57325d00e/BiblioEventsHeaders-New2024(1780x890px)(9).png",
       "start_date": "2027-01-21T00:30:00+00:00",
       "end_date": "2027-01-21T02:00:00+00:00",
       "is_virtual": false,
@@ -36427,7 +36349,7 @@
         "required": true,
         "full": false,
         "capacity": "15",
-        "registered": "4"
+        "registered": "5"
       },
       "categories": [
         "Book Club",
@@ -36851,7 +36773,7 @@
       "library_slug": "rdpl",
       "description": "Program will take place online via Google Meets. Join library staff to discuss selected romance titles! Winter 2027 titles: January 25 - Seven Year Itch by Amy Daws February 22 - Midnight Curfew by Penelope Douglas March 29 - Leave and Come Back by Lavanya Lakshmi Join the Happy Ever After Facebook group or email cbrown@rdpl.org for the meeting link. New members are always welcome!",
       "link": "https://rdpl.bibliocommons.com/events/6b0717032c95110045348ac3",
-      "image": "http://rdpl.bibliocommons.com/events/uploads/images/full/1beaffffb6580f39ee3453469eac3ca0/BiblioEventsHeaders-New2024(1780x890px)(6).png",
+      "image": "http://rdpl.bibliocommons.com/events/uploads/images/full/dbd0a75ca0c9425d29e63ae57325d00e/BiblioEventsHeaders-New2024(1780x890px)(9).png",
       "start_date": "2027-01-26T01:00:00+00:00",
       "end_date": "2027-01-26T02:00:00+00:00",
       "is_virtual": true,
@@ -37745,7 +37667,7 @@
       "library_slug": "rdpl",
       "description": "Do you love seeing your favourite books adapted on screen? Join this book club to discuss books that became films or tv shows. Talk about the changes, which is better, and everything in between. Winter 2027 Titles January 27 - Simon Vs. the Homo Sapiens Agenda by Becky Abertalli February 24 - The Love Hypothesis by Ali Hazelwood March 31 - Everyone in My Family Has Killed Someone by Benjamin Stevenson",
       "link": "https://rdpl.bibliocommons.com/events/6b073a4db2246f003336370c",
-      "image": "http://rdpl.bibliocommons.com/events/uploads/images/full/1beaffffb6580f39ee3453469eac3ca0/BiblioEventsHeaders-New2024(1780x890px)(6).png",
+      "image": "http://rdpl.bibliocommons.com/events/uploads/images/full/dbd0a75ca0c9425d29e63ae57325d00e/BiblioEventsHeaders-New2024(1780x890px)(9).png",
       "start_date": "2027-01-28T01:00:00+00:00",
       "end_date": "2027-01-28T02:00:00+00:00",
       "is_virtual": false,
@@ -37829,7 +37751,7 @@
         "required": true,
         "full": false,
         "capacity": "11",
-        "registered": "0"
+        "registered": "8"
       },
       "categories": [
         "Book Clubs",
@@ -38383,7 +38305,7 @@
       "library_slug": "rdpl",
       "description": "Across cultures and communities, death is frequently surrounded by silence and uncertainty. Many of us are taught to avoid conversations about loss, grief, and dying. We aim to change that, one book at a time, with hand-selected titles that will comfort, inspire and educate. This book club is for anyone interested in gathering to discuss books related to dying. Winter 2027 Titles: January 5 - Martyr! by Kaveh AkbarFebruary 2 - Lucid Dying by Sam ParinaMarch 2 - Heartwood by Barbara Becker",
       "link": "https://rdpl.bibliocommons.com/events/6b071933c0fd33003af46691",
-      "image": "http://rdpl.bibliocommons.com/events/uploads/images/full/1beaffffb6580f39ee3453469eac3ca0/BiblioEventsHeaders-New2024(1780x890px)(6).png",
+      "image": "http://rdpl.bibliocommons.com/events/uploads/images/full/dbd0a75ca0c9425d29e63ae57325d00e/BiblioEventsHeaders-New2024(1780x890px)(9).png",
       "start_date": "2027-02-03T00:30:00+00:00",
       "end_date": "2027-02-03T02:00:00+00:00",
       "is_virtual": false,
@@ -38787,6 +38709,42 @@
       "state": "Michigan",
       "state_full": "Michigan",
       "city": "Ravenna"
+    },
+    {
+      "id": "6a9091a6be148200298a88b4",
+      "title": "Book Club: The Girl With Ice in Her Veins",
+      "library": "Halifax Public Libraries",
+      "library_slug": "halifax",
+      "description": "The excitement of modern literature, the comfort of the classics, and the time-honoured themes connecting them - don't you love it all? Join us each month as we dig into and discuss contemporary and classic novels. February's title is The Girl With Ice in Her Veins by Karin Smirnoff.",
+      "link": "https://halifax.bibliocommons.com/events/6a9091a6be148200298a88b4",
+      "image": "http://halifax.bibliocommons.com/events/uploads/images/full/3a2a0d59147c160da0073a68faf973ad/Biblio-Events-V2-760x230-Socials&CLubs.jpg",
+      "start_date": "2027-02-03T22:30:00+00:00",
+      "end_date": "2027-02-04T00:00:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Cole Harbour Public Library",
+        "street": "Forest Hills Parkway",
+        "number": "51",
+        "city": "Cole Harbour",
+        "state": "NS",
+        "zip": "B2W 6C6",
+        "details": ""
+      },
+      "registration": {
+        "required": true,
+        "full": true,
+        "capacity": "",
+        "registered": ""
+      },
+      "categories": [
+        "Socials & Clubs",
+        "Adults",
+        "English"
+      ],
+      "book": null,
+      "state": "NS",
+      "state_full": "Nova Scotia",
+      "city": "Cole Harbour"
     },
     {
       "id": "6aea06caf9d28050ccb0d9df",
@@ -40083,7 +40041,7 @@
       "library_slug": "rdpl",
       "description": "Love to read? Want to share your latest great read or find great recommendations? This book club is for you! New members are always welcome!",
       "link": "https://rdpl.bibliocommons.com/events/6a5e7eca88e9bf28003222df",
-      "image": "http://rdpl.bibliocommons.com/events/uploads/images/full/1beaffffb6580f39ee3453469eac3ca0/BiblioEventsHeaders-New2024(1780x890px)(6).png",
+      "image": "http://rdpl.bibliocommons.com/events/uploads/images/full/dbd0a75ca0c9425d29e63ae57325d00e/BiblioEventsHeaders-New2024(1780x890px)(9).png",
       "start_date": "2027-02-12T01:00:00+00:00",
       "end_date": "2027-02-12T02:00:00+00:00",
       "is_virtual": false,
@@ -40530,7 +40488,7 @@
       "library_slug": "rdpl",
       "description": "Ages 16+. Presented in partnership with Red Deer Native Friendship Society. Join the Red Deer Native Friendship Society and library staff to discuss books by Indigenous authors that explore the history, culture and experiences of Indigenous and Two Spirit peoples. Selections available in multiple formats.Registration is recommended (but not required). Winter 2027 Picks: January 19 - Jonny Appleseed by Joshua Whitehead February 16 - The Cree Word for Love: Sâkihitowin by Tracey Lindberg March 16 - Hunting by Stars by Cherie Dimaline",
       "link": "https://rdpl.bibliocommons.com/events/6b05fd8f7c779d002c921c70",
-      "image": "http://rdpl.bibliocommons.com/events/uploads/images/full/1beaffffb6580f39ee3453469eac3ca0/BiblioEventsHeaders-New2024(1780x890px)(6).png",
+      "image": "http://rdpl.bibliocommons.com/events/uploads/images/full/dbd0a75ca0c9425d29e63ae57325d00e/BiblioEventsHeaders-New2024(1780x890px)(9).png",
       "start_date": "2027-02-17T00:00:00+00:00",
       "end_date": "2027-02-17T01:30:00+00:00",
       "is_virtual": false,
@@ -40945,7 +40903,7 @@
       "library_slug": "rdpl",
       "description": "You're among friends! Voted as this season's favourites, come join us for a fun, casual evening of discussion and friendship. Winter 2027 Titles: January 20 - The Frozen River by Ariel Lawhon February 17 - The Correspondent by Virginia Evans March 17 - Say Nothing: A True Story of Murder and Memory in Northern Ireland by Patrick Radden Keefe",
       "link": "https://rdpl.bibliocommons.com/events/6b0736cb7c779d002c92531a",
-      "image": "http://rdpl.bibliocommons.com/events/uploads/images/full/1beaffffb6580f39ee3453469eac3ca0/BiblioEventsHeaders-New2024(1780x890px)(6).png",
+      "image": "http://rdpl.bibliocommons.com/events/uploads/images/full/dbd0a75ca0c9425d29e63ae57325d00e/BiblioEventsHeaders-New2024(1780x890px)(9).png",
       "start_date": "2027-02-18T00:30:00+00:00",
       "end_date": "2027-02-18T02:00:00+00:00",
       "is_virtual": false,
@@ -41425,7 +41383,7 @@
       "library_slug": "rdpl",
       "description": "Program will take place online via Google Meets. Join library staff to discuss selected romance titles! Winter 2027 titles: January 25 - Seven Year Itch by Amy Daws February 22 - Midnight Curfew by Penelope Douglas March 29 - Leave and Come Back by Lavanya Lakshmi Join the Happy Ever After Facebook group or email cbrown@rdpl.org for the meeting link. New members are always welcome!",
       "link": "https://rdpl.bibliocommons.com/events/6b0717032c95110045348ac4",
-      "image": "http://rdpl.bibliocommons.com/events/uploads/images/full/1beaffffb6580f39ee3453469eac3ca0/BiblioEventsHeaders-New2024(1780x890px)(6).png",
+      "image": "http://rdpl.bibliocommons.com/events/uploads/images/full/dbd0a75ca0c9425d29e63ae57325d00e/BiblioEventsHeaders-New2024(1780x890px)(9).png",
       "start_date": "2027-02-23T01:00:00+00:00",
       "end_date": "2027-02-23T02:00:00+00:00",
       "is_virtual": true,
@@ -41785,6 +41743,80 @@
       "city": "Twin Lake"
     },
     {
+      "id": "6aea2b76fb96d55bb88879ff",
+      "title": "Book Club: Ingleside Book Mates",
+      "library": "SDG Library",
+      "library_slug": "sdglibrary",
+      "description": "Meet fellow book lovers and join a lively discussion of our monthly reads! All are welcome. Over the next few months, we’ll be reading: Lula Dean’s Little Library of Banned Books by Kirsten MillerChildren Like Us by Brittany PennerOnce There Were Wolves by Charlotte McConaghy",
+      "link": "https://sdglibrary.bibliocommons.com/events/6aea2b76fb96d55bb88879ff",
+      "image": "http://sdglibrary.bibliocommons.com/events/uploads/images/full/99aeded991cd8030fdef75189cc720bc/4.png",
+      "start_date": "2027-02-24T23:00:00+00:00",
+      "end_date": "2027-02-25T01:00:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Ingleside Branch",
+        "street": "Memorial Square",
+        "number": "32",
+        "city": "Ingleside",
+        "state": "Ontario",
+        "zip": "K0C 1M0",
+        "details": ""
+      },
+      "registration": {
+        "required": true,
+        "full": false,
+        "capacity": "",
+        "registered": ""
+      },
+      "categories": [
+        "Book Clubs",
+        "Adults",
+        "Seniors",
+        "English"
+      ],
+      "book": null,
+      "state": "Ontario",
+      "state_full": "Ontario",
+      "city": "Ingleside"
+    },
+    {
+      "id": "6aea0c07fb96d55bb8886ec6",
+      "title": "Winchester Chapter Chat",
+      "library": "SDG Library",
+      "library_slug": "sdglibrary",
+      "description": "Meet fellow book lovers and participate in a lively discussion of popular books! All are welcome.",
+      "link": "https://sdglibrary.bibliocommons.com/events/6aea0c07fb96d55bb8886ec6",
+      "image": "http://sdglibrary.bibliocommons.com/events/uploads/images/full/99aeded991cd8030fdef75189cc720bc/4.png",
+      "start_date": "2027-02-24T23:30:00+00:00",
+      "end_date": "2027-02-25T00:30:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Winchester Branch",
+        "street": "St. Lawrence Street",
+        "number": "547",
+        "city": "Winchester",
+        "state": "Ontario",
+        "zip": "K0C 2K0",
+        "details": ""
+      },
+      "registration": {
+        "required": true,
+        "full": false,
+        "capacity": "12",
+        "registered": "0"
+      },
+      "categories": [
+        "Book Clubs",
+        "Adults",
+        "Seniors",
+        "English"
+      ],
+      "book": null,
+      "state": "Ontario",
+      "state_full": "Ontario",
+      "city": "Winchester"
+    },
+    {
       "id": "6ad8c6ce11bbf300684cca33",
       "title": "Boozy Book Club",
       "library": "Kenton County Public Library",
@@ -41866,7 +41898,7 @@
       "library_slug": "rdpl",
       "description": "Do you love seeing your favourite books adapted on screen? Join this book club to discuss books that became films or tv shows. Talk about the changes, which is better, and everything in between. Winter 2027 Titles January 27 - Simon Vs. the Homo Sapiens Agenda by Becky Abertalli February 24 - The Love Hypothesis by Ali Hazelwood March 31 - Everyone in My Family Has Killed Someone by Benjamin Stevenson",
       "link": "https://rdpl.bibliocommons.com/events/6b073a4db2246f003336370d",
-      "image": "http://rdpl.bibliocommons.com/events/uploads/images/full/1beaffffb6580f39ee3453469eac3ca0/BiblioEventsHeaders-New2024(1780x890px)(6).png",
+      "image": "http://rdpl.bibliocommons.com/events/uploads/images/full/dbd0a75ca0c9425d29e63ae57325d00e/BiblioEventsHeaders-New2024(1780x890px)(9).png",
       "start_date": "2027-02-25T01:00:00+00:00",
       "end_date": "2027-02-25T02:00:00+00:00",
       "is_virtual": false,
@@ -42074,7 +42106,7 @@
       "library_slug": "rdpl",
       "description": "Across cultures and communities, death is frequently surrounded by silence and uncertainty. Many of us are taught to avoid conversations about loss, grief, and dying. We aim to change that, one book at a time, with hand-selected titles that will comfort, inspire and educate. This book club is for anyone interested in gathering to discuss books related to dying. Winter 2027 Titles: January 5 - Martyr! by Kaveh AkbarFebruary 2 - Lucid Dying by Sam ParinaMarch 2 - Heartwood by Barbara Becker",
       "link": "https://rdpl.bibliocommons.com/events/6b071933c0fd33003af46692",
-      "image": "http://rdpl.bibliocommons.com/events/uploads/images/full/1beaffffb6580f39ee3453469eac3ca0/BiblioEventsHeaders-New2024(1780x890px)(6).png",
+      "image": "http://rdpl.bibliocommons.com/events/uploads/images/full/dbd0a75ca0c9425d29e63ae57325d00e/BiblioEventsHeaders-New2024(1780x890px)(9).png",
       "start_date": "2027-03-03T00:30:00+00:00",
       "end_date": "2027-03-03T02:00:00+00:00",
       "is_virtual": false,
@@ -43098,7 +43130,7 @@
       "library_slug": "rdpl",
       "description": "Love to read? Want to share your latest great read or find great recommendations? This book club is for you! New members are always welcome!",
       "link": "https://rdpl.bibliocommons.com/events/6a5e7eca88e9bf28003222e0",
-      "image": "http://rdpl.bibliocommons.com/events/uploads/images/full/1beaffffb6580f39ee3453469eac3ca0/BiblioEventsHeaders-New2024(1780x890px)(6).png",
+      "image": "http://rdpl.bibliocommons.com/events/uploads/images/full/dbd0a75ca0c9425d29e63ae57325d00e/BiblioEventsHeaders-New2024(1780x890px)(9).png",
       "start_date": "2027-03-12T01:00:00+00:00",
       "end_date": "2027-03-12T02:00:00+00:00",
       "is_virtual": false,
@@ -43504,7 +43536,7 @@
       "library_slug": "rdpl",
       "description": "Ages 16+. Presented in partnership with Red Deer Native Friendship Society. Join the Red Deer Native Friendship Society and library staff to discuss books by Indigenous authors that explore the history, culture and experiences of Indigenous and Two Spirit peoples. Selections available in multiple formats.Registration is recommended (but not required). Winter 2027 Picks: January 19 - Jonny Appleseed by Joshua Whitehead February 16 - The Cree Word for Love: Sâkihitowin by Tracey Lindberg March 16 - Hunting by Stars by Cherie Dimaline",
       "link": "https://rdpl.bibliocommons.com/events/6b05fd8f7c779d002c921c71",
-      "image": "http://rdpl.bibliocommons.com/events/uploads/images/full/1beaffffb6580f39ee3453469eac3ca0/BiblioEventsHeaders-New2024(1780x890px)(6).png",
+      "image": "http://rdpl.bibliocommons.com/events/uploads/images/full/dbd0a75ca0c9425d29e63ae57325d00e/BiblioEventsHeaders-New2024(1780x890px)(9).png",
       "start_date": "2027-03-17T00:00:00+00:00",
       "end_date": "2027-03-17T01:30:00+00:00",
       "is_virtual": false,
@@ -43736,7 +43768,7 @@
       "library_slug": "rdpl",
       "description": "You're among friends! Voted as this season's favourites, come join us for a fun, casual evening of discussion and friendship. Winter 2027 Titles: January 20 - The Frozen River by Ariel Lawhon February 17 - The Correspondent by Virginia Evans March 17 - Say Nothing: A True Story of Murder and Memory in Northern Ireland by Patrick Radden Keefe",
       "link": "https://rdpl.bibliocommons.com/events/6b0736cb7c779d002c92531b",
-      "image": "http://rdpl.bibliocommons.com/events/uploads/images/full/1beaffffb6580f39ee3453469eac3ca0/BiblioEventsHeaders-New2024(1780x890px)(6).png",
+      "image": "http://rdpl.bibliocommons.com/events/uploads/images/full/dbd0a75ca0c9425d29e63ae57325d00e/BiblioEventsHeaders-New2024(1780x890px)(9).png",
       "start_date": "2027-03-18T00:30:00+00:00",
       "end_date": "2027-03-18T02:00:00+00:00",
       "is_virtual": false,
@@ -44217,7 +44249,7 @@
       "library_slug": "rdpl",
       "description": "Program will take place online via Google Meets. Join library staff to discuss selected romance titles! Winter 2027 titles: January 25 - Seven Year Itch by Amy Daws February 22 - Midnight Curfew by Penelope Douglas March 29 - Leave and Come Back by Lavanya Lakshmi Join the Happy Ever After Facebook group or email cbrown@rdpl.org for the meeting link. New members are always welcome!",
       "link": "https://rdpl.bibliocommons.com/events/6b0717032c95110045348ac5",
-      "image": "http://rdpl.bibliocommons.com/events/uploads/images/full/1beaffffb6580f39ee3453469eac3ca0/BiblioEventsHeaders-New2024(1780x890px)(6).png",
+      "image": "http://rdpl.bibliocommons.com/events/uploads/images/full/dbd0a75ca0c9425d29e63ae57325d00e/BiblioEventsHeaders-New2024(1780x890px)(9).png",
       "start_date": "2027-03-30T01:00:00+00:00",
       "end_date": "2027-03-30T02:00:00+00:00",
       "is_virtual": true,
@@ -44322,7 +44354,7 @@
       "library_slug": "rdpl",
       "description": "Do you love seeing your favourite books adapted on screen? Join this book club to discuss books that became films or tv shows. Talk about the changes, which is better, and everything in between. Winter 2027 Titles January 27 - Simon Vs. the Homo Sapiens Agenda by Becky Abertalli February 24 - The Love Hypothesis by Ali Hazelwood March 31 - Everyone in My Family Has Killed Someone by Benjamin Stevenson",
       "link": "https://rdpl.bibliocommons.com/events/6b073a4db2246f003336370e",
-      "image": "http://rdpl.bibliocommons.com/events/uploads/images/full/1beaffffb6580f39ee3453469eac3ca0/BiblioEventsHeaders-New2024(1780x890px)(6).png",
+      "image": "http://rdpl.bibliocommons.com/events/uploads/images/full/dbd0a75ca0c9425d29e63ae57325d00e/BiblioEventsHeaders-New2024(1780x890px)(9).png",
       "start_date": "2027-04-01T01:00:00+00:00",
       "end_date": "2027-04-01T02:00:00+00:00",
       "is_virtual": false,
