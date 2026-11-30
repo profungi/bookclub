@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T11:25:41.444238Z",
+  "generated_at": "2026-11-30T12:52:42.083211Z",
   "total_events": 1293,
   "total_libraries": 62,
   "events": [
@@ -38,233 +38,6 @@
       "state": "Ohio",
       "state_full": "Ohio",
       "city": "Harrison"
-    },
-    {
-      "id": "6a370c5aba0ec7dc2261b285",
-      "title": "Family Reading Club: The Birchbark House",
-      "library": "Kenosha Public Library",
-      "library_slug": "mykpl",
-      "description": "Families with children. Read a book together as a family, then discuss it with others at the library! For our November meeting, we will be reading \"The Birchbark House\" by Louise Erdrich. The first 6 families to register for this event will receive their own copy of the book to keep. Book copies may be picked up from the Southwest Library 1 month in advance of the program date. Registration required. Please only register 1 person in your family.",
-      "link": "https://mykpl.bibliocommons.com/events/6a370c5aba0ec7dc2261b285",
-      "image": "http://mykpl.bibliocommons.com/events/uploads/images/full/523d56a8b77b2aa4052850a455f4103a/birchbark.jpg",
-      "start_date": "2026-11-29T20:00:00+00:00",
-      "end_date": "2026-11-29T21:00:00+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "KPL Southwest Neighborhood Library",
-        "street": "38th Ave",
-        "number": "7979",
-        "city": "Kenosha",
-        "state": "WI",
-        "zip": "53142",
-        "details": ""
-      },
-      "registration": {
-        "required": true,
-        "full": false,
-        "capacity": "6",
-        "registered": "3"
-      },
-      "categories": [
-        "Native American Heritage Month",
-        "Book Club",
-        "Families with Children",
-        "English"
-      ],
-      "book": {
-        "title": "\"The Birchbark House\" by Louise Erdrich"
-      },
-      "state": "WI",
-      "state_full": "Wisconsin",
-      "city": "Kenosha"
-    },
-    {
-      "id": "6a716da40d65ac3600443568",
-      "title": "Art Lovers Book Club",
-      "library": "Strathcona County Library",
-      "library_slug": "scl",
-      "description": "Enjoy a fun afternoon talking about books and making art! You’ll spend the first hour discussing Wild People Quiet by Tara Gereaux with library staff, then head to the Gallery@501 Art Studio to create your own artwork inspired by the novel. All supplies included and no experience required. Cost $5 per person This program takes place at Gallery@501. Please register through Strathcona County Recreation Online reconline.strathcona.ca Course ID 46118",
-      "link": "https://scl.bibliocommons.com/events/6a716da40d65ac3600443568",
-      "image": "",
-      "start_date": "2026-11-29T20:00:00+00:00",
-      "end_date": "2026-11-29T23:00:00+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "Strathcona County Library",
-        "street": "Festival Lane",
-        "number": "401",
-        "city": "Sherwood Park",
-        "state": "AB",
-        "zip": "T8A 5P7",
-        "details": "Birch Room"
-      },
-      "registration": {
-        "required": false,
-        "full": false,
-        "capacity": "",
-        "registered": ""
-      },
-      "categories": [
-        "Arts & Crafts",
-        "Book Club",
-        "Adults",
-        "English"
-      ],
-      "book": null,
-      "state": "AB",
-      "state_full": "Alberta",
-      "city": "Sherwood Park"
-    },
-    {
-      "id": "6adb8668901b02002cc49f6c",
-      "title": "Adult Book Discussion: Orbital",
-      "library": "Chicago Public Library",
-      "library_slug": "chipublib",
-      "description": "Join us as we discuss Orbital. In gorgeous, lyrical prose Samantha Harvey follows six astronauts as they orbit the earth in the international space station over the course of a 24-hour period.Join us for a lively discussion of our One Book, One Chicago selection!How to AttendThis event is available in person and online. Attend in person at the South Chicago Branch 9055 S. Houston. Attend online via ZoomOnly one registration per household is needed. You’ll receive an email with a link to the secure Zoom meeting about 24 hours before the meeting. Questions about attending online events? Check out our Events FAQs. Accessibility Need sign language interpretation or other accessibility assistance for this event? Please call (312) 747-8184 or email access@chipublib.org to request accommodations. Requests must be made at least 14 business days before the event.",
-      "link": "https://chipublib.bibliocommons.com/events/6adb8668901b02002cc49f6c",
-      "image": "http://chipublib.bibliocommons.com/events/uploads/images/full/99509613ca9a1d80ea838fb4c6d8ff79/OBOC.png",
-      "start_date": "2026-11-29T21:00:00+00:00",
-      "end_date": "2026-11-29T22:00:00+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "South Chicago",
-        "street": "S. Houston Avenue",
-        "number": "9055",
-        "city": "Chicago",
-        "state": "IL",
-        "zip": "60617",
-        "details": ""
-      },
-      "registration": {
-        "required": true,
-        "full": false,
-        "capacity": "10",
-        "registered": "1"
-      },
-      "categories": [
-        "One Book, One Chicago",
-        "Book Clubs",
-        "Adults: 18 and up",
-        "English"
-      ],
-      "book": {
-        "title": "Orbital"
-      },
-      "state": "IL",
-      "state_full": "Illinois",
-      "city": "Chicago"
-    },
-    {
-      "id": "6a5fa6fd0d65ac3600413cd7",
-      "title": "Book Clubs of EPL: What Does It Feel Like?",
-      "library": "Edmonton Public Library",
-      "library_slug": "epl",
-      "description": "Love reading? Love to talk about books you've read? Come join us for lively discussions on all types of fiction and non-fiction. We'll feature different titles and authors each month. Come and share your impressions, thoughts and interpretations of a book we have all read. This month we will be reading What Does It Feel Like? by Sophie Kinsella.Eve is a successful novelist who wakes up one day in a hospital bed with no memory of how she got there. Her husband, never far from her side, explains that she has had an operation to remove the large, malignant tumor growing in her brain. As Eve learns to walk, talk, and write again -- and as she wrestles with her diagnosis, and how and when to explain it to her beloved children -- she begins to recall what's most important to her: long walks with her husband's hand clasped firmly around her own, family game nights, and always buying that dress when she sees it. Recounted in brief anecdotes, each one is an attempt to answer the type of impossible questions recognizable to anyone navigating the labyrinth of grief.Please login to your account with your library card and then register to reserve a copy of the book.",
-      "link": "https://epl.bibliocommons.com/events/6a5fa6fd0d65ac3600413cd7",
-      "image": "http://epl.bibliocommons.com/events/uploads/images/full/95cd1a49f5f18d94290bfa673ac63ed1/2020-10-29%2021_31_44-BookClubs_Relaunch_PROOFS_OCT2020_V2.pdf%20-%20Adobe%20Acrobat%20Reader%20DC.png",
-      "start_date": "2026-11-29T21:00:00+00:00",
-      "end_date": "2026-11-29T22:00:00+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "Lois Hole (Callingwood)",
-        "street": "69 Avenue",
-        "number": "17650",
-        "city": "Edmonton",
-        "state": "AB",
-        "zip": "T5T 3X9",
-        "details": ""
-      },
-      "registration": {
-        "required": true,
-        "full": false,
-        "capacity": "15",
-        "registered": "12"
-      },
-      "categories": [
-        "Book Clubs",
-        "Adult",
-        "English"
-      ],
-      "book": {
-        "title": "What Does It Feel Like?"
-      },
-      "state": "AB",
-      "state_full": "Alberta",
-      "city": "Edmonton"
-    },
-    {
-      "id": "6a39d9198d1b82ca9f7bd4b9",
-      "title": "Not Just Cards - Social Games Club",
-      "library": "Christchurch City Libraries NgÄ Kete WÄnanga o Åtautahi",
-      "library_slug": "christchurch",
-      "description": "Mondays at Spreydon Library - Join our group to play Scrabble, Upwords, Chess and Cards, Free, no bookings required",
-      "link": "https://christchurch.bibliocommons.com/events/6a39d9198d1b82ca9f7bd4b9",
-      "image": "http://christchurch.bibliocommons.com/events/uploads/images/full/d5ce1ad9d0ab52d775d26e2aa9832d27/scrabble.jpg",
-      "start_date": "2026-11-30T01:00:00+00:00",
-      "end_date": "2026-11-30T03:00:00+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "Spreydon Library",
-        "street": "Barrington Street",
-        "number": "266",
-        "city": "Spreydon",
-        "state": "Christchurch",
-        "zip": "8024",
-        "details": ""
-      },
-      "registration": {
-        "required": false,
-        "full": false,
-        "capacity": "",
-        "registered": ""
-      },
-      "categories": [
-        "Game Together",
-        "Adults (ages 18+)",
-        "Older adults (ages 60+)",
-        "English"
-      ],
-      "book": null,
-      "state": "Christchurch",
-      "state_full": "Christchurch",
-      "city": "Spreydon"
-    },
-    {
-      "id": "695427abc967cb41207f2243",
-      "title": "English Conversation Club",
-      "library": "Christchurch City Libraries NgÄ Kete WÄnanga o Åtautahi",
-      "library_slug": "christchurch",
-      "description": "The conversation group is a drop in group where anyone is welcome to come and practice conversations in English, in a friendly and relaxed environment. This is not a class, but an opportunity to talk with others in English and to meet new people in the community. Especially good for ESOL learners. Free and no bookings are needed.",
-      "link": "https://christchurch.bibliocommons.com/events/695427abc967cb41207f2243",
-      "image": "http://christchurch.bibliocommons.com/events/uploads/images/full/91ba262d3c1918139997ca7a0a57d1bf/english-conversation-group.jpg",
-      "start_date": "2026-11-30T01:00:00+00:00",
-      "end_date": "2026-11-30T02:00:00+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "Matatiki Hornby Centre",
-        "street": "Smarts Road",
-        "number": "25",
-        "city": "Hornby",
-        "state": "Christchurch",
-        "zip": "8042",
-        "details": ""
-      },
-      "registration": {
-        "required": false,
-        "full": false,
-        "capacity": "",
-        "registered": ""
-      },
-      "categories": [
-        "Culture and language",
-        "Kōrero Together",
-        "Adults (ages 18+)",
-        "English"
-      ],
-      "book": null,
-      "state": "Christchurch",
-      "state_full": "Christchurch",
-      "city": "Hornby"
     },
     {
       "id": "6ae36eaf377296003a4f8231",
@@ -517,7 +290,7 @@
         "required": true,
         "full": false,
         "capacity": "12",
-        "registered": "1"
+        "registered": "3"
       },
       "categories": [
         "Book Clubs",
@@ -626,7 +399,7 @@
         "required": true,
         "full": true,
         "capacity": "22",
-        "registered": "26"
+        "registered": "25"
       },
       "categories": [
         "Educational Support",
@@ -696,9 +469,9 @@
       },
       "registration": {
         "required": true,
-        "full": true,
+        "full": false,
         "capacity": "15",
-        "registered": "15"
+        "registered": "14"
       },
       "categories": [
         "Book Club",
@@ -895,7 +668,7 @@
         "required": true,
         "full": false,
         "capacity": "25",
-        "registered": "17"
+        "registered": "16"
       },
       "categories": [
         "Renaissance Project",
@@ -1085,7 +858,7 @@
         "required": true,
         "full": false,
         "capacity": "15",
-        "registered": "7"
+        "registered": "6"
       },
       "categories": [
         "Native American Heritage",
@@ -1578,7 +1351,7 @@
         "required": true,
         "full": true,
         "capacity": "20",
-        "registered": "21"
+        "registered": "20"
       },
       "categories": [
         "Book Clubs",
@@ -2168,7 +1941,7 @@
         "required": true,
         "full": false,
         "capacity": "15",
-        "registered": "3"
+        "registered": "5"
       },
       "categories": [
         "Book Club",
@@ -5667,7 +5440,7 @@
         "required": true,
         "full": false,
         "capacity": "16",
-        "registered": "10"
+        "registered": "9"
       },
       "categories": [
         "Book Clubs",
@@ -6546,7 +6319,7 @@
         "required": true,
         "full": false,
         "capacity": "14",
-        "registered": "9"
+        "registered": "8"
       },
       "categories": [
         "Book Club",
@@ -6651,7 +6424,7 @@
         "required": true,
         "full": false,
         "capacity": "25",
-        "registered": "19"
+        "registered": "20"
       },
       "categories": [
         "Book Clubs",
@@ -8752,6 +8525,43 @@
       "city": "Covington"
     },
     {
+      "id": "6adfadd3fee2d21deb25dfc3",
+      "title": "Cookie Club",
+      "library": "Chicago Public Library",
+      "library_slug": "chipublib",
+      "description": "Read and relax at our kids-only book club. This book club is for kids who wish to spend an hour reading books they want to read and eating cookies. You have the option to share about what you read with others. Cookies provided. Related games available. For readers 6 and up. This program is part of Chicago Public Library's Jump into Reading initiative. AccessibilityNeed sign language interpretation or other accessibility assistance for this event? Please call (312) 747-8184 or email access@chipublib.org to request accommodations. Requests must be made at least 14 business days before the event.",
+      "link": "https://chipublib.bibliocommons.com/events/6adfadd3fee2d21deb25dfc3",
+      "image": "http://chipublib.bibliocommons.com/events/uploads/images/full/2833e5ec86743aff82c21e245928dc24/BookClubs.png",
+      "start_date": "2026-12-03T22:30:00+00:00",
+      "end_date": "2026-12-03T23:30:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Independence",
+        "street": "N. Elston Avenue",
+        "number": "4024",
+        "city": "Chicago",
+        "state": "IL",
+        "zip": "60618",
+        "details": ""
+      },
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "",
+        "registered": ""
+      },
+      "categories": [
+        "Book Clubs",
+        "Kids: 6 to 13 years",
+        "Tweens: 10 to 13 years",
+        "English"
+      ],
+      "book": null,
+      "state": "IL",
+      "state_full": "Illinois",
+      "city": "Chicago"
+    },
+    {
       "id": "6ace662ea85a2c00337f3287",
       "title": "Teen Manga Club: The Shōjo Society",
       "library": "Charlotte Mecklenburg Library",
@@ -8931,7 +8741,7 @@
         "required": true,
         "full": true,
         "capacity": "15",
-        "registered": "15"
+        "registered": "16"
       },
       "categories": [
         "Book Club",
@@ -9846,6 +9656,43 @@
       "city": "Linwood"
     },
     {
+      "id": "695c588f1e64afd01e52a9ee",
+      "title": "English Conversation Club",
+      "library": "Christchurch City Libraries NgÄ Kete WÄnanga o Åtautahi",
+      "library_slug": "christchurch",
+      "description": "Group sessions to practise conversations in English. This is not a class, but an opportunity to talk with others in English and meet new people. Great for ESOL learners. Every first and second Friday of the month 5.30 - 6.30pm. Free, no bookings required. Location: Auahatanga | Creativity, Level 4, Tūranga",
+      "link": "https://christchurch.bibliocommons.com/events/695c588f1e64afd01e52a9ee",
+      "image": "http://christchurch.bibliocommons.com/events/uploads/images/full/96de52472b119df9953cb73d7fb150c5/conversation-club.jpg",
+      "start_date": "2026-12-04T04:30:00+00:00",
+      "end_date": "2026-12-04T05:30:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Tūranga",
+        "street": "Cathedral Square",
+        "number": "60",
+        "city": "Central Christchurch",
+        "state": "Christchurch",
+        "zip": "8011",
+        "details": "Auahatanga | Creativity, Level 4, Tūranga"
+      },
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "",
+        "registered": ""
+      },
+      "categories": [
+        "Culture and language",
+        "Kōrero Together",
+        "Adults (ages 18+)",
+        "English"
+      ],
+      "book": null,
+      "state": "Christchurch",
+      "state_full": "Christchurch",
+      "city": "Central Christchurch"
+    },
+    {
       "id": "6ae0af12901b02002cc564da",
       "title": "Silent Book Club",
       "library": "Herrick District Library",
@@ -10366,6 +10213,48 @@
       "state": "CA",
       "state_full": "California",
       "city": "San Ramon"
+    },
+    {
+      "id": "6af11dba9b955d531f7e11ac",
+      "title": "Ōmōkihi opening celebration",
+      "library": "Christchurch City Libraries NgÄ Kete WÄnanga o Åtautahi",
+      "library_slug": "christchurch",
+      "description": "Come and visit Ōmōkihi! Experience your new library. Here's a sampling of what's on: Outside Tell your story in our Library Technology VanRelax in a Mānuka Stories story nookListen to a Wā Kōrero: Storytimes at 10am and 1pmGet your face painted (from 11am) Inside Visit Pua | Imagine. Explore. Create.Play chess with the chess clubExplore the libraryBorrow some booksPick up a book bundleHave a drink and a bite to eat at the new Café Elia Ōmōkihi Meet The local Waihoro Spreydon-Cashmere-Heathcote Community Board (10.30 to 11.30am,1.30pm to 2.30pm)Ōmōkihi architects - Ignite Architects (from 12.30pm to 1.30pm)The Library Team How to Get Here By bus You can catch the Number 1 bus and get off at: Stop 23584 (travelling from Cashmere) Stop 23787 (travelling from central city) By bike Bike parking is available on site. By car Onsite parking is limited and there are no EV chargers at this time. Entry to the car park is via Hunter Terrace, which can be accessed from Colombo Street or Malcolm Avenue. Additional street parking is also available along Hunter Terrace. Find out more about Beckenham’s newly rebuilt library and customer service hub Ōmōkihi",
+      "link": "https://christchurch.bibliocommons.com/events/6af11dba9b955d531f7e11ac",
+      "image": "http://christchurch.bibliocommons.com/events/uploads/images/full/dc32bdb1c6508c0243abe66db8782906/Omokihi.jpg",
+      "start_date": "2026-12-04T21:00:00+00:00",
+      "end_date": "2026-12-05T02:00:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Ōmōkihi",
+        "street": "Colombo Street",
+        "number": "66",
+        "city": "Cashmere",
+        "state": "Christchurch",
+        "zip": "8022",
+        "details": ""
+      },
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "",
+        "registered": ""
+      },
+      "categories": [
+        "Community events",
+        "Adults (ages 18+)",
+        "Babies (ages 0-2)",
+        "Kids (ages 5-12)",
+        "New adults (ages 18-24)",
+        "Older adults (ages 60+)",
+        "Preschoolers (ages 2-5)",
+        "Teens (ages 12-18)",
+        "English"
+      ],
+      "book": null,
+      "state": "Christchurch",
+      "state_full": "Christchurch",
+      "city": "Cashmere"
     },
     {
       "id": "6b05d2e28d474500d09804a1",
@@ -11219,7 +11108,7 @@
         "required": true,
         "full": false,
         "capacity": "30",
-        "registered": "6"
+        "registered": "8"
       },
       "categories": [
         "Book Clubs & Author Visits",
@@ -11828,7 +11717,7 @@
         "required": true,
         "full": false,
         "capacity": "12",
-        "registered": "8"
+        "registered": "7"
       },
       "categories": [
         "Book Club",
@@ -12093,7 +11982,7 @@
         "required": true,
         "full": false,
         "capacity": "12",
-        "registered": "2"
+        "registered": "3"
       },
       "categories": [
         "Book Clubs",
@@ -14420,7 +14309,7 @@
         "required": true,
         "full": false,
         "capacity": "15",
-        "registered": "1"
+        "registered": "2"
       },
       "categories": [
         "Book Discussion",
@@ -16231,7 +16120,7 @@
         "required": true,
         "full": false,
         "capacity": "16",
-        "registered": "9"
+        "registered": "10"
       },
       "categories": [
         "Current Events, Lectures, Discussions",
@@ -16470,7 +16359,7 @@
       "title": "French Reading Club (Ages 4 - 8)",
       "library": "Markham Public Library",
       "library_slug": "markham",
-      "description": "Join U+ Education and Markham Library every month for our live French Reading Club from the comfort of your home! This virtual program will be held over Zoom on a monthly basis and will be led by professional language instructors. Together, we will practice our French reading and comprehension skills in a group setting by reading along to classic books selected by the library. Children (4 - 8 years old) can join our beginner storytime where we will focus on introductory concepts such as the French alphabet, colours, and other basic vocabulary.",
+      "description": "Join U+ Education and Markham Library every month for our live French Reading Club from the comfort of your home! This virtual program will be held over Zoom on a monthly basis and will be led by professional language instructors. Together, we will practice our French reading and comprehension skills in a group setting by reading along to classic books selected by the library. Children (4 - 8 years old) can join our beginner storytime where we will focus on introductory concepts such as the French alphabet, colours, and other basic vocabulary._____________Registrants will receive an email with the Zoom link 1 day prior to the program. If you do not receive the Zoom link the day before the program: Check your email inbox and spam folders. If you still cannot find the email, please contact us at mplcommunitylibrarians@markhamlibrary.ca prior to the program start time so we can provide you with the link.",
       "link": "https://markham.bibliocommons.com/events/6a644809f4e5db3d00c422b5",
       "image": "http://markham.bibliocommons.com/events/uploads/images/full/93e330cdaf8bfca4a889c12950d22e1b/18.png",
       "start_date": "2026-12-09T21:00:00+00:00",
@@ -16479,9 +16368,9 @@
       "location": {},
       "registration": {
         "required": true,
-        "full": false,
+        "full": true,
         "capacity": "50",
-        "registered": "40"
+        "registered": "50"
       },
       "categories": [
         "Lifelong Learning",
@@ -16501,7 +16390,7 @@
       "title": "French Reading Club (Ages 9 - 15)",
       "library": "Markham Public Library",
       "library_slug": "markham",
-      "description": "Join U+ Education and Markham Library every month for our live French Reading Club from the comfort of your home! This virtual program will be held over Zoom on a monthly basis and will be led by professional language instructors. Together, we will practice our French reading and comprehension skills in a group setting by reading along to classic books selected by the library. Students (9 - 15 years old) can join our intermediate storytime where we will read more advanced French books and aim to foster conversations in French! *Beginner/Intermediate French is recommended.",
+      "description": "Join U+ Education and Markham Library every month for our live French Reading Club from the comfort of your home! This virtual program will be held over Zoom on a monthly basis and will be led by professional language instructors. Together, we will practice our French reading and comprehension skills in a group setting by reading along to classic books selected by the library. Students (9 - 15 years old) can join our intermediate storytime where we will read more advanced French books and aim to foster conversations in French! *Beginner/Intermediate French is recommended._________________Registrants will receive an email with the Zoom link 1 day prior to the program. If you do not receive the Zoom link the day before the program: Check your email inbox and spam folders. If you still cannot find the email, please contact us at mplcommunitylibrarians@markhamlibrary.ca prior to the program start time so we can provide you with the link.",
       "link": "https://markham.bibliocommons.com/events/6a6447964523092f0032734e",
       "image": "http://markham.bibliocommons.com/events/uploads/images/full/93e330cdaf8bfca4a889c12950d22e1b/18.png",
       "start_date": "2026-12-09T21:30:00+00:00",
@@ -16510,9 +16399,9 @@
       "location": {},
       "registration": {
         "required": true,
-        "full": true,
-        "capacity": "70",
-        "registered": "70"
+        "full": false,
+        "capacity": "80",
+        "registered": "79"
       },
       "categories": [
         "Lifelong Learning",
@@ -17721,7 +17610,7 @@
         "city": "Saratoga",
         "state": "CA",
         "zip": "95070",
-        "details": "Oak or Maple Room"
+        "details": "Orchard or Maple Room"
       },
       "registration": {
         "required": false,
@@ -18424,7 +18313,7 @@
         "required": true,
         "full": false,
         "capacity": "8",
-        "registered": "0"
+        "registered": "1"
       },
       "categories": [
         "Book Clubs",
@@ -18494,9 +18383,9 @@
       },
       "registration": {
         "required": true,
-        "full": false,
+        "full": true,
         "capacity": "8",
-        "registered": "7"
+        "registered": "8"
       },
       "categories": [
         "Book Club",
@@ -19969,7 +19858,7 @@
         "required": true,
         "full": false,
         "capacity": "30",
-        "registered": "4"
+        "registered": "5"
       },
       "categories": [
         "Book Clubs",
@@ -23339,7 +23228,7 @@
         "required": true,
         "full": false,
         "capacity": "30",
-        "registered": "1"
+        "registered": "5"
       },
       "categories": [
         "Book Squad",
@@ -24345,7 +24234,7 @@
         "required": true,
         "full": false,
         "capacity": "20",
-        "registered": "11"
+        "registered": "12"
       },
       "categories": [
         "Book Club",
@@ -24527,7 +24416,7 @@
         "required": true,
         "full": false,
         "capacity": "15",
-        "registered": "6"
+        "registered": "7"
       },
       "categories": [
         "Book Clubs",
@@ -25973,7 +25862,7 @@
         "required": true,
         "full": false,
         "capacity": "15",
-        "registered": "7"
+        "registered": "8"
       },
       "categories": [
         "Book Club",
@@ -26338,9 +26227,9 @@
       },
       "registration": {
         "required": true,
-        "full": true,
+        "full": false,
         "capacity": "15",
-        "registered": "15"
+        "registered": "13"
       },
       "categories": [
         "Book Groups",
@@ -27784,7 +27673,7 @@
         "required": true,
         "full": false,
         "capacity": "15",
-        "registered": "4"
+        "registered": "5"
       },
       "categories": [
         "Book Clubs",
@@ -30015,7 +29904,7 @@
         "required": true,
         "full": false,
         "capacity": "30",
-        "registered": "6"
+        "registered": "8"
       },
       "categories": [
         "Book Club",
@@ -30277,7 +30166,7 @@
         "required": true,
         "full": false,
         "capacity": "60",
-        "registered": "1"
+        "registered": "2"
       },
       "categories": [
         "Arts & Culture",
@@ -30330,6 +30219,43 @@
       "city": "Red Deer"
     },
     {
+      "id": "6af7699a0ad4ed003a02fa5d",
+      "title": "Vocabulary Club: English  Conversation Class",
+      "library": "Edmonton Public Library",
+      "library_slug": "epl",
+      "description": "Join our fun English vocabulary and conversation class at the library! This program is perfect for people who are just starting to learn English. In this class, you'll discover everyday English words and how to use them. You'll practise using these words in conversations and other activities. We'll mainly focus on building your vocabulary, improving your speaking skills, and doing some simple reading. This class is very relaxed and is designed for people whose English skills are at levels 2, 3, or 4 according to the Canadian Language Benchmark (CLB2, CLB 3, CLB 4). It's best for people who can: Understand basic, familiar information.Answer simple questions.Follow easy directions and requests.Respond to straightforward questions.Describe things in a basic way.Understand and find details in short, simple stories.Recognize English letters and numbers.Write down personal information. You don't need to register in advance, but space is limited to 28 participants. Please arrive early to obtain a spot. Love EPL? A free library card gives you access to even more programs, books, eBooks, streaming services, learning tools, and more for every stage of life.",
+      "link": "https://epl.bibliocommons.com/events/6af7699a0ad4ed003a02fa5d",
+      "image": "http://epl.bibliocommons.com/events/uploads/images/full/88dce3167a9d7715dc9cdf981813550c/EnglishLanguageLearners_890x445_May2019.png",
+      "start_date": "2027-01-06T01:00:00+00:00",
+      "end_date": "2027-01-06T02:00:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Whitemud Crossing",
+        "street": "4211 - 106 Street",
+        "number": "145 Whitemud Crossing Shopping Centre,",
+        "city": "Edmonton",
+        "state": "AB",
+        "zip": "T6J 6L7",
+        "details": ""
+      },
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "",
+        "registered": ""
+      },
+      "categories": [
+        "English Language Learners",
+        "Adult",
+        "Newcomers",
+        "English"
+      ],
+      "book": null,
+      "state": "AB",
+      "state_full": "Alberta",
+      "city": "Edmonton"
+    },
+    {
       "id": "6ae4bd729d27a00045547b59",
       "title": "May Movie Night",
       "library": "Arapahoe Libraries",
@@ -30353,7 +30279,7 @@
         "required": true,
         "full": false,
         "capacity": "15",
-        "registered": "7"
+        "registered": "9"
       },
       "categories": [
         "Arts & Entertainment",
@@ -32926,7 +32852,7 @@
         "required": true,
         "full": false,
         "capacity": "15",
-        "registered": "3"
+        "registered": "4"
       },
       "categories": [
         "Books on Tap",
@@ -33507,7 +33433,7 @@
       "title": "French Reading Club (Ages 4 - 8)",
       "library": "Markham Public Library",
       "library_slug": "markham",
-      "description": "Join U+ Education and Markham Library every month for our live French Reading Club from the comfort of your home! This virtual program will be held over Zoom on a monthly basis and will be led by professional language instructors. Together, we will practice our French reading and comprehension skills in a group setting by reading along to classic books selected by the library. Children (4 - 8 years old) can join our beginner storytime where we will focus on introductory concepts such as the French alphabet, colours, and other basic vocabulary.",
+      "description": "Join U+ Education and Markham Library every month for our live French Reading Club from the comfort of your home! This virtual program will be held over Zoom on a monthly basis and will be led by professional language instructors. Together, we will practice our French reading and comprehension skills in a group setting by reading along to classic books selected by the library. Children (4 - 8 years old) can join our beginner storytime where we will focus on introductory concepts such as the French alphabet, colours, and other basic vocabulary._________________Registrants will receive an email with the Zoom link 1 day prior to the program. If you do not receive the Zoom link the day before the program: Check your email inbox and spam folders. If you still cannot find the email, please contact us at mplcommunitylibrarians@markhamlibrary.ca prior to the program start time so we can provide you with the link.",
       "link": "https://markham.bibliocommons.com/events/6aebac9b8389bd86bfa48996",
       "image": "http://markham.bibliocommons.com/events/uploads/images/full/93e330cdaf8bfca4a889c12950d22e1b/18.png",
       "start_date": "2027-01-13T21:00:00+00:00",
@@ -33518,7 +33444,7 @@
         "required": true,
         "full": false,
         "capacity": "50",
-        "registered": "7"
+        "registered": "12"
       },
       "categories": [
         "Lifelong Learning",
@@ -33538,7 +33464,7 @@
       "title": "French Reading Club (Ages 9 - 15)",
       "library": "Markham Public Library",
       "library_slug": "markham",
-      "description": "Join U+ Education and Markham Library every month for our live French Reading Club from the comfort of your home! This virtual program will be held over Zoom on a monthly basis and will be led by professional language instructors. Together, we will practice our French reading and comprehension skills in a group setting by reading along to classic books selected by the library. Students (9 - 15 years old) can join our intermediate storytime where we will read more advanced French books and aim to foster conversations in French! *Beginner/Intermediate French is recommended.",
+      "description": "Join U+ Education and Markham Library every month for our live French Reading Club from the comfort of your home! This virtual program will be held over Zoom on a monthly basis and will be led by professional language instructors. Together, we will practice our French reading and comprehension skills in a group setting by reading along to classic books selected by the library. Students (9 - 15 years old) can join our intermediate storytime where we will read more advanced French books and aim to foster conversations in French! *Beginner/Intermediate French is recommended._________________________Registrants will receive an email with the Zoom link 1 day prior to the program. If you do not receive the Zoom link the day before the program: Check your email inbox and spam folders. If you still cannot find the email, please contact us at mplcommunitylibrarians@markhamlibrary.ca prior to the program start time so we can provide you with the link.",
       "link": "https://markham.bibliocommons.com/events/6aebad3e938566ae4f57884d",
       "image": "http://markham.bibliocommons.com/events/uploads/images/full/93e330cdaf8bfca4a889c12950d22e1b/18.png",
       "start_date": "2027-01-13T21:30:00+00:00",
@@ -33549,7 +33475,7 @@
         "required": true,
         "full": false,
         "capacity": "60",
-        "registered": "11"
+        "registered": "17"
       },
       "categories": [
         "Lifelong Learning",
@@ -36023,7 +35949,7 @@
         "required": true,
         "full": false,
         "capacity": "10",
-        "registered": "3"
+        "registered": "4"
       },
       "categories": [
         "Book Groups",
@@ -36361,7 +36287,7 @@
         "required": true,
         "full": false,
         "capacity": "15",
-        "registered": "5"
+        "registered": "6"
       },
       "categories": [
         "Book Club",
@@ -37020,7 +36946,7 @@
         "required": true,
         "full": false,
         "capacity": "50",
-        "registered": "8"
+        "registered": "9"
       },
       "categories": [
         "Authors, Speakers & Performances",
@@ -39516,7 +39442,7 @@
         "required": true,
         "full": false,
         "capacity": "15",
-        "registered": "3"
+        "registered": "4"
       },
       "categories": [
         "Books on Tap",
@@ -39765,7 +39691,7 @@
       "title": "French Reading Club (Ages 4 - 8)",
       "library": "Markham Public Library",
       "library_slug": "markham",
-      "description": "Join U+ Education and Markham Library every month for our live French Reading Club from the comfort of your home! This virtual program will be held over Zoom on a monthly basis and will be led by professional language instructors. Together, we will practice our French reading and comprehension skills in a group setting by reading along to classic books selected by the library. Children (4 - 8 years old) can join our beginner storytime where we will focus on introductory concepts such as the French alphabet, colours, and other basic vocabulary.",
+      "description": "Join U+ Education and Markham Library every month for our live French Reading Club from the comfort of your home! This virtual program will be held over Zoom on a monthly basis and will be led by professional language instructors. Together, we will practice our French reading and comprehension skills in a group setting by reading along to classic books selected by the library. Children (4 - 8 years old) can join our beginner storytime where we will focus on introductory concepts such as the French alphabet, colours, and other basic vocabulary._______________Registrants will receive an email with the Zoom link 1 day prior to the program. If you do not receive the Zoom link the day before the program: Check your email inbox and spam folders. If you still cannot find the email, please contact us at mplcommunitylibrarians@markhamlibrary.ca prior to the program start time so we can provide you with the link.",
       "link": "https://markham.bibliocommons.com/events/6aebac9b8389bd86bfa48997",
       "image": "http://markham.bibliocommons.com/events/uploads/images/full/93e330cdaf8bfca4a889c12950d22e1b/18.png",
       "start_date": "2027-02-10T21:00:00+00:00",
@@ -39776,7 +39702,7 @@
         "required": true,
         "full": false,
         "capacity": "50",
-        "registered": "7"
+        "registered": "10"
       },
       "categories": [
         "Lifelong Learning",
@@ -39796,7 +39722,7 @@
       "title": "French Reading Club (Ages 9 - 15)",
       "library": "Markham Public Library",
       "library_slug": "markham",
-      "description": "Join U+ Education and Markham Library every month for our live French Reading Club from the comfort of your home! This virtual program will be held over Zoom on a monthly basis and will be led by professional language instructors. Together, we will practice our French reading and comprehension skills in a group setting by reading along to classic books selected by the library. Students (9 - 15 years old) can join our intermediate storytime where we will read more advanced French books and aim to foster conversations in French! *Beginner/Intermediate French is recommended.",
+      "description": "Join U+ Education and Markham Library every month for our live French Reading Club from the comfort of your home! This virtual program will be held over Zoom on a monthly basis and will be led by professional language instructors. Together, we will practice our French reading and comprehension skills in a group setting by reading along to classic books selected by the library. Students (9 - 15 years old) can join our intermediate storytime where we will read more advanced French books and aim to foster conversations in French! *Beginner/Intermediate French is recommended.__________________________Registrants will receive an email with the Zoom link 1 day prior to the program. If you do not receive the Zoom link the day before the program: Check your email inbox and spam folders. If you still cannot find the email, please contact us at mplcommunitylibrarians@markhamlibrary.ca prior to the program start time so we can provide you with the link.",
       "link": "https://markham.bibliocommons.com/events/6aebad3e938566ae4f57884e",
       "image": "http://markham.bibliocommons.com/events/uploads/images/full/93e330cdaf8bfca4a889c12950d22e1b/18.png",
       "start_date": "2027-02-10T21:30:00+00:00",
@@ -39807,7 +39733,7 @@
         "required": true,
         "full": false,
         "capacity": "60",
-        "registered": "7"
+        "registered": "11"
       },
       "categories": [
         "Lifelong Learning",
@@ -43547,6 +43473,42 @@
       "state": "AB",
       "state_full": "Alberta",
       "city": "Red Deer"
+    },
+    {
+      "id": "6b04ea3422b92c0041ac0854",
+      "title": "Diehards Book Club",
+      "library": "Strathcona County Library",
+      "library_slug": "scl",
+      "description": "Join us for lively, book-inspired discussions. Everyone is welcome whether or not you've read this month's book. A limited number of books will be available at the main floor Information Desk one month before the program. Drop-in, no registration required.",
+      "link": "https://scl.bibliocommons.com/events/6b04ea3422b92c0041ac0854",
+      "image": "",
+      "start_date": "2027-03-17T01:00:00+00:00",
+      "end_date": "2027-03-17T02:30:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Strathcona County Library",
+        "street": "Festival Lane",
+        "number": "401",
+        "city": "Sherwood Park",
+        "state": "AB",
+        "zip": "T8A 5P7",
+        "details": "Birch Room"
+      },
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "12",
+        "registered": ""
+      },
+      "categories": [
+        "Book Club",
+        "Adults",
+        "English"
+      ],
+      "book": null,
+      "state": "AB",
+      "state_full": "Alberta",
+      "city": "Sherwood Park"
     },
     {
       "id": "6a89c29a57c264087ad2ee07",
@@ -47666,6 +47628,43 @@
       "state": "MI",
       "state_full": "Michigan",
       "city": "East Lansing"
+    },
+    {
+      "id": "6a7a0755e700090faa693f07",
+      "title": "Mystery Lovers Book Club",
+      "library": "Kenosha Public Library",
+      "library_slug": "mykpl",
+      "description": "Do you love a good mystery? Join us to discuss what mysteries you’ve been reading, learn about new authors, or just come listen. No specific books are designated to read.Suitable for Adults 19+, No Registration Required.",
+      "link": "https://mykpl.bibliocommons.com/events/6a7a0755e700090faa693f07",
+      "image": "http://mykpl.bibliocommons.com/events/uploads/images/full/748d8c5f2b999070585f99106bab5d37/Mystery-Lovers-BC-Club-Page.png",
+      "start_date": "2027-11-08T20:00:00+00:00",
+      "end_date": "2027-11-08T21:00:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "KPL Southwest Neighborhood Library",
+        "street": "38th Ave",
+        "number": "7979",
+        "city": "Kenosha",
+        "state": "WI",
+        "zip": "53142",
+        "details": ""
+      },
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "",
+        "registered": ""
+      },
+      "categories": [
+        "Summer Reading",
+        "Book Club",
+        "Adults",
+        "English"
+      ],
+      "book": null,
+      "state": "WI",
+      "state_full": "Wisconsin",
+      "city": "Kenosha"
     },
     {
       "id": "6afcb10104009d003389279f",
