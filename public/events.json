@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T11:19:30.617496Z",
-  "total_events": 1324,
+  "generated_at": "2026-12-07T12:35:46.019755Z",
+  "total_events": 1337,
   "total_libraries": 63,
   "events": [
     {
@@ -78,375 +78,6 @@
       "state": "Michigan",
       "state_full": "Michigan",
       "city": "Norton Shores"
-    },
-    {
-      "id": "6a8cafa4d4b10d003008cbff",
-      "title": "Theatre Club",
-      "library": "Aurora Public Library",
-      "library_slug": "aurora",
-      "description": "Join us for Theatre Club - where we discuss the themes, staging and production of iconic performance art!",
-      "link": "https://aurora.bibliocommons.com/events/6a8cafa4d4b10d003008cbff",
-      "image": "http://aurora.bibliocommons.com/events/uploads/images/full/ad7217a84e69b3bb2f3bd129488d63a1/TheatreClub.png",
-      "start_date": "2026-12-06T20:00:00+00:00",
-      "end_date": "2026-12-06T21:30:00+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "Aurora Public Library",
-        "street": "Yonge Street",
-        "number": "15145",
-        "city": "Aurora",
-        "state": "Ontario",
-        "zip": "L4G 1M1",
-        "details": "Multi-Use Room"
-      },
-      "registration": {
-        "required": false,
-        "full": false,
-        "capacity": "",
-        "registered": ""
-      },
-      "categories": [
-        "Book Club",
-        "Adults",
-        "Teens",
-        "English"
-      ],
-      "book": null,
-      "state": "Ontario",
-      "state_full": "Ontario",
-      "city": "Aurora"
-    },
-    {
-      "id": "6aecae4c377296003a51472c",
-      "title": "Silent Book Club",
-      "library": "Chicago Public Library",
-      "library_slug": "chipublib",
-      "description": "Readers and introverts unite! Join us for one hour of independent reading of whatever you like. Hang out after to chat about what you're reading (or not, whichever you prefer). Light refreshments will be provided.*We will meet on the terrace (weather permitting).* AccessibilityNeed sign language interpretation or other accessibility assistance for this event? Please call (312) 747-8184 or email access@chipublib.org to request accommodations. Requests must be made at least 14 business days before the event.",
-      "link": "https://chipublib.bibliocommons.com/events/6aecae4c377296003a51472c",
-      "image": "http://chipublib.bibliocommons.com/events/uploads/images/full/2833e5ec86743aff82c21e245928dc24/BookClubs.png",
-      "start_date": "2026-12-06T20:00:00+00:00",
-      "end_date": "2026-12-06T21:30:00+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "Independence",
-        "street": "N. Elston Avenue",
-        "number": "4024",
-        "city": "Chicago",
-        "state": "IL",
-        "zip": "60618",
-        "details": "Study Room, 2nd floor"
-      },
-      "registration": {
-        "required": false,
-        "full": false,
-        "capacity": "",
-        "registered": ""
-      },
-      "categories": [
-        "Book Clubs",
-        "Adults: 18 and up",
-        "English"
-      ],
-      "book": null,
-      "state": "IL",
-      "state_full": "Illinois",
-      "city": "Chicago"
-    },
-    {
-      "id": "6aecb561ebad2200454a9397",
-      "title": "Cookbook Club: Cook Real Hawai'i",
-      "library": "Chicago Public Library",
-      "library_slug": "chipublib",
-      "description": "Join the RJ Daley-Bridgeport Library as we explore various cuisines through different cookbooks. Participants should choose one recipe to prepare and share at the meeting. Attendees will gather, discuss recipes, and enjoy offerings. This month's cookbook is Cook Real Hawai'i by Sheldon Simeon.The story of Hawaiian cooking, by a two-time Top Chef finalist and Fan Favorite, through 100 recipes that embody the beautiful cross-cultural exchange of the islands. On two seasons of Top Chef, Sheldon Simeon established himself as a leading young, creative chef (he was both a finalist and Fan Favorite on both seasons). The role he is even more proud to fill, though, is as the storyteller of Hawaiian cuisine and the many cultures that have come together there to create it: the native Hawaiian traditions, Japanese influences, Portuguese cooking techniques, and dynamic flavors that are closest to Sheldon's heartAccessibilityNeed sign language interpretation or other accessibility assistance for this event? Please call (312) 747-8184 or email access@chipublib.org to request accommodations. Requests must be made at least 14 business days before the event.",
-      "link": "https://chipublib.bibliocommons.com/events/6aecb561ebad2200454a9397",
-      "image": "http://chipublib.bibliocommons.com/events/uploads/images/full/2833e5ec86743aff82c21e245928dc24/BookClubs.png",
-      "start_date": "2026-12-06T20:00:00+00:00",
-      "end_date": "2026-12-06T21:00:00+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "Daley, Richard J.-Bridgeport",
-        "street": "S. Halsted Street",
-        "number": "3400",
-        "city": "Chicago",
-        "state": "IL",
-        "zip": "60608",
-        "details": ""
-      },
-      "registration": {
-        "required": false,
-        "full": false,
-        "capacity": "",
-        "registered": ""
-      },
-      "categories": [
-        "Book Clubs",
-        "Adults: 18 and up",
-        "English"
-      ],
-      "book": {
-        "title": "Cook Real Hawai'i"
-      },
-      "state": "IL",
-      "state_full": "Illinois",
-      "city": "Chicago"
-    },
-    {
-      "id": "6a99c75e3b6c71003e5d90d4",
-      "title": "Club de Lectura en Español: La Vida Breve / Juan Carlos Onetti",
-      "library": "Chicago Public Library",
-      "library_slug": "chipublib",
-      "description": "Únase al club de lectura en Español este mes por una discusion de La Vida Breve por Juan Carlos Onetti. Un programa de Illinois Humanities, el Club de Lectura en Español Enhorabuena se junta mensualmente para discutir libros en Español. Este grupo esta abierto a cualquier adulto interesade en lectura y en discutir lectura con otros adultos. Mande correo para registrarse para obtener detalles por cambios de programa.",
-      "link": "https://chipublib.bibliocommons.com/events/6a99c75e3b6c71003e5d90d4",
-      "image": "http://chipublib.bibliocommons.com/events/uploads/images/full/2833e5ec86743aff82c21e245928dc24/BookClubs.png",
-      "start_date": "2026-12-06T20:00:00+00:00",
-      "end_date": "2026-12-06T22:00:00+00:00",
-      "is_virtual": true,
-      "location": {},
-      "registration": {
-        "required": true,
-        "full": false,
-        "capacity": "30",
-        "registered": "1"
-      },
-      "categories": [
-        "Book Clubs",
-        "Adults: 18 and up",
-        "Spanish"
-      ],
-      "book": null,
-      "state": "",
-      "state_full": "",
-      "city": ""
-    },
-    {
-      "id": "6acae8d8035faf0033dbd697",
-      "title": "Mystery Central Book Club",
-      "library": "Omaha Public Library",
-      "library_slug": "omaha",
-      "description": "Join OPL on the first Sunday of the month for a lively discussion of this month's featured book. See what we're reading and place holds on upcoming titles here. Limited copies of the book are available at the branch. OPL Book Club discussions are led by OPL staff and are open to everyone.",
-      "link": "https://omaha.bibliocommons.com/events/6acae8d8035faf0033dbd697",
-      "image": "",
-      "start_date": "2026-12-06T20:30:00+00:00",
-      "end_date": "2026-12-06T21:30:00+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "Central Library",
-        "street": "Dodge St",
-        "number": "7205",
-        "city": "Omaha",
-        "state": "NE",
-        "zip": "68114",
-        "details": "Community Room"
-      },
-      "registration": {
-        "required": true,
-        "full": true,
-        "capacity": "",
-        "registered": ""
-      },
-      "categories": [
-        "Book Clubs",
-        "Adults",
-        "English"
-      ],
-      "book": {
-        "title": "Club discussions are led",
-        "author": "OPL staff and are open to everyone."
-      },
-      "state": "NE",
-      "state_full": "Nebraska",
-      "city": "Omaha"
-    },
-    {
-      "id": "6aca9794e06996003a82b8cc",
-      "title": "Love Letters to The Dirty South: A Community Conversation with Author Dr. Thao Ha",
-      "library": "San JosÃ© Public Library",
-      "library_slug": "sjpl",
-      "description": "Join us for a community conversation with Dr. Thao Ha, author of Love Letters To The Dirty South. Love Letters to the Dirty South is a memoir about what it means to love, long for, and lose someone incarcerated. A testament to lifelong love, it is also an unflinching depiction of prison culture, a loving portrait of family life in the Vietnamese diaspora community, and a counternarrative to the typical immigrant’s story. Dr. Thao Ha will be in conversation with Eddy Zheng from New Breath Foundation to discuss the entanglement and impacts of the carceral system on the Vietnamese American refugees and their families. Following a brief talk about her journey, the floor will open for an interactive Q&A and refreshments.Copies of the book will be available for purchase by the Friends of the Tully Library and a portion of proceeds will go toward library programs.",
-      "link": "https://sjpl.bibliocommons.com/events/6aca9794e06996003a82b8cc",
-      "image": "http://sjpl.bibliocommons.com/events/uploads/images/full/928d4153187fde51e5ec2f2ce2af53e5/972de1c1-fd71-4df2-bdb9-15ac990fe08b.png",
-      "start_date": "2026-12-06T22:00:00+00:00",
-      "end_date": "2026-12-07T00:00:00+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "Tully",
-        "street": "Tully Rd",
-        "number": "880",
-        "city": "San Jose",
-        "state": "CA",
-        "zip": "95111",
-        "details": ""
-      },
-      "registration": {
-        "required": false,
-        "full": false,
-        "capacity": "150",
-        "registered": ""
-      },
-      "categories": [
-        "AAPI Voices",
-        "Book Clubs & Author Visits",
-        "Adults, ages 18+",
-        "Seniors, ages 65+",
-        "English"
-      ],
-      "book": {
-        "title": "will be available for purchase",
-        "author": "the Friends of the Tully Library and a portion of proceeds will go toward library programs."
-      },
-      "state": "CA",
-      "state_full": "California",
-      "city": "San Jose"
-    },
-    {
-      "id": "6af63ff3e4f7a1002c07787c",
-      "title": "Open Practice: Basketball Book Club",
-      "library": "San JosÃ© Public Library",
-      "library_slug": "sjpl",
-      "description": "Come feel the joy of books, basketball, and new friends!Meet your new team and join in a discussion about Phil Jackson’s book Sacred Hoops: Spiritual Lessons of a Hardwood Warrior.After the discussion, we’ll head over to Roosevelt Park for a basketball clinic and to play beginner-friendly pick up.Reading of the selected book is recommended but not required. Bring your own water and shoes (and an outdoor basketball if you have one!) but don’t feel obligated to play. Stay around to hang out and chat!Registration is recommended but not required.“In basketball—as in life—true joy comes from being fully present in each and every moment, not just when things are going your way.” —Phil Jackson About Open Practice Open Practice is a place for hoopers and book worms to meet new people, discover your next read, and find some inspiration and community. ----------------------------------------------------------",
-      "link": "https://sjpl.bibliocommons.com/events/6af63ff3e4f7a1002c07787c",
-      "image": "http://sjpl.bibliocommons.com/events/uploads/images/full/108fdf9f6c63d811698372402fc2552d/IMG_6561.2.jpg",
-      "start_date": "2026-12-06T23:00:00+00:00",
-      "end_date": "2026-12-07T01:00:00+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "East SJ Carnegie",
-        "street": "E Santa Clara St",
-        "number": "1102",
-        "city": "San Jose",
-        "state": "CA",
-        "zip": "95116",
-        "details": "Community Room"
-      },
-      "registration": {
-        "required": true,
-        "full": false,
-        "capacity": "25",
-        "registered": "7"
-      },
-      "categories": [
-        "Literacy & Learning Services",
-        "Book Clubs & Author Visits",
-        "Adults, ages 18+",
-        "Seniors, ages 65+",
-        "English"
-      ],
-      "book": null,
-      "state": "CA",
-      "state_full": "California",
-      "city": "San Jose"
-    },
-    {
-      "id": "69d5921cad384e40edb98a34",
-      "title": "Philosophy For Life",
-      "library": "Palo Alto City Library",
-      "library_slug": "paloalto",
-      "description": "Philosophy for Life A friendly reading and discussion group at the library, exploring big ideas about how we live and what we value. Why do we believe that success means constant hustle, that more is always better, or that everyone must go it alone? What other ways of thinking might help us make sense of everyday life? Together, we’ll read accessible texts from different philosophical traditions and enjoy open, respectful conversations about the assumptions shaping our world. Open to adults, young adults and seniors. No background in philosophy required—just curiosity and a willingness to talk and listen. We’ll read the following books: Living for Pleasure: An Epicurean Guide to Life by Emily A. Austin A Guide to the Good Life: The Ancient Art of Stoic Joy by William B. Irvine Choosing Freedom: A Kantian Guide to Life by Karen Stohr On Being and Becoming: an Existentialist Approach to Life by Jennifer Anna Gosetti-Ferencei Blooming in the Ruins: How Mexican Philosophy Can Guide Us Toward the Good Life by Carlos Alberto Sánchez We’ll meet every first and third Sunday at the Rinconada Library from 3:30 PM to 4:45 PM. In order to ensure an engaging discussion in which all can participate, attendance is limited to registrants. If the maximum capacity has been reached, please join the waitlist and you will be notified if you have been added to the group. Also, if you need to cancel your registration, please do so by 6:00pm the Thursday before the meeting so people on the waitlist can be registered.*A detailed list of readings for each meeting can be found on the library calendar under the date of the corresponding meeting. Moderated by Natalia & Lottie, PACL staff.For December 6th: Topic: Epicurus’s Challenge to Our Society: Raising a Tranquil Child “The wise man will marry and beget children, as Epicurus tells us in Problems and his work On Nature; but he will marry according to his station in life, whatever it may be.” Diogenes Laertius, Lives of Eminent Philosophers, 10:119. “Natural wealth is limited and easily obtained; the riches of idle fancies go on forever.” Principal Doctrine 15. “Some men spend their whole life furnishing for themselves the things proper to life without realizing that at our birth each of us was poured a moral brew to drink.” Vatican Sayings 30. Literature: Living for Pleasure. An Epicurean Guide to Life by Emily A. Austin. Ch. 17 (pp. 180-190). Some Questions to Discuss: In our society, how realistic is Emily Austin’s Epicurean plan for raising a child?What are possible impediments to the realization of her plan?What are possible solutions for overcoming these obstacles?",
-      "link": "https://paloalto.bibliocommons.com/events/69d5921cad384e40edb98a34",
-      "image": "http://paloalto.bibliocommons.com/events/uploads/images/full/a0d47a04f0848f52cbe764d478253405/IMG_5142.jpg",
-      "start_date": "2026-12-06T23:30:00+00:00",
-      "end_date": "2026-12-07T00:45:00+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "Rinconada Library",
-        "street": "Newell Rd.",
-        "number": "1213",
-        "city": "Palo Alto",
-        "state": "CA",
-        "zip": "94303",
-        "details": "Embarcadero Room"
-      },
-      "registration": {
-        "required": true,
-        "full": true,
-        "capacity": "15",
-        "registered": "17"
-      },
-      "categories": [
-        "Book Clubs",
-        "Community Conversations",
-        "Adults",
-        "Seniors",
-        "English"
-      ],
-      "book": null,
-      "state": "CA",
-      "state_full": "California",
-      "city": "Palo Alto"
-    },
-    {
-      "id": "695427abc967cb41207f2244",
-      "title": "English Conversation Club",
-      "library": "Christchurch City Libraries NgÄ Kete WÄnanga o Åtautahi",
-      "library_slug": "christchurch",
-      "description": "The conversation group is a drop in group where anyone is welcome to come and practice conversations in English, in a friendly and relaxed environment. This is not a class, but an opportunity to talk with others in English and to meet new people in the community. Especially good for ESOL learners. Free and no bookings are needed.",
-      "link": "https://christchurch.bibliocommons.com/events/695427abc967cb41207f2244",
-      "image": "http://christchurch.bibliocommons.com/events/uploads/images/full/91ba262d3c1918139997ca7a0a57d1bf/english-conversation-group.jpg",
-      "start_date": "2026-12-07T01:00:00+00:00",
-      "end_date": "2026-12-07T02:00:00+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "Matatiki Hornby Centre",
-        "street": "Smarts Road",
-        "number": "25",
-        "city": "Hornby",
-        "state": "Christchurch",
-        "zip": "8042",
-        "details": ""
-      },
-      "registration": {
-        "required": false,
-        "full": false,
-        "capacity": "",
-        "registered": ""
-      },
-      "categories": [
-        "Culture and language",
-        "Kōrero Together",
-        "Adults (ages 18+)",
-        "English"
-      ],
-      "book": null,
-      "state": "Christchurch",
-      "state_full": "Christchurch",
-      "city": "Hornby"
-    },
-    {
-      "id": "6a39d9198d1b82ca9f7bd4ba",
-      "title": "Not Just Cards - Social Games Club",
-      "library": "Christchurch City Libraries NgÄ Kete WÄnanga o Åtautahi",
-      "library_slug": "christchurch",
-      "description": "Mondays at Ōmōkihi - Join our group to play Scrabble, Upwords, Chess and Cards, Free, no bookings required",
-      "link": "https://christchurch.bibliocommons.com/events/6a39d9198d1b82ca9f7bd4ba",
-      "image": "http://christchurch.bibliocommons.com/events/uploads/images/full/d5ce1ad9d0ab52d775d26e2aa9832d27/scrabble.jpg",
-      "start_date": "2026-12-07T01:00:00+00:00",
-      "end_date": "2026-12-07T03:00:00+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "Ōmōkihi",
-        "street": "Colombo Street",
-        "number": "66",
-        "city": "Cashmere",
-        "state": "Christchurch",
-        "zip": "8022",
-        "details": "Te Heru o Kahukura"
-      },
-      "registration": {
-        "required": false,
-        "full": false,
-        "capacity": "",
-        "registered": ""
-      },
-      "categories": [
-        "Game Together",
-        "Adults (ages 18+)",
-        "Older adults (ages 60+)",
-        "English"
-      ],
-      "book": null,
-      "state": "Christchurch",
-      "state_full": "Christchurch",
-      "city": "Cashmere"
     },
     {
       "id": "6ada5071377296003a4dcf4b",
@@ -1003,7 +634,7 @@
         "required": true,
         "full": false,
         "capacity": "12",
-        "registered": "4"
+        "registered": "5"
       },
       "categories": [
         "Book Clubs",
@@ -1372,7 +1003,7 @@
         "required": true,
         "full": false,
         "capacity": "12",
-        "registered": "6"
+        "registered": "7"
       },
       "categories": [
         "Book Club",
@@ -1439,7 +1070,7 @@
         "required": true,
         "full": false,
         "capacity": "15",
-        "registered": "1"
+        "registered": "0"
       },
       "categories": [
         "Book Clubs",
@@ -2106,7 +1737,7 @@
         "required": true,
         "full": false,
         "capacity": "60",
-        "registered": "22"
+        "registered": "24"
       },
       "categories": [
         "Family Action Network (FAN)",
@@ -2184,7 +1815,7 @@
         "required": true,
         "full": true,
         "capacity": "30",
-        "registered": "47"
+        "registered": "46"
       },
       "categories": [
         "Book Club",
@@ -2222,7 +1853,7 @@
         "required": true,
         "full": false,
         "capacity": "20",
-        "registered": "10"
+        "registered": "7"
       },
       "categories": [
         "Book & Movie Clubs",
@@ -5181,7 +4812,7 @@
         "required": true,
         "full": false,
         "capacity": "15",
-        "registered": "8"
+        "registered": "7"
       },
       "categories": [
         "Book Clubs",
@@ -5687,7 +5318,7 @@
         "required": true,
         "full": false,
         "capacity": "20",
-        "registered": "8"
+        "registered": "9"
       },
       "categories": [
         "Book Clubs",
@@ -6228,7 +5859,7 @@
         "required": true,
         "full": false,
         "capacity": "16",
-        "registered": "13"
+        "registered": "14"
       },
       "categories": [
         "Current Events, Lectures, Discussions",
@@ -6340,7 +5971,7 @@
         "required": true,
         "full": false,
         "capacity": "20",
-        "registered": "4"
+        "registered": "5"
       },
       "categories": [
         "Book & Movie Clubs",
@@ -8372,7 +8003,7 @@
         "required": true,
         "full": false,
         "capacity": "25",
-        "registered": "3"
+        "registered": "4"
       },
       "categories": [
         "Book Clubs & Author Visits",
@@ -9300,7 +8931,7 @@
         "required": true,
         "full": false,
         "capacity": "100",
-        "registered": "10"
+        "registered": "11"
       },
       "categories": [
         "Author Visits & Book Clubs",
@@ -11073,6 +10704,80 @@
       "city": "Chicago"
     },
     {
+      "id": "692e03241b0dca3d00df4374",
+      "title": "Adult Book Discussion: Miss Benson's Beetle",
+      "library": "Chicago Public Library",
+      "library_slug": "chipublib",
+      "description": "Join the Walker Branch on the 2nd Thursday of each month at 6:30 pm for book discussions for adults. The December book selection is Miss Benson's Beetle by Rachel Joyce.You may pick up a copy of the next title after each discussion at the Walker Branch circulation desk. AccessibilityNeed sign language interpretation or other accessibility assistance for this event? Please call (312) 747-8184 or email access@chipublib.org to request accommodations. Requests must be made at least 14 business days before the event.",
+      "link": "https://chipublib.bibliocommons.com/events/692e03241b0dca3d00df4374",
+      "image": "http://chipublib.bibliocommons.com/events/uploads/images/full/2833e5ec86743aff82c21e245928dc24/BookClubs.png",
+      "start_date": "2026-12-11T00:30:00+00:00",
+      "end_date": "2026-12-11T01:30:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Walker",
+        "street": "S. Hoyne Avenue",
+        "number": "11071",
+        "city": "Chicago",
+        "state": "IL",
+        "zip": "60643",
+        "details": "Adult Octagon Room"
+      },
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "",
+        "registered": ""
+      },
+      "categories": [
+        "Book Clubs",
+        "Adults: 18 and up",
+        "English"
+      ],
+      "book": null,
+      "state": "IL",
+      "state_full": "Illinois",
+      "city": "Chicago"
+    },
+    {
+      "id": "6afc8b18d7e98e002c5369d5",
+      "title": "The Thursday Night Supper Club: Discover a Recipe, Cook and Share",
+      "library": "Chicago Public Library",
+      "library_slug": "chipublib",
+      "description": "For our last book for the year, we’ll be looking at the cookbook: Bring it! Tried and True Recipes for Potlucks and Casual Entertaining Accessibility Need sign language interpretation or other accessibility assistance for this event? Please call (312) 747-8184 or email access@chipublib.org to request accommodations. Requests must be made at least 14 business days before the event.",
+      "link": "https://chipublib.bibliocommons.com/events/6afc8b18d7e98e002c5369d5",
+      "image": "http://chipublib.bibliocommons.com/events/uploads/images/full/2833e5ec86743aff82c21e245928dc24/BookClubs.png",
+      "start_date": "2026-12-11T00:30:00+00:00",
+      "end_date": "2026-12-11T01:30:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Roden",
+        "street": "N. Northwest Highway",
+        "number": "6083",
+        "city": "Chicago",
+        "state": "IL",
+        "zip": "60631",
+        "details": ""
+      },
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "20",
+        "registered": ""
+      },
+      "categories": [
+        "Book Clubs",
+        "Adults: 18 and up",
+        "English"
+      ],
+      "book": {
+        "title": "Bring it! Tried and True Recipes for Potlucks and Casual Entertaining"
+      },
+      "state": "IL",
+      "state_full": "Illinois",
+      "city": "Chicago"
+    },
+    {
       "id": "6ae40355de300e00451de891",
       "title": "Graphic Novel Book Club",
       "library": "Hennepin County Library",
@@ -11188,6 +10893,34 @@
       "state": "MN",
       "state_full": "Minnesota",
       "city": "Excelsior,"
+    },
+    {
+      "id": "6ad0fcd6a85a2c00337fbda8",
+      "title": "Kids' Evening Read Aloud",
+      "library": "Chicago Public Library",
+      "library_slug": "chipublib",
+      "description": "Pop on your pajamas, get comfy and listen to Ms. Mary from the West Town Branch read aloud the book The Great Mouse Detective: Basil of Baker Street by Eve Titus over four Thursday evenings. For ages 6 and up. How to AttendThis event takes place on Zoom. Register by the start of the last event. Only one registration per household is needed. You’ll receive an email with a link to the secure Zoom meeting about 24 hours before the meeting. Automatic transcription is included in all CPL events using Zoom. AccessibilityNeed sign language interpretation or other accessibility assistance for this event? Please call (312) 747-8184 or email access@chipublib.org to request accommodations. Requests must be made at least 14 business days before the event. Attending CPL Online EventsQuestions about attending online events? Check out our Events FAQs.",
+      "link": "https://chipublib.bibliocommons.com/events/6ad0fcd6a85a2c00337fbda8",
+      "image": "http://chipublib.bibliocommons.com/events/uploads/images/full/2833e5ec86743aff82c21e245928dc24/BookClubs.png",
+      "start_date": "2026-12-11T01:00:00+00:00",
+      "end_date": "2026-12-11T01:30:00+00:00",
+      "is_virtual": true,
+      "location": {},
+      "registration": {
+        "required": true,
+        "full": false,
+        "capacity": "80",
+        "registered": "7"
+      },
+      "categories": [
+        "Book Clubs",
+        "Kids: 6 to 13 years",
+        "English"
+      ],
+      "book": null,
+      "state": "",
+      "state_full": "",
+      "city": ""
     },
     {
       "id": "6ac424eb9abb62002c6c7b86",
@@ -13746,7 +13479,7 @@
         "required": true,
         "full": false,
         "capacity": "15",
-        "registered": "0"
+        "registered": "1"
       },
       "categories": [
         "Book Club",
@@ -14026,6 +13759,81 @@
       "state": "Christchurch",
       "state_full": "Christchurch",
       "city": "Hornby"
+    },
+    {
+      "id": "6a39d9198d1b82ca9f7bd4bb",
+      "title": "Not Just Cards - Social Games Club",
+      "library": "Christchurch City Libraries NgÄ Kete WÄnanga o Åtautahi",
+      "library_slug": "christchurch",
+      "description": "Mondays at Ōmōkihi - Join our group to play Scrabble, Upwords, Chess and Cards, Free, no bookings required",
+      "link": "https://christchurch.bibliocommons.com/events/6a39d9198d1b82ca9f7bd4bb",
+      "image": "http://christchurch.bibliocommons.com/events/uploads/images/full/d5ce1ad9d0ab52d775d26e2aa9832d27/scrabble.jpg",
+      "start_date": "2026-12-14T01:00:00+00:00",
+      "end_date": "2026-12-14T03:00:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Ōmōkihi",
+        "street": "Colombo Street",
+        "number": "66",
+        "city": "Cashmere",
+        "state": "Christchurch",
+        "zip": "8022",
+        "details": "Te Heru o Kahukura"
+      },
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "",
+        "registered": ""
+      },
+      "categories": [
+        "Game Together",
+        "Adults (ages 18+)",
+        "Older adults (ages 60+)",
+        "English"
+      ],
+      "book": null,
+      "state": "Christchurch",
+      "state_full": "Christchurch",
+      "city": "Cashmere"
+    },
+    {
+      "id": "6a7951dc9006f753531630cc",
+      "title": "LGBTQ+ Book Club",
+      "library": "Christchurch City Libraries NgÄ Kete WÄnanga o Åtautahi",
+      "library_slug": "christchurch",
+      "description": "This is a book club for people interested in LGBTQ+ stories to share, discover, and discuss their favourite titles and authors. Bring along a book you're excited to talk about - a library book, your own copy, an eBook, Audiobook, or just as a fond memory.Held on the second Monday of the month at 6pm on Auahatanga | Creativity, Level 4, Tūranga. Free, no bookings required. Check out past reading lists.Browse all book clubs and reading groups at your libraries.",
+      "link": "https://christchurch.bibliocommons.com/events/6a7951dc9006f753531630cc",
+      "image": "http://christchurch.bibliocommons.com/events/uploads/images/full/aef67869828e4897ec235b4fe8590be8/LGBTQ-book-club.jpg",
+      "start_date": "2026-12-14T05:00:00+00:00",
+      "end_date": "2026-12-14T06:00:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Tūranga",
+        "street": "Cathedral Square",
+        "number": "60",
+        "city": "Central Christchurch",
+        "state": "Christchurch",
+        "zip": "8011",
+        "details": "Auahatanga | Creativity, Level 4, Tūranga"
+      },
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "",
+        "registered": ""
+      },
+      "categories": [
+        "Read Together: Book Clubs",
+        "Books and reading",
+        "Adults (ages 18+)",
+        "New adults (ages 18-24)",
+        "English"
+      ],
+      "book": null,
+      "state": "Christchurch",
+      "state_full": "Christchurch",
+      "city": "Central Christchurch"
     },
     {
       "id": "6ada5071377296003a4dcf4c",
@@ -15255,7 +15063,7 @@
         "required": true,
         "full": false,
         "capacity": "15",
-        "registered": "8"
+        "registered": "9"
       },
       "categories": [
         "Book Clubs & Author Visits",
@@ -17670,7 +17478,7 @@
         "required": true,
         "full": false,
         "capacity": "15",
-        "registered": "12"
+        "registered": "13"
       },
       "categories": [
         "Book Clubs",
@@ -18344,7 +18152,7 @@
         "required": true,
         "full": false,
         "capacity": "12",
-        "registered": "0"
+        "registered": "2"
       },
       "categories": [
         "Book Club",
@@ -18381,7 +18189,7 @@
         "required": true,
         "full": false,
         "capacity": "30",
-        "registered": "6"
+        "registered": "7"
       },
       "categories": [
         "Book Club",
@@ -18418,7 +18226,7 @@
         "required": true,
         "full": false,
         "capacity": "20",
-        "registered": "13"
+        "registered": "14"
       },
       "categories": [
         "Book Club",
@@ -19154,7 +18962,7 @@
         "required": true,
         "full": false,
         "capacity": "12",
-        "registered": "2"
+        "registered": "4"
       },
       "categories": [
         "Book Club",
@@ -20965,7 +20773,7 @@
         "required": true,
         "full": false,
         "capacity": "15",
-        "registered": "4"
+        "registered": "5"
       },
       "categories": [
         "Book Club",
@@ -21259,7 +21067,7 @@
         "required": true,
         "full": false,
         "capacity": "15",
-        "registered": "2"
+        "registered": "3"
       },
       "categories": [
         "Books and Media",
@@ -21822,7 +21630,7 @@
         "required": true,
         "full": false,
         "capacity": "10",
-        "registered": "1"
+        "registered": "2"
       },
       "categories": [
         "Book Club",
@@ -25753,7 +25561,7 @@
         "required": true,
         "full": false,
         "capacity": "30",
-        "registered": "10"
+        "registered": "11"
       },
       "categories": [
         "Book Club",
@@ -26131,6 +25939,42 @@
       "city": "Littleton"
     },
     {
+      "id": "6ac56ca9ebad2200454391cb",
+      "title": "Under the Dundee Sun Book Club",
+      "library": "Omaha Public Library",
+      "library_slug": "omaha",
+      "description": "Join OPL on the first Tuesday of the month for a lively discussion of this month's featured book. See what we're reading and place holds on upcoming titles here. Limited copies of the book are available at the A.V. Sorensen Branch. OPL Book Club discussions are led by OPL staff and are open to everyone. All Omaha Public Library locations are wheelchair accessible. Need sign language interpretation or other accessibility assistance for this event? Please email Nancy Novotny at NNovotny@omahalibrary.org to request accommodation. Requests must be made at least five business days before the activity or event.",
+      "link": "https://omaha.bibliocommons.com/events/6ac56ca9ebad2200454391cb",
+      "image": "",
+      "start_date": "2027-01-05T22:00:00+00:00",
+      "end_date": "2027-01-05T23:00:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "A.V. Sorensen Branch",
+        "street": "Cass St.",
+        "number": "4808",
+        "city": "Omaha",
+        "state": "NE",
+        "zip": "68132",
+        "details": "Under the Dundee Sun Book Club is held in the art classroom on the first floor."
+      },
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "",
+        "registered": ""
+      },
+      "categories": [
+        "Book Clubs",
+        "Adults",
+        "English"
+      ],
+      "book": null,
+      "state": "NE",
+      "state_full": "Nebraska",
+      "city": "Omaha"
+    },
+    {
       "id": "6a338eb94407827f8aa5bc34",
       "title": "Community Meeting: River Readers Book Club",
       "library": "Pima County Public Library",
@@ -26378,7 +26222,7 @@
         "required": true,
         "full": false,
         "capacity": "15",
-        "registered": "10"
+        "registered": "11"
       },
       "categories": [
         "Arts & Entertainment",
@@ -28070,7 +27914,7 @@
         "required": true,
         "full": false,
         "capacity": "30",
-        "registered": "10"
+        "registered": "11"
       },
       "categories": [
         "Book Clubs",
@@ -30000,7 +29844,7 @@
         "required": true,
         "full": false,
         "capacity": "35",
-        "registered": "6"
+        "registered": "7"
       },
       "categories": [
         "Adult Literacy/ESL",
@@ -30087,6 +29931,34 @@
       "state": "CA",
       "state_full": "California",
       "city": "Fairfax"
+    },
+    {
+      "id": "6b11b55a9c9b72011cf5bd2d",
+      "title": "*Virtual* Rose's Book Club",
+      "library": "San JosÃ© Public Library",
+      "library_slug": "sjpl",
+      "description": "Join us for the monthly meeting of Rose's Book Club! Our meetings are the 2nd Tuesday of every month at 6:30pm. We read and discuss different books each month. Here is the book list for 2027: January 12 - Origin by Dan Brown (461p)February 9 - Silicon Valley ReadsMarch 9 - Good Boy: My Life in Seven Dogs by Jennifer Finney Boylan (249p)April 13 - Land by Maggie O’Farrell (383p)May 11 - Black Cake by Charmaine Wilkerson (398p)June 8 - Whistler by Ann Patchett (295p)July 13 - The Things We Never Say by Elizabeth Strout (203p)August 10 - Theo of Golden by Allen Levi (387p)September 14 - More Than Enough by Anna Quindlen (240p)October 12 - Before the Coffee Gets Cold by Toshikazu Kawaguchi (286p)November 9 - Captive of the Labyrinth: Sarah L. Winchester, heiress to the rifle fortune by Mary Jo Ignoffo (297p)December 14 - Chicago by Brian Doyle (309p) This is a free event. After registration, you will receive an email with the meeting invitation about 24 hours before the event begins. If you do not receive this email, please check your email's spam folder. For more information, please contact the Rose Garden Branch Library.",
+      "link": "https://sjpl.bibliocommons.com/events/6b11b55a9c9b72011cf5bd2d",
+      "image": "http://sjpl.bibliocommons.com/events/uploads/images/full/0d9f673a66567daa6f7eb21dbfbbf3ba/sjplbe_rosesbook.jpg",
+      "start_date": "2027-01-13T02:30:00+00:00",
+      "end_date": "2027-01-13T03:45:00+00:00",
+      "is_virtual": true,
+      "location": {},
+      "registration": {
+        "required": true,
+        "full": false,
+        "capacity": "20",
+        "registered": "0"
+      },
+      "categories": [
+        "Book Clubs & Author Visits",
+        "Adults, ages 18+",
+        "English"
+      ],
+      "book": null,
+      "state": "",
+      "state_full": "",
+      "city": ""
     },
     {
       "id": "6ac3f401ebad220045434111",
@@ -30337,7 +30209,7 @@
         "required": true,
         "full": false,
         "capacity": "10",
-        "registered": "2"
+        "registered": "3"
       },
       "categories": [
         "Book clubs",
@@ -31146,6 +31018,42 @@
       "city": ""
     },
     {
+      "id": "6b11b9319baf65084fd47ef1",
+      "title": "Santa Teresa Book Club (Hybrid)",
+      "library": "San JosÃ© Public Library",
+      "library_slug": "sjpl",
+      "description": "The Santa Teresa Book Club discusses works of general interest, fiction, or historical fiction. The club meets from 1:00 p.m. to 3:00 p.m. on the second Thursday January through November. Meetings are usually held in the Community Room at the Santa Teresa Branch Library in San Jose.The book club offers participants the opportunity to log in through Zoom and attend virtually. The link will be sent out 24 hours before the meeting starts. If you do not receive the invite, please check your junk mail folder first and then contact the librarian listed on this event for assistance. ADA Accommodation Requests",
+      "link": "https://sjpl.bibliocommons.com/events/6b11b9319baf65084fd47ef1",
+      "image": "http://sjpl.bibliocommons.com/events/uploads/images/full/eef8bbcc7ae1f8a97f858c71fe3c2851/sjplbet_bookauthor.png",
+      "start_date": "2027-01-14T21:00:00+00:00",
+      "end_date": "2027-01-14T23:00:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Santa Teresa",
+        "street": "International Circle",
+        "number": "290",
+        "city": "San Jose",
+        "state": "CA",
+        "zip": "95119",
+        "details": "Community Room"
+      },
+      "registration": {
+        "required": true,
+        "full": false,
+        "capacity": "100",
+        "registered": "0"
+      },
+      "categories": [
+        "Book Clubs & Author Visits",
+        "Adults, ages 18+",
+        "English"
+      ],
+      "book": null,
+      "state": "CA",
+      "state_full": "California",
+      "city": "San Jose"
+    },
+    {
       "id": "6afce587899b6100331461c5",
       "title": "Manga and Graphic Novel Club",
       "library": "Palm Beach County Library System",
@@ -31848,7 +31756,7 @@
         "required": true,
         "full": false,
         "capacity": "12",
-        "registered": "8"
+        "registered": "9"
       },
       "categories": [
         "Book Clubs",
@@ -34242,6 +34150,44 @@
       "city": "St. Louis"
     },
     {
+      "id": "6b1588fff73c4c0284f54e90",
+      "title": "Novato Thursday Evening Mystery Book Club: The Crow Trap by Ann Cleeves",
+      "library": "Marin County Free Library",
+      "library_slug": "marinlibrary",
+      "description": "Join others at the Novato Library Thursday Evening Mystery Book Club on Thursday, January 21st, 6:30-7:30 p.m. for a volunteer-led discussion of The Crow Trap by Ann Cleeves. Everyone is welcome to attend this free event, no registration is required. Request a copy of the book online or ask at the main desk of the Novato Library for assistance in placing a hold. View in catalog to see multiple available formats for The Crow Trap.",
+      "link": "https://marinlibrary.bibliocommons.com/events/6b1588fff73c4c0284f54e90",
+      "image": "http://marinlibrary.bibliocommons.com/events/uploads/images/full/cdb2c4cf4c89438e4a96108b736c30f6/bookkclubsandauthoreventsbanner.png",
+      "start_date": "2027-01-22T02:30:00+00:00",
+      "end_date": "2027-01-22T03:30:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Novato",
+        "street": "Novato Blvd",
+        "number": "1720",
+        "city": "Novato",
+        "state": "CA",
+        "zip": "94947",
+        "details": ""
+      },
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "",
+        "registered": ""
+      },
+      "categories": [
+        "Book Clubs and Author Events",
+        "Adults",
+        "English"
+      ],
+      "book": {
+        "title": "The Crow Trap"
+      },
+      "state": "CA",
+      "state_full": "California",
+      "city": "Novato"
+    },
+    {
       "id": "6aa02096aafa610029624508",
       "title": "Homeschool Hangout | Discover a New Hobby",
       "library": "Stark Library",
@@ -34399,6 +34345,43 @@
       "city": "West Palm Beach"
     },
     {
+      "id": "6b15f0ccc3c08a00336a1dd7",
+      "title": "Business Book Club: Pitch",
+      "library": "Frisco Public Library",
+      "library_slug": "friscolibrary",
+      "description": "Meets monthly to discuss current business, management, and personal professional growth books. There will be a discussion regarding the topics within the chosen book each month to help further business ventures and other personal goals. The Business Book Club meets on the 4th Saturday of each month at 10:00am in Creativity Commons in the Lobby.",
+      "link": "https://friscolibrary.bibliocommons.com/events/6b15f0ccc3c08a00336a1dd7",
+      "image": "http://friscolibrary.bibliocommons.com/events/uploads/images/full/53dc2e315f90c72849ce66fa6acac796/BookClubsandReadingEvents942x235.jpg",
+      "start_date": "2027-01-23T16:00:00+00:00",
+      "end_date": "2027-01-23T17:30:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Frisco Library",
+        "street": "Dallas Pkwy",
+        "number": "8000",
+        "city": "Frisco",
+        "state": "TX",
+        "zip": "75034",
+        "details": "Creativity Commons"
+      },
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "",
+        "registered": ""
+      },
+      "categories": [
+        "Book Clubs & Reading Events",
+        "Career Development",
+        "Adults",
+        "English"
+      ],
+      "book": null,
+      "state": "TX",
+      "state_full": "Texas",
+      "city": "Frisco"
+    },
+    {
       "id": "6aea43f75ea4c386b3ec7820",
       "title": "Tail Wagging Readers",
       "library": "Lawrence Public Library",
@@ -34542,6 +34525,45 @@
       "state": "",
       "state_full": "",
       "city": ""
+    },
+    {
+      "id": "6b156f7407051e1bd0b00568",
+      "title": "Friendship Club",
+      "library": "Richmond Hill Public Library",
+      "library_slug": "rhpl",
+      "description": "Join us each month to take part in various activities adapted for adults with diverse abilities. Play games, talk about books, work on art projects, and more! Support workers welcome. This program is for adults and teens with diverse abilities.",
+      "link": "https://rhpl.bibliocommons.com/events/6b156f7407051e1bd0b00568",
+      "image": "http://rhpl.bibliocommons.com/events/uploads/images/full/d932e1a33d6fccd83eb612735a33811f/FriendshipClub(1).png",
+      "start_date": "2027-01-25T15:30:00+00:00",
+      "end_date": "2027-01-25T16:30:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Central Branch",
+        "street": "Atkinson Street",
+        "number": "1",
+        "city": "Richmond Hill",
+        "state": "ON",
+        "zip": "L4C 0H5",
+        "details": "Location: Room C, 2nd Floor."
+      },
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "",
+        "registered": ""
+      },
+      "categories": [
+        "Crafts & DIY",
+        "Drop-In Program",
+        "Games & Activities",
+        "Adults",
+        "Teens",
+        "English"
+      ],
+      "book": null,
+      "state": "ON",
+      "state_full": "Ontario",
+      "city": "Richmond Hill"
     },
     {
       "id": "6b0335226aae8314dada1ffa",
@@ -35245,6 +35267,34 @@
       "city": "Evanston"
     },
     {
+      "id": "6b15ecbe6c2ff6003a13321e",
+      "title": "Reader's Choice: The Correspondent",
+      "library": "Frisco Public Library",
+      "library_slug": "friscolibrary",
+      "description": "Meets monthly to discuss fiction and non-fiction books.Reader's Choice members meet the 4th Tuesday of every month at 7 p.m. using Zoom. Click here to join this month's meeting. (Link available after previous month's meeting.) Meeting ID: TBDPasscode: TBD The Correspondent",
+      "link": "https://friscolibrary.bibliocommons.com/events/6b15ecbe6c2ff6003a13321e",
+      "image": "http://friscolibrary.bibliocommons.com/events/uploads/images/full/53dc2e315f90c72849ce66fa6acac796/BookClubsandReadingEvents942x235.jpg",
+      "start_date": "2027-01-27T01:00:00+00:00",
+      "end_date": "2027-01-27T02:00:00+00:00",
+      "is_virtual": true,
+      "location": {},
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "",
+        "registered": ""
+      },
+      "categories": [
+        "Book Clubs & Reading Events",
+        "Adults",
+        "English"
+      ],
+      "book": null,
+      "state": "",
+      "state_full": "",
+      "city": ""
+    },
+    {
       "id": "6ae0fc0c89c59785520c776e",
       "title": "High Intermediate ESL Book Club - The Mostly True Story of Tanner & Louise",
       "library": "Pleasanton Public Library",
@@ -35917,6 +35967,44 @@
       "city": "Red Deer"
     },
     {
+      "id": "6b1588ca6aa6bd003a33062a",
+      "title": "Novato Wednesday Evening Book Club: Say Nothing by Patrick Radden Keefe",
+      "library": "Marin County Free Library",
+      "library_slug": "marinlibrary",
+      "description": "Join others at the Novato Library Wednesday Evening Book Club on Wednesday, January 27th, 6:30-7:30 pm for a volunteer-led discussion of Say Nothing: A True Story of Murder and Memory in Northern Ireland by Patrick Radden Keefe.. Everyone is welcome to attend this free event, no registration is required. Request a copy of the book online or ask at the main desk of the Novato Library for assistance in placing a hold.View in catalog to see multiple available formats...Say Nothing: A True Story of Murder and Memory in Northern Ireland.",
+      "link": "https://marinlibrary.bibliocommons.com/events/6b1588ca6aa6bd003a33062a",
+      "image": "http://marinlibrary.bibliocommons.com/events/uploads/images/full/cdb2c4cf4c89438e4a96108b736c30f6/bookkclubsandauthoreventsbanner.png",
+      "start_date": "2027-01-28T02:30:00+00:00",
+      "end_date": "2027-01-28T03:30:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Novato",
+        "street": "Novato Blvd",
+        "number": "1720",
+        "city": "Novato",
+        "state": "CA",
+        "zip": "94947",
+        "details": ""
+      },
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "",
+        "registered": ""
+      },
+      "categories": [
+        "Book Clubs and Author Events",
+        "Adults",
+        "English"
+      ],
+      "book": {
+        "title": "Say Nothing: A True Story of Murder and Memory in Northern Ireland"
+      },
+      "state": "CA",
+      "state_full": "California",
+      "city": "Novato"
+    },
+    {
       "id": "6ae68bfd198b996a80a99a9d",
       "title": "Other Worlds: Online Speculative Fiction Book Club",
       "library": "Tacoma Public Library",
@@ -36353,9 +36441,9 @@
       "title": "Short Story Social",
       "library": "Palo Alto City Library",
       "library_slug": "paloalto",
-      "description": "Love the idea of a book club but don’t have time for a whole novel? Want to challenge yourself by reading deeply into a short piece of text? Just really love short stories and want to share the love with others? Join our Short Story Social, a relaxed \"book club\" for short-story fans and busy readers. We read from multiple genres including fiction, mystery, sci-fi, fantasy and even the occasional ghost story. We primarily read contemporary short stories but may read classics on occasion. Each discussion focuses on one story (no more than 40 pages). If time allows, we may discuss other stories in the collection but it is not necessary to have read them all to participate. Discussions are held virtually on the last Thursday of each month on Zoom. Participate from anywhere—jump in late or leave early if needed! Whether you're a regular Paris Review reader or haven't read a short story since high school, we hope to see you at our next Short Story Social!Registration is required to receive the Zoom meeting link. January's selection is \"Annunciation\" from Lauren Groff's 2026 collection Brawler.2027 Reading List January: \"Annunciation\" by Lauren Groff in Brawler February: \"Sweat\" by Zora Neale Hurston in Hitting a Straight Lick with a Crooked Stick March: \"The Wedding Dresses\" by Louise Erdrich in Python's Kiss April: \"Exhalation\" by Ted Chiang in Exhalation May: \"The Anthropologist's Kid\" by Ruth Ozeki in The Typing Lady",
+      "description": "Love the idea of a book club but don’t have time for a whole novel? Want to challenge yourself by reading deeply into a short piece of text? Just really love short stories and want to share the love with others? Join our Short Story Social, a relaxed \"book club\" for short-story fans and busy readers. We read from multiple genres including fiction, mystery, sci-fi, fantasy and even the occasional ghost story. We primarily read contemporary short stories but may read classics on occasion. Each discussion focuses on one story (no more than 40 pages). If time allows, we may discuss other stories in the collection but it is not necessary to have read them all to participate. Discussions are held virtually on the last Thursday of each month on Zoom. Participate from anywhere—jump in late or leave early if needed! Whether you're a regular Paris Review reader or haven't read a short story since high school, we hope to see you at our next Short Story Social!Registration is required to receive the Zoom meeting link. January's selection is \"Annunciation\" from Lauren Groff's 2026 collection Brawler. 2027 Reading List January: \"Annunciation\" by Lauren Groff in Brawler February: \"Sweat\" by Zora Neale Hurston in Hitting a Straight Lick with a Crooked Stick March: \"The Wedding Dresses\" by Louise Erdrich in Python's Kiss April: \"Exhalation\" by Ted Chiang in Exhalation May: \"The Anthropologist's Kid\" by Ruth Ozeki in The Typing Lady",
       "link": "https://paloalto.bibliocommons.com/events/6ae3e04896ec3a003addf965",
-      "image": "http://paloalto.bibliocommons.com/events/uploads/images/full/442babcba022df263f83b5745d4ee751/brawler.jpg",
+      "image": "http://paloalto.bibliocommons.com/events/uploads/images/full/4b3fbb95fc27bc307911f7519a88ed66/biblioevent-book-club.png",
       "start_date": "2027-01-29T02:30:00+00:00",
       "end_date": "2027-01-29T03:30:00+00:00",
       "is_virtual": true,
@@ -36516,7 +36604,7 @@
         "required": true,
         "full": false,
         "capacity": "12",
-        "registered": "8"
+        "registered": "9"
       },
       "categories": [
         "Book Clubs",
@@ -38696,6 +38784,42 @@
       "city": "Oakland"
     },
     {
+      "id": "6b15e827c3c08a00336a1c5c",
+      "title": "Undead & UnRead: Piranesi",
+      "library": "Frisco Public Library",
+      "library_slug": "friscolibrary",
+      "description": "Meets monthly to discuss science fiction, horror, and fantasy books. Undead & UnRead members meet the 2nd Tuesday of every month at 7 p.m. in Creativity Commons on Level 1. Are you unable to attend an in-person meeting? You can still join the discussion online in Zoom. Click here to join the discussion online. (Link available after previous month's meeting.) Meeting ID: TBDPasscode: TBD Piranesi",
+      "link": "https://friscolibrary.bibliocommons.com/events/6b15e827c3c08a00336a1c5c",
+      "image": "http://friscolibrary.bibliocommons.com/events/uploads/images/full/53dc2e315f90c72849ce66fa6acac796/BookClubsandReadingEvents942x235.jpg",
+      "start_date": "2027-02-10T01:00:00+00:00",
+      "end_date": "2027-02-10T02:30:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Frisco Library",
+        "street": "Dallas Pkwy",
+        "number": "8000",
+        "city": "Frisco",
+        "state": "TX",
+        "zip": "75034",
+        "details": "Creativity Commons"
+      },
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "",
+        "registered": ""
+      },
+      "categories": [
+        "Book Clubs & Reading Events",
+        "Adults",
+        "English"
+      ],
+      "book": null,
+      "state": "TX",
+      "state_full": "Texas",
+      "city": "Frisco"
+    },
+    {
       "id": "6ae0fc0c89c59785520c7770",
       "title": "High Intermediate ESL Book Club - The Mostly True Story of Tanner & Louise",
       "library": "Pleasanton Public Library",
@@ -38906,7 +39030,7 @@
         "required": true,
         "full": false,
         "capacity": "10",
-        "registered": "2"
+        "registered": "3"
       },
       "categories": [
         "Book clubs",
@@ -40850,6 +40974,45 @@
       "city": "Norton Shores"
     },
     {
+      "id": "6b156f7407051e1bd0b00569",
+      "title": "Friendship Club",
+      "library": "Richmond Hill Public Library",
+      "library_slug": "rhpl",
+      "description": "Join us each month to take part in various activities adapted for adults with diverse abilities. Play games, talk about books, work on art projects, and more! Support workers welcome. This program is for adults and teens with diverse abilities.",
+      "link": "https://rhpl.bibliocommons.com/events/6b156f7407051e1bd0b00569",
+      "image": "http://rhpl.bibliocommons.com/events/uploads/images/full/d932e1a33d6fccd83eb612735a33811f/FriendshipClub(1).png",
+      "start_date": "2027-02-22T15:30:00+00:00",
+      "end_date": "2027-02-22T16:30:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Central Branch",
+        "street": "Atkinson Street",
+        "number": "1",
+        "city": "Richmond Hill",
+        "state": "ON",
+        "zip": "L4C 0H5",
+        "details": "Location: Room C, 2nd Floor."
+      },
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "",
+        "registered": ""
+      },
+      "categories": [
+        "Crafts & DIY",
+        "Drop-In Program",
+        "Games & Activities",
+        "Adults",
+        "Teens",
+        "English"
+      ],
+      "book": null,
+      "state": "ON",
+      "state_full": "Ontario",
+      "city": "Richmond Hill"
+    },
+    {
       "id": "6aea253aad40276591560d03",
       "title": "APL Afternoon Book Club",
       "library": "Aurora Public Library",
@@ -41323,6 +41486,34 @@
       "state": "Ontario",
       "state_full": "Ontario",
       "city": "Richmond Hill"
+    },
+    {
+      "id": "6b15ed14dd08a118e2fbfaa6",
+      "title": "Reader's Choice: Drive Your Plow Over the Bones of the Dead",
+      "library": "Frisco Public Library",
+      "library_slug": "friscolibrary",
+      "description": "Meets monthly to discuss fiction and non-fiction books.Reader's Choice members meet the 4th Tuesday of every month at 7 p.m. using Zoom. Click here to join this month's meeting. (Link available after previous month's meeting.) Meeting ID: TBDPasscode: TBD Drive your Plow Over the Bones of the Dead",
+      "link": "https://friscolibrary.bibliocommons.com/events/6b15ed14dd08a118e2fbfaa6",
+      "image": "http://friscolibrary.bibliocommons.com/events/uploads/images/full/53dc2e315f90c72849ce66fa6acac796/BookClubsandReadingEvents942x235.jpg",
+      "start_date": "2027-02-24T01:00:00+00:00",
+      "end_date": "2027-02-24T02:00:00+00:00",
+      "is_virtual": true,
+      "location": {},
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "",
+        "registered": ""
+      },
+      "categories": [
+        "Book Clubs & Reading Events",
+        "Adults",
+        "English"
+      ],
+      "book": null,
+      "state": "",
+      "state_full": "",
+      "city": ""
     },
     {
       "id": "6b11bb2112cb5700450a4477",
@@ -41915,9 +42106,9 @@
       "title": "Short Story Social",
       "library": "Palo Alto City Library",
       "library_slug": "paloalto",
-      "description": "Love the idea of a book club but don’t have time for a whole novel? Want to challenge yourself by reading deeply into a short piece of text? Just really love short stories and want to share the love with others? Join our Short Story Social, a relaxed \"book club\" for short-story fans and busy readers. We read from multiple genres including fiction, mystery, sci-fi, fantasy and even the occasional ghost story. We primarily read contemporary short stories but may read classics on occasion. Each discussion focuses on one story (no more than 40 pages). If time allows, we may discuss other stories in the collection but it is not necessary to have read them all to participate. Discussions are held virtually on the last Thursday of each month on Zoom. Participate from anywhere—jump in late or leave early if needed! Whether you're a regular Paris Review reader or haven't read a short story since high school, we hope to see you at our next Short Story Social!Registration is required to receive the Zoom meeting link. 2027 Reading ListJanuary: \"Annunciation\" by Lauren Groff in BrawlerFebruary: \"Sweat\" by Zora Neale Hurston in Hitting a Straight Lick with a Crooked StickMarch: \"The Wedding Dresses\" by Louise Erdrich in Python's KissApril: \"Exhalation\" by Ted Chiang in Exhalation May: \"The Anthropologist's Kid\" by Ruth Ozeki in The Typing Lady",
+      "description": "Love the idea of a book club but don’t have time for a whole novel? Want to challenge yourself by reading deeply into a short piece of text? Just really love short stories and want to share the love with others? Join our Short Story Social, a relaxed \"book club\" for short-story fans and busy readers. We read from multiple genres including fiction, mystery, sci-fi, fantasy and even the occasional ghost story. We primarily read contemporary short stories but may read classics on occasion. Each discussion focuses on one story (no more than 40 pages). If time allows, we may discuss other stories in the collection but it is not necessary to have read them all to participate. Discussions are held virtually on the last Thursday of each month on Zoom. Participate from anywhere—jump in late or leave early if needed! Whether you're a regular Paris Review reader or haven't read a short story since high school, we hope to see you at our next Short Story Social!Registration is required to receive the Zoom meeting link. January's selection is \"Annunciation\" from Lauren Groff's 2026 collection Brawler. 2027 Reading List January: \"Annunciation\" by Lauren Groff in Brawler February: \"Sweat\" by Zora Neale Hurston in Hitting a Straight Lick with a Crooked Stick March: \"The Wedding Dresses\" by Louise Erdrich in Python's Kiss April: \"Exhalation\" by Ted Chiang in Exhalation May: \"The Anthropologist's Kid\" by Ruth Ozeki in The Typing Lady",
       "link": "https://paloalto.bibliocommons.com/events/6ae3e04896ec3a003addf966",
-      "image": "http://paloalto.bibliocommons.com/events/uploads/images/full/af967abcf10ce81f7a90d667c7f0cb07/hittingastraightlick....jpg",
+      "image": "http://paloalto.bibliocommons.com/events/uploads/images/full/4b3fbb95fc27bc307911f7519a88ed66/biblioevent-book-club.png",
       "start_date": "2027-02-26T02:30:00+00:00",
       "end_date": "2027-02-26T03:30:00+00:00",
       "is_virtual": true,
@@ -41939,42 +42130,6 @@
       "state": "",
       "state_full": "",
       "city": ""
-    },
-    {
-      "id": "6aeb9afc9b955d531f7d1dac",
-      "title": "CANCELED: Book Club Test",
-      "library": "Frisco Public Library",
-      "library_slug": "friscolibrary",
-      "description": "Text",
-      "link": "https://friscolibrary.bibliocommons.com/events/6aeb9afc9b955d531f7d1dac",
-      "image": "http://friscolibrary.bibliocommons.com/events/uploads/images/full/53dc2e315f90c72849ce66fa6acac796/BookClubsandReadingEvents942x235.jpg",
-      "start_date": "2027-02-26T14:00:00+00:00",
-      "end_date": "2027-02-26T15:00:00+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "Frisco Library",
-        "street": "Dallas Pkwy",
-        "number": "8000",
-        "city": "Frisco",
-        "state": "TX",
-        "zip": "75034",
-        "details": ""
-      },
-      "registration": {
-        "required": false,
-        "full": false,
-        "capacity": "",
-        "registered": ""
-      },
-      "categories": [
-        "Book Clubs & Reading Events",
-        "Adults",
-        "English"
-      ],
-      "book": null,
-      "state": "TX",
-      "state_full": "Texas",
-      "city": "Frisco"
     },
     {
       "id": "6b0f1fd37716d90049f179d4",
@@ -43190,6 +43345,42 @@
       "city": "Guelph"
     },
     {
+      "id": "6b15e8aac3c08a00336a1c60",
+      "title": "Undead & UnRead: The Calculating Stars",
+      "library": "Frisco Public Library",
+      "library_slug": "friscolibrary",
+      "description": "Meets monthly to discuss science fiction, horror, and fantasy books. Undead & UnRead members meet the 2nd Tuesday of every month at 7 p.m. in Creativity Commons on Level 1. Are you unable to attend an in-person meeting? You can still join the discussion online in Zoom. Click here to join the discussion online. (Link available after previous month's meeting.) Meeting ID: TBDPasscode: TBD The Calculating Stars",
+      "link": "https://friscolibrary.bibliocommons.com/events/6b15e8aac3c08a00336a1c60",
+      "image": "http://friscolibrary.bibliocommons.com/events/uploads/images/full/53dc2e315f90c72849ce66fa6acac796/BookClubsandReadingEvents942x235.jpg",
+      "start_date": "2027-03-10T01:00:00+00:00",
+      "end_date": "2027-03-10T02:30:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Frisco Library",
+        "street": "Dallas Pkwy",
+        "number": "8000",
+        "city": "Frisco",
+        "state": "TX",
+        "zip": "75034",
+        "details": "Creativity Commons"
+      },
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "",
+        "registered": ""
+      },
+      "categories": [
+        "Book Clubs & Reading Events",
+        "Adults",
+        "English"
+      ],
+      "book": null,
+      "state": "TX",
+      "state_full": "Texas",
+      "city": "Frisco"
+    },
+    {
       "id": "6afef1a9682b471c94d08e6e",
       "title": "SFF Book Club: As You Wake, Break the Shell",
       "library": "Marin County Free Library",
@@ -43288,7 +43479,7 @@
         "required": true,
         "full": false,
         "capacity": "10",
-        "registered": "2"
+        "registered": "3"
       },
       "categories": [
         "Book clubs",
@@ -44715,6 +44906,34 @@
       "city": "Sherwood Park"
     },
     {
+      "id": "6b15ed5fdd08a118e2fbfaac",
+      "title": "Reader's Choice: The Mountains We Call Home",
+      "library": "Frisco Public Library",
+      "library_slug": "friscolibrary",
+      "description": "Meets monthly to discuss fiction and non-fiction books.Reader's Choice members meet the 4th Tuesday of every month at 7 p.m. using Zoom. Click here to join this month's meeting. (Link available after previous month's meeting.) Meeting ID: TBDPasscode: TBD The Mountains We Call Home",
+      "link": "https://friscolibrary.bibliocommons.com/events/6b15ed5fdd08a118e2fbfaac",
+      "image": "http://friscolibrary.bibliocommons.com/events/uploads/images/full/53dc2e315f90c72849ce66fa6acac796/BookClubsandReadingEvents942x235.jpg",
+      "start_date": "2027-03-24T00:00:00+00:00",
+      "end_date": "2027-03-24T01:00:00+00:00",
+      "is_virtual": true,
+      "location": {},
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "",
+        "registered": ""
+      },
+      "categories": [
+        "Book Clubs & Reading Events",
+        "Adults",
+        "English"
+      ],
+      "book": null,
+      "state": "",
+      "state_full": "",
+      "city": ""
+    },
+    {
       "id": "6b11c1e1821b6e002c0dff9d",
       "title": "Books on Tap",
       "library": "Tacoma Public Library",
@@ -44833,9 +45052,9 @@
       "title": "Short Story Social",
       "library": "Palo Alto City Library",
       "library_slug": "paloalto",
-      "description": "Love the idea of a book club but don’t have time for a whole novel? Want to challenge yourself by reading deeply into a short piece of text? Just really love short stories and want to share the love with others? Join our Short Story Social, a relaxed \"book club\" for short-story fans and busy readers. We read from multiple genres including fiction, mystery, sci-fi, fantasy and even the occasional ghost story. We primarily read contemporary short stories but may read classics on occasion. Each discussion focuses on one story (no more than 40 pages). If time allows, we may discuss other stories in the collection but it is not necessary to have read them all to participate. Discussions are held virtually on the last Thursday of each month on Zoom. Participate from anywhere—jump in late or leave early if needed! Whether you're a regular Paris Review reader or haven't read a short story since high school, we hope to see you at our next Short Story Social!Registration is required to receive the Zoom meeting link. 2027 Reading ListJanuary: \"Annunciation\" by Lauren Groff in BrawlerFebruary: \"Sweat\" by Zora Neale Hurston in Hitting a Straight Lick with a Crooked StickMarch: \"The Wedding Dresses\" by Louise Erdrich in Python's KissApril: \"Exhalation\" by Ted Chiang in Exhalation May: \"The Anthropologist's Kid\" by Ruth Ozeki in The Typing Lady",
+      "description": "Love the idea of a book club but don’t have time for a whole novel? Want to challenge yourself by reading deeply into a short piece of text? Just really love short stories and want to share the love with others? Join our Short Story Social, a relaxed \"book club\" for short-story fans and busy readers. We read from multiple genres including fiction, mystery, sci-fi, fantasy and even the occasional ghost story. We primarily read contemporary short stories but may read classics on occasion. Each discussion focuses on one story (no more than 40 pages). If time allows, we may discuss other stories in the collection but it is not necessary to have read them all to participate. Discussions are held virtually on the last Thursday of each month on Zoom. Participate from anywhere—jump in late or leave early if needed! Whether you're a regular Paris Review reader or haven't read a short story since high school, we hope to see you at our next Short Story Social!Registration is required to receive the Zoom meeting link. January's selection is \"Annunciation\" from Lauren Groff's 2026 collection Brawler. 2027 Reading List January: \"Annunciation\" by Lauren Groff in Brawler February: \"Sweat\" by Zora Neale Hurston in Hitting a Straight Lick with a Crooked Stick March: \"The Wedding Dresses\" by Louise Erdrich in Python's Kiss April: \"Exhalation\" by Ted Chiang in Exhalation May: \"The Anthropologist's Kid\" by Ruth Ozeki in The Typing Lady",
       "link": "https://paloalto.bibliocommons.com/events/6ae3e04896ec3a003addf967",
-      "image": "http://paloalto.bibliocommons.com/events/uploads/images/full/982fda8bdc9edfd8a22d7a42fb4b0617/python'skiss.jpg",
+      "image": "http://paloalto.bibliocommons.com/events/uploads/images/full/4b3fbb95fc27bc307911f7519a88ed66/biblioevent-book-club.png",
       "start_date": "2027-03-26T01:30:00+00:00",
       "end_date": "2027-03-26T02:30:00+00:00",
       "is_virtual": true,
@@ -45477,6 +45696,42 @@
       "city": "Kenosha"
     },
     {
+      "id": "6b045ba522b92c0041abdc70",
+      "title": "Shiguang Chinese Literary Circle: Where Books, Memories, and Stories Come Together",
+      "library": "Aurora Public Library",
+      "library_slug": "aurora",
+      "description": "Welcome to Shiguang, a warm and welcoming space for those who share a love of Chinese literature and language. Whether you enjoy poetry, novels, essays, or reflections on life, join us to explore books, exchange ideas, revisit cherished memories, and share the stories of our lives — including our journeys to Canada. Through reading, conversation, and friendship, we hope to create a place where memories are treasured, connections grow, and the spirit finds a home. Come discover Shiguang! Language: Mandarin Chinese Tuesdays January 12, February 16, March 9, April 13, May 18 and June 15, 2027, 12:00-3:00pm Location: Aurora Public Library, Multiuse Room Contact: WeChat ID: wxid_j78mif6bnfp22 拾光書社 · 華文書香天地以書會友，拾光同⾏。歡迎來到拾光書社！無論你來⾃哪裡，無論你喜歡詩歌、⼩說、散文，還是⽣活哲思，都歡迎來到這裡，與志趣相投的朋友⼀起品讀好書、暢談⼈⽣、分享回憶，也可以講述或書寫⾃⼰的移民故事。讓我們在濃濃書香中，交流思想，分享⽣活，感受文化的溫暖，在輕鬆⾃在的氛圍中，安頓⼼靈。歡迎加⼊拾光書社！活動時間： 每月⼀次，週⼆ 12૒00–3૒00 PM活動⽇期： 2026年：11月10⽇、12月8⽇ 2027年：1月12⽇、2月16⽇、3月9⽇、4月13⽇、5月18⽇、6月15⽇活動地點： Aurora Public Library 多功能活動室语言： 国语聯絡⽅式： 微信 WeChat ID: wxid_j78mif6bnfp2",
+      "link": "https://aurora.bibliocommons.com/events/6b045ba522b92c0041abdc70",
+      "image": "http://aurora.bibliocommons.com/events/uploads/images/full/5887b060d5ce328f35bea236279202d4/MandarinBookClub.png",
+      "start_date": "2027-04-13T16:00:00+00:00",
+      "end_date": "2027-04-13T19:00:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Aurora Public Library",
+        "street": "Yonge Street",
+        "number": "15145",
+        "city": "Aurora",
+        "state": "Ontario",
+        "zip": "L4G 1M1",
+        "details": "Multiuse Room"
+      },
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "",
+        "registered": ""
+      },
+      "categories": [
+        "Book Club",
+        "Adults",
+        "Mandarin"
+      ],
+      "book": null,
+      "state": "Ontario",
+      "state_full": "Ontario",
+      "city": "Aurora"
+    },
+    {
       "id": "6a7a289a1d5d03c3a6bba906",
       "title": "Call-In Book Club",
       "library": "Kenosha Public Library",
@@ -45584,6 +45839,42 @@
       "state": "MI",
       "state_full": "Michigan",
       "city": "East Lansing"
+    },
+    {
+      "id": "6b15e907d1d542002ccbed78",
+      "title": "Undead & UnRead: They Bloom at Night",
+      "library": "Frisco Public Library",
+      "library_slug": "friscolibrary",
+      "description": "Meets monthly to discuss science fiction, horror, and fantasy books. Undead & UnRead members meet the 2nd Tuesday of every month at 7 p.m. in Creativity Commons on Level 1. Are you unable to attend an in-person meeting? You can still join the discussion online in Zoom. Click here to join the discussion online. (Link available after previous month's meeting.) Meeting ID: TBDPasscode: TBD They Bloom at Night",
+      "link": "https://friscolibrary.bibliocommons.com/events/6b15e907d1d542002ccbed78",
+      "image": "http://friscolibrary.bibliocommons.com/events/uploads/images/full/53dc2e315f90c72849ce66fa6acac796/BookClubsandReadingEvents942x235.jpg",
+      "start_date": "2027-04-14T00:00:00+00:00",
+      "end_date": "2027-04-14T01:30:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Frisco Library",
+        "street": "Dallas Pkwy",
+        "number": "8000",
+        "city": "Frisco",
+        "state": "TX",
+        "zip": "75034",
+        "details": "Creativity Commons"
+      },
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "",
+        "registered": ""
+      },
+      "categories": [
+        "Book Clubs & Reading Events",
+        "Adults",
+        "English"
+      ],
+      "book": null,
+      "state": "TX",
+      "state_full": "Texas",
+      "city": "Frisco"
     },
     {
       "id": "6a89c29a57c264087ad2ee0b",
@@ -46262,6 +46553,34 @@
       "city": "Roseville"
     },
     {
+      "id": "6b15ed9ec3c08a00336a1d9c",
+      "title": "Reader's Choice: This is Happiness",
+      "library": "Frisco Public Library",
+      "library_slug": "friscolibrary",
+      "description": "Meets monthly to discuss fiction and non-fiction books.Reader's Choice members meet the 4th Tuesday of every month at 7 p.m. using Zoom. Click here to join this month's meeting. (Link available after previous month's meeting.) Meeting ID: TBDPasscode: TBD This Is Happiness",
+      "link": "https://friscolibrary.bibliocommons.com/events/6b15ed9ec3c08a00336a1d9c",
+      "image": "http://friscolibrary.bibliocommons.com/events/uploads/images/full/53dc2e315f90c72849ce66fa6acac796/BookClubsandReadingEvents942x235.jpg",
+      "start_date": "2027-04-28T00:00:00+00:00",
+      "end_date": "2027-04-28T01:00:00+00:00",
+      "is_virtual": true,
+      "location": {},
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "",
+        "registered": ""
+      },
+      "categories": [
+        "Book Clubs & Reading Events",
+        "Adults",
+        "English"
+      ],
+      "book": null,
+      "state": "",
+      "state_full": "",
+      "city": ""
+    },
+    {
       "id": "6a89c29a57c264087ad2ee0d",
       "title": "Next Chapter Book Club",
       "library": "Glenview Public Library",
@@ -46304,9 +46623,9 @@
       "title": "Short Story Social",
       "library": "Palo Alto City Library",
       "library_slug": "paloalto",
-      "description": "Love the idea of a book club but don’t have time for a whole novel? Want to challenge yourself by reading deeply into a short piece of text? Just really love short stories and want to share the love with others? Join our Short Story Social, a relaxed \"book club\" for short-story fans and busy readers. We read from multiple genres including fiction, mystery, sci-fi, fantasy and even the occasional ghost story. We primarily read contemporary short stories but may read classics on occasion. Each discussion focuses on one story (no more than 40 pages). If time allows, we may discuss other stories in the collection but it is not necessary to have read them all to participate. Discussions are held virtually on the last Thursday of each month on Zoom. Participate from anywhere—jump in late or leave early if needed! Whether you're a regular Paris Review reader or haven't read a short story since high school, we hope to see you at our next Short Story Social!Registration is required to receive the Zoom meeting link. 2027 Reading ListJanuary: \"Annunciation\" by Lauren Groff in BrawlerFebruary: \"Sweat\" by Zora Neale Hurston in Hitting a Straight Lick with a Crooked StickMarch: \"The Wedding Dresses\" by Louise Erdrich in Python's KissApril: \"Exhalation\" by Ted Chiang in Exhalation May: \"The Anthropologist's Kid\" by Ruth Ozeki in The Typing Lady",
+      "description": "Love the idea of a book club but don’t have time for a whole novel? Want to challenge yourself by reading deeply into a short piece of text? Just really love short stories and want to share the love with others? Join our Short Story Social, a relaxed \"book club\" for short-story fans and busy readers. We read from multiple genres including fiction, mystery, sci-fi, fantasy and even the occasional ghost story. We primarily read contemporary short stories but may read classics on occasion. Each discussion focuses on one story (no more than 40 pages). If time allows, we may discuss other stories in the collection but it is not necessary to have read them all to participate. Discussions are held virtually on the last Thursday of each month on Zoom. Participate from anywhere—jump in late or leave early if needed! Whether you're a regular Paris Review reader or haven't read a short story since high school, we hope to see you at our next Short Story Social!Registration is required to receive the Zoom meeting link. January's selection is \"Annunciation\" from Lauren Groff's 2026 collection Brawler. 2027 Reading List January: \"Annunciation\" by Lauren Groff in Brawler February: \"Sweat\" by Zora Neale Hurston in Hitting a Straight Lick with a Crooked Stick March: \"The Wedding Dresses\" by Louise Erdrich in Python's Kiss April: \"Exhalation\" by Ted Chiang in Exhalation May: \"The Anthropologist's Kid\" by Ruth Ozeki in The Typing Lady",
       "link": "https://paloalto.bibliocommons.com/events/6ae3e04896ec3a003addf968",
-      "image": "http://paloalto.bibliocommons.com/events/uploads/images/full/e2e1dc146de04c1f1033516f035a754a/exhalation.jpg",
+      "image": "http://paloalto.bibliocommons.com/events/uploads/images/full/4b3fbb95fc27bc307911f7519a88ed66/biblioevent-book-club.png",
       "start_date": "2027-04-30T01:30:00+00:00",
       "end_date": "2027-04-30T02:30:00+00:00",
       "is_virtual": true,
@@ -46584,6 +46903,42 @@
       "state": "MI",
       "state_full": "Michigan",
       "city": "East Lansing"
+    },
+    {
+      "id": "6b15e95bd1d542002ccbed88",
+      "title": "Undead & UnRead: The Fifth Season",
+      "library": "Frisco Public Library",
+      "library_slug": "friscolibrary",
+      "description": "Meets monthly to discuss science fiction, horror, and fantasy books. Undead & UnRead members meet the 2nd Tuesday of every month at 7 p.m. in Creativity Commons on Level 1. Are you unable to attend an in-person meeting? You can still join the discussion online in Zoom. Click here to join the discussion online. (Link available after previous month's meeting.) Meeting ID: TBDPasscode: TBD The Fifth Season",
+      "link": "https://friscolibrary.bibliocommons.com/events/6b15e95bd1d542002ccbed88",
+      "image": "http://friscolibrary.bibliocommons.com/events/uploads/images/full/53dc2e315f90c72849ce66fa6acac796/BookClubsandReadingEvents942x235.jpg",
+      "start_date": "2027-05-12T00:00:00+00:00",
+      "end_date": "2027-05-12T01:30:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Frisco Library",
+        "street": "Dallas Pkwy",
+        "number": "8000",
+        "city": "Frisco",
+        "state": "TX",
+        "zip": "75034",
+        "details": "Creativity Commons"
+      },
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "",
+        "registered": ""
+      },
+      "categories": [
+        "Book Clubs & Reading Events",
+        "Adults",
+        "English"
+      ],
+      "book": null,
+      "state": "TX",
+      "state_full": "Texas",
+      "city": "Frisco"
     },
     {
       "id": "6a89c29a57c264087ad2ee0f",
@@ -47224,9 +47579,9 @@
       "title": "Short Story Social",
       "library": "Palo Alto City Library",
       "library_slug": "paloalto",
-      "description": "Love the idea of a book club but don’t have time for a whole novel? Want to challenge yourself by reading deeply into a short piece of text? Just really love short stories and want to share the love with others? Join our Short Story Social, a relaxed \"book club\" for short-story fans and busy readers. We read from multiple genres including fiction, mystery, sci-fi, fantasy and even the occasional ghost story. We primarily read contemporary short stories but may read classics on occasion. Each discussion focuses on one story (no more than 40 pages). If time allows, we may discuss other stories in the collection but it is not necessary to have read them all to participate. Discussions are held virtually on the last Thursday of each month on Zoom. Participate from anywhere—jump in late or leave early if needed! Whether you're a regular Paris Review reader or haven't read a short story since high school, we hope to see you at our next Short Story Social!Registration is required to receive the Zoom meeting link. 2027 Reading ListJanuary: \"Annunciation\" by Lauren Groff in BrawlerFebruary: \"Sweat\" by Zora Neale Hurston in Hitting a Straight Lick with a Crooked StickMarch: \"The Wedding Dresses\" by Louise Erdrich in Python's KissApril: \"Exhalation\" by Ted Chiang in Exhalation May: \"The Anthropologist's Kid\" by Ruth Ozeki in The Typing Lady",
+      "description": "Love the idea of a book club but don’t have time for a whole novel? Want to challenge yourself by reading deeply into a short piece of text? Just really love short stories and want to share the love with others? Join our Short Story Social, a relaxed \"book club\" for short-story fans and busy readers. We read from multiple genres including fiction, mystery, sci-fi, fantasy and even the occasional ghost story. We primarily read contemporary short stories but may read classics on occasion. Each discussion focuses on one story (no more than 40 pages). If time allows, we may discuss other stories in the collection but it is not necessary to have read them all to participate. Discussions are held virtually on the last Thursday of each month on Zoom. Participate from anywhere—jump in late or leave early if needed! Whether you're a regular Paris Review reader or haven't read a short story since high school, we hope to see you at our next Short Story Social!Registration is required to receive the Zoom meeting link. January's selection is \"Annunciation\" from Lauren Groff's 2026 collection Brawler. 2027 Reading List January: \"Annunciation\" by Lauren Groff in Brawler February: \"Sweat\" by Zora Neale Hurston in Hitting a Straight Lick with a Crooked Stick March: \"The Wedding Dresses\" by Louise Erdrich in Python's Kiss April: \"Exhalation\" by Ted Chiang in Exhalation May: \"The Anthropologist's Kid\" by Ruth Ozeki in The Typing Lady",
       "link": "https://paloalto.bibliocommons.com/events/6ae3e04896ec3a003addf969",
-      "image": "http://paloalto.bibliocommons.com/events/uploads/images/full/0d2575a3fc897aa1d20d9a63e0758a72/thetypinglady.jpg",
+      "image": "http://paloalto.bibliocommons.com/events/uploads/images/full/4b3fbb95fc27bc307911f7519a88ed66/biblioevent-book-club.png",
       "start_date": "2027-05-28T01:30:00+00:00",
       "end_date": "2027-05-28T02:30:00+00:00",
       "is_virtual": true,
@@ -47356,6 +47711,73 @@
       "state": "WI",
       "state_full": "Wisconsin",
       "city": "Kenosha"
+    },
+    {
+      "id": "6aecf06cde685359098e4480",
+      "title": "Brown Bag Book Club",
+      "library": "Palo Alto City Library",
+      "library_slug": "paloalto",
+      "description": "The Brown Bag Book Club meets monthly, usually on the second Tuesday, and reads a mix of fiction and nonfiction titles. To receive the Zoom link by email, please register for the event. You will receive the Zoom link the day before or the day of the event.Our 2027 selections: Jan: The Alchemist by Paulo CoelhoFeb: The Bluest Eye by Toni MorrisonMar: In the Shadow of the Mountain by Silvia Vasquez-Lavado (Silicon Valley Reads)Apr: The Bastard of Istanbul by Elif ShafakMay: Queens of Crime by Marie BenedictJun: James by Percival EverettJul: Vera, or Faith by Garay ShteyngartAug: What We Can Know by Ian McEwanSep: Trust by Hernan DiazOct: Mother Mary Comes to Me by Arundhati RoyNov: Braiding Sweetgrass by Robin Wall KimmererDec: Brooklyn by Colm Toibin",
+      "link": "https://paloalto.bibliocommons.com/events/6aecf06cde685359098e4480",
+      "image": "http://paloalto.bibliocommons.com/events/uploads/images/full/4b3fbb95fc27bc307911f7519a88ed66/biblioevent-book-club.png",
+      "start_date": "2027-06-08T19:00:00+00:00",
+      "end_date": "2027-06-08T20:00:00+00:00",
+      "is_virtual": true,
+      "location": {},
+      "registration": {
+        "required": true,
+        "full": false,
+        "capacity": "10",
+        "registered": "0"
+      },
+      "categories": [
+        "Book Clubs",
+        "Adults",
+        "Seniors",
+        "English"
+      ],
+      "book": {
+        "title": "The Alchemist"
+      },
+      "state": "",
+      "state_full": "",
+      "city": ""
+    },
+    {
+      "id": "6b15e9cac3c08a00336a1c8e",
+      "title": "Undead & UnRead: Witchcraft for Wayward Girls",
+      "library": "Frisco Public Library",
+      "library_slug": "friscolibrary",
+      "description": "Meets monthly to discuss science fiction, horror, and fantasy books. Undead & UnRead members meet the 2nd Tuesday of every month at 7 p.m. in Creativity Commons on Level 1. Are you unable to attend an in-person meeting? You can still join the discussion online in Zoom. Click here to join the discussion online. (Link available after previous month's meeting.) Meeting ID: TBDPasscode: TBD Witchcraft for Wayward Girls",
+      "link": "https://friscolibrary.bibliocommons.com/events/6b15e9cac3c08a00336a1c8e",
+      "image": "http://friscolibrary.bibliocommons.com/events/uploads/images/full/53dc2e315f90c72849ce66fa6acac796/BookClubsandReadingEvents942x235.jpg",
+      "start_date": "2027-06-09T00:00:00+00:00",
+      "end_date": "2027-06-09T01:30:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Frisco Library",
+        "street": "Dallas Pkwy",
+        "number": "8000",
+        "city": "Frisco",
+        "state": "TX",
+        "zip": "75034",
+        "details": "Creativity Commons"
+      },
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "",
+        "registered": ""
+      },
+      "categories": [
+        "Book Clubs & Reading Events",
+        "Adults",
+        "English"
+      ],
+      "book": null,
+      "state": "TX",
+      "state_full": "Texas",
+      "city": "Frisco"
     },
     {
       "id": "6af8d208899b61003313ad49",
@@ -47581,6 +48003,34 @@
       "city": "Slidell"
     },
     {
+      "id": "6b15ee95d1d542002ccbee3a",
+      "title": "Reader's Choice: A Pair of Aces",
+      "library": "Frisco Public Library",
+      "library_slug": "friscolibrary",
+      "description": "Meets monthly to discuss fiction and non-fiction books.Reader's Choice members meet the 4th Tuesday of every month at 7 p.m. using Zoom. Click here to join this month's meeting. (Link available after previous month's meeting.) Meeting ID: TBDPasscode: TBD A Pair of Aces",
+      "link": "https://friscolibrary.bibliocommons.com/events/6b15ee95d1d542002ccbee3a",
+      "image": "http://friscolibrary.bibliocommons.com/events/uploads/images/full/53dc2e315f90c72849ce66fa6acac796/BookClubsandReadingEvents942x235.jpg",
+      "start_date": "2027-06-23T00:00:00+00:00",
+      "end_date": "2027-06-23T01:00:00+00:00",
+      "is_virtual": true,
+      "location": {},
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "",
+        "registered": ""
+      },
+      "categories": [
+        "Book Clubs & Reading Events",
+        "Adults",
+        "English"
+      ],
+      "book": null,
+      "state": "",
+      "state_full": "",
+      "city": ""
+    },
+    {
       "id": "6ae90f2bebad22004549cf33",
       "title": "Night Owl Book Club",
       "library": "Chandler Public Library",
@@ -47804,6 +48254,42 @@
       "state": "MI",
       "state_full": "Michigan",
       "city": "East Lansing"
+    },
+    {
+      "id": "6b15ea3f6c2ff6003a1331e1",
+      "title": "Undead & UnRead: Six of Crows",
+      "library": "Frisco Public Library",
+      "library_slug": "friscolibrary",
+      "description": "Meets monthly to discuss science fiction, horror, and fantasy books. Undead & UnRead members meet the 2nd Tuesday of every month at 7 p.m. in Creativity Commons on Level 1. Are you unable to attend an in-person meeting? You can still join the discussion online in Zoom. Click here to join the discussion online. (Link available after previous month's meeting.) Meeting ID: TBDPasscode: TBD Six of Crows",
+      "link": "https://friscolibrary.bibliocommons.com/events/6b15ea3f6c2ff6003a1331e1",
+      "image": "http://friscolibrary.bibliocommons.com/events/uploads/images/full/53dc2e315f90c72849ce66fa6acac796/BookClubsandReadingEvents942x235.jpg",
+      "start_date": "2027-07-14T00:00:00+00:00",
+      "end_date": "2027-07-14T01:30:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Frisco Library",
+        "street": "Dallas Pkwy",
+        "number": "8000",
+        "city": "Frisco",
+        "state": "TX",
+        "zip": "75034",
+        "details": "Creativity Commons"
+      },
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "",
+        "registered": ""
+      },
+      "categories": [
+        "Book Clubs & Reading Events",
+        "Adults",
+        "English"
+      ],
+      "book": null,
+      "state": "TX",
+      "state_full": "Texas",
+      "city": "Frisco"
     },
     {
       "id": "6ad7f90fad4027659154828c",
@@ -48169,36 +48655,6 @@
       "state": "Ohio",
       "state_full": "Ohio",
       "city": "Enon"
-    },
-    {
-      "id": "6ad7f8faf34d34366b3da8c9",
-      "title": "Jewish American Fiction Book Club: House on Endless Waters",
-      "library": "Marin County Free Library",
-      "library_slug": "marinlibrary",
-      "description": "Everyone is welcome to join our online (Zoom) book discussion group on Wednesday September 8, 2027. For more information and a Zoom invite, contact Davo Knepler at nuevodavos@yahoo.com. We will be discussing House on Endless Waters by Emuna Elon. At the behest of his agent, renowned author Yoel Blum reluctantly agrees to visit his birthplace of Amsterdam to meet with his Dutch publisher, despite promising his late mother that he would never return to that city. While touring the Jewish Museum with his wife, Yoel stumbles upon a looping reel of photos offering a glimpse of pre-war Dutch Jewish life, and is astonished to see the youthful face of his beloved mother staring back at him, posing with her husband, Yoel's older sister, Nettie...and an infant he doesn't recognize. This unsettling discovery launches him into a fervent search for the truth, revealing Amsterdam's dark wartime history and the underground networks which hid Jewish children away from danger-but at a cost. The deeper into the past Yoel digs, the better he understands his mother's silence, and the more urgent the question that has unconsciously haunted him for a lifetime-Who am I?-becomes. Evocative, insightful, and deeply resonant, House on Endless Waters beautifully illustrates the complex nature of identity and belonging, and the inextricability of past and presentFor more information and a Zoom invite, contact Davo Knepler at nuevodavos@yahoo.com Everyone is welcome to attend. Sponsored by Gan HaLev-the Jewish Congregation of San Geronimo Valley and the Fairfax Library, and assisted by the Jewish Library of San Francisco",
-      "link": "https://marinlibrary.bibliocommons.com/events/6ad7f8faf34d34366b3da8c9",
-      "image": "http://marinlibrary.bibliocommons.com/events/uploads/images/full/cdb2c4cf4c89438e4a96108b736c30f6/bookkclubsandauthoreventsbanner.png",
-      "start_date": "2027-09-09T02:00:00+00:00",
-      "end_date": "2027-09-09T03:30:00+00:00",
-      "is_virtual": true,
-      "location": {},
-      "registration": {
-        "required": true,
-        "full": false,
-        "capacity": "",
-        "registered": ""
-      },
-      "categories": [
-        "Book Clubs and Author Events",
-        "Community and Social Events",
-        "Adults",
-        "Teens (12-18 yrs)",
-        "English"
-      ],
-      "book": null,
-      "state": "",
-      "state_full": "",
-      "city": ""
     },
     {
       "id": "6a7a0755e700090faa693f05",
@@ -48728,36 +49184,6 @@
       "state": "MI",
       "state_full": "Michigan",
       "city": "East Lansing"
-    },
-    {
-      "id": "6ae927ee938566ae4f574c23",
-      "title": "Jewish American Fiction Book Club: The Garden of the Finzi-Continis",
-      "library": "Marin County Free Library",
-      "library_slug": "marinlibrary",
-      "description": "Everyone is welcome to join our online (Zoom) book discussion group on Wednesday November 10, 2027. For more information and a Zoom invite, contact Davo Knepler at nuevodavos@yahoo.com. We will be discussing The Garden of the Finzi-Continis by Giorgio Bassani. This story of love and blighted hopes is set in Fascist Italy on the eve of World War II. It details the relationship of two young Jews in the provincial town of Ferrara. When the Fascist regime establish more restrictive racial laws, the narrator and young Micol Finzi-Contini are drawn together. Only through the filter of distance and time does he come to know all he loses.For more information and a Zoom invite, contact Davo Knepler at nuevodavos@yahoo.com Everyone is welcome to attend. Sponsored by Gan HaLev-the Jewish Congregation of San Geronimo Valley and the Fairfax Library, and assisted by the Jewish Library of San Francisco",
-      "link": "https://marinlibrary.bibliocommons.com/events/6ae927ee938566ae4f574c23",
-      "image": "http://marinlibrary.bibliocommons.com/events/uploads/images/full/cdb2c4cf4c89438e4a96108b736c30f6/bookkclubsandauthoreventsbanner.png",
-      "start_date": "2027-11-11T03:00:00+00:00",
-      "end_date": "2027-11-11T04:30:00+00:00",
-      "is_virtual": true,
-      "location": {},
-      "registration": {
-        "required": true,
-        "full": false,
-        "capacity": "",
-        "registered": ""
-      },
-      "categories": [
-        "Book Clubs and Author Events",
-        "Community and Social Events",
-        "Adults",
-        "Teens (12-18 yrs)",
-        "English"
-      ],
-      "book": null,
-      "state": "",
-      "state_full": "",
-      "city": ""
     },
     {
       "id": "6ac55f9d901b02002cc089b8",
