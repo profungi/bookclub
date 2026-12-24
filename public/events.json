@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T09:30:26.193990Z",
+  "generated_at": "2026-12-24T09:47:07.673060Z",
   "total_events": 1354,
   "total_libraries": 63,
   "events": [
@@ -114,482 +114,6 @@
       "state": "Ohio",
       "state_full": "Ohio",
       "city": "Harrison"
-    },
-    {
-      "id": "6ac069b1901b02002cbfb223",
-      "title": "Dial-a-Story for Adults",
-      "library": "Hennepin County Library",
-      "library_slug": "hclib",
-      "description": "Call 612-543-8851 and listen to a recording of staff reading a short story on-demand. The story will change weekly. See the list of previous stories on the Dial-a-Story for Adults book list. Hosted by Outreach Services. Sponsor: Friends of the Hennepin County Library.",
-      "link": "https://hclib.bibliocommons.com/events/6ac069b1901b02002cbfb223",
-      "image": "http://hclib.bibliocommons.com/events/uploads/images/full/071ea8ab01ec3d0561c8db1c30e3f67a/DialAStory_760x230.png",
-      "start_date": "2026-12-23T06:00:00+00:00",
-      "end_date": "2026-12-24T05:59:59+00:00",
-      "is_virtual": true,
-      "location": {},
-      "registration": {
-        "required": false,
-        "full": false,
-        "capacity": "",
-        "registered": ""
-      },
-      "categories": [
-        "Book Clubs",
-        "Writing",
-        "Adults",
-        "Seniors",
-        "English"
-      ],
-      "book": null,
-      "state": "",
-      "state_full": "",
-      "city": ""
-    },
-    {
-      "id": "6ae4b8ca9d27a00045547a0a",
-      "title": "Жизнь Замечательных Людей / The Lives of Remarkable People",
-      "library": "Arapahoe Libraries",
-      "library_slug": "arapahoelibraries",
-      "description": "​На этой программе мы встречаемся, чтобы вспомнить и обсудить замечательных и выдающихся личностей: писателей, деятелей культуры и многих других талантливых людей. Присоединяйтесь к нам каждую четвертую среду месяца!",
-      "link": "https://arapahoelibraries.bibliocommons.com/events/6ae4b8ca9d27a00045547a0a",
-      "image": "http://arapahoelibraries.bibliocommons.com/events/uploads/images/full/f49f8d3cbc5f6e03fd6822ac333210c3/Event%20Types_2020_Website_Textured7.png",
-      "start_date": "2026-12-23T18:00:00+00:00",
-      "end_date": "2026-12-23T19:30:00+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "Eloise May Library",
-        "street": "S. Parker Rd.",
-        "number": "1471",
-        "city": "Denver",
-        "state": "CO",
-        "zip": "80231",
-        "details": "Meeting room"
-      },
-      "registration": {
-        "required": true,
-        "full": false,
-        "capacity": "25",
-        "registered": "1"
-      },
-      "categories": [
-        "Biography & Memoir",
-        "Book & Movie Clubs",
-        "Adults",
-        "Russian"
-      ],
-      "book": null,
-      "state": "CO",
-      "state_full": "Colorado",
-      "city": "Denver"
-    },
-    {
-      "id": "696aab8eb0595799c096cda5",
-      "title": "Atherton Book Club",
-      "library": "San Mateo County Libraries",
-      "library_slug": "smcl",
-      "description": "Join us for the Atherton Book Club every fourth Wednesday of the month from 11:00 AM - 12:00 PM. We will be engaging in fun and lively discussions about books each month. We want to create a safe environment where everyone feels welcome and heard. All book club participants can nominate book selections, and we vote on the selection as a group. Please join us!",
-      "link": "https://smcl.bibliocommons.com/events/696aab8eb0595799c096cda5",
-      "image": "",
-      "start_date": "2026-12-23T19:00:00+00:00",
-      "end_date": "2026-12-23T20:00:00+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "Atherton",
-        "street": "Dinkelspiel Station Lane",
-        "number": "2",
-        "city": "Atherton",
-        "state": "CA",
-        "zip": "94027",
-        "details": ""
-      },
-      "registration": {
-        "required": true,
-        "full": false,
-        "capacity": "15",
-        "registered": "0"
-      },
-      "categories": [
-        "Book Clubs",
-        "Adults (19+)",
-        "English"
-      ],
-      "book": null,
-      "state": "CA",
-      "state_full": "California",
-      "city": "Atherton"
-    },
-    {
-      "id": "6ac3fc9bde300e0045186a08",
-      "title": "Silent Book Club",
-      "library": "Burlington County Library System",
-      "library_slug": "bclsnj",
-      "description": "Spend a quiet hour reading with the library staff! There's no required book or membership--simply bring whatever you're currently reading. The first 15 minutes are set aside to settle in and chat about your books before the organizer starts a one-hour timer. When time is up, you're welcome to continue reading or socialize with fellow attendees. This program is presented by library staff.",
-      "link": "https://bclsnj.bibliocommons.com/events/6ac3fc9bde300e0045186a08",
-      "image": "",
-      "start_date": "2026-12-23T19:30:00+00:00",
-      "end_date": "2026-12-23T21:00:00+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "Riverton Free Library",
-        "street": "Main Street",
-        "number": "306",
-        "city": "Riverton",
-        "state": "NJ",
-        "zip": "08077",
-        "details": ""
-      },
-      "registration": {
-        "required": false,
-        "full": false,
-        "capacity": "",
-        "registered": ""
-      },
-      "categories": [
-        "Book Groups",
-        "Adults",
-        "English"
-      ],
-      "book": null,
-      "state": "NJ",
-      "state_full": "New Jersey",
-      "city": "Riverton"
-    },
-    {
-      "id": "6afa1b6ebe8bbf00683b967e",
-      "title": "Rummikub Club",
-      "library": "Christchurch City Libraries NgÄ Kete WÄnanga o Åtautahi",
-      "library_slug": "christchurch",
-      "description": "Come and join us in a game of Rummikub, a tile-based game for two to four players, combines elements of the card game rummy and mahjong. Every Thursday from 10am -12noon. Free no booking required.",
-      "link": "https://christchurch.bibliocommons.com/events/6afa1b6ebe8bbf00683b967e",
-      "image": "http://christchurch.bibliocommons.com/events/uploads/images/full/ce97f44545ee87d0f4bb1adf6542d63e/rummikub.jpg",
-      "start_date": "2026-12-23T21:00:00+00:00",
-      "end_date": "2026-12-23T23:00:00+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "Linwood Library",
-        "street": "1st Floor Eastgate Shopping Centre, Buckleys Road",
-        "number": "",
-        "city": "Linwood",
-        "state": "Christchurch",
-        "zip": "8062",
-        "details": ""
-      },
-      "registration": {
-        "required": false,
-        "full": false,
-        "capacity": "",
-        "registered": ""
-      },
-      "categories": [
-        "Game Together",
-        "Adults (ages 18+)",
-        "New adults (ages 18-24)",
-        "Older adults (ages 60+)",
-        "Teens (ages 12-18)",
-        "English"
-      ],
-      "book": null,
-      "state": "Christchurch",
-      "state_full": "Christchurch",
-      "city": "Linwood"
-    },
-    {
-      "id": "6a9843f23b6c71003e5d2d61",
-      "title": "Clifton Reading Buddies",
-      "library": "Cincinnati & Hamilton County Public Library",
-      "library_slug": "cincinnatilibrary",
-      "description": "Come and read with Library staff! Starting at 15 minutes or more, these sessions, that include one-to-one reading help and literacy games, are designed to help children and tweens hone their reading skills so that they can move from “learning to read to reading to learn” and enjoy reading. Recommended for ages 5 through 12.",
-      "link": "https://cincinnatilibrary.bibliocommons.com/events/6a9843f23b6c71003e5d2d61",
-      "image": "http://cincinnatilibrary.bibliocommons.com/events/uploads/images/full/fb23a631a586725a64eedc5121578de2/event-bookclub-reading.jpg",
-      "start_date": "2026-12-23T21:00:00+00:00",
-      "end_date": "2026-12-23T22:00:00+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "Clifton Branch Library",
-        "street": "Brookline Ave.",
-        "number": "3400",
-        "city": "Cincinnati",
-        "state": "Ohio",
-        "zip": "45220",
-        "details": ""
-      },
-      "registration": {
-        "required": false,
-        "full": false,
-        "capacity": "",
-        "registered": ""
-      },
-      "categories": [
-        "Book Clubs and Reading",
-        "Children",
-        "English"
-      ],
-      "book": null,
-      "state": "Ohio",
-      "state_full": "Ohio",
-      "city": "Cincinnati"
-    },
-    {
-      "id": "69668c0e1e64afd01e5418d3",
-      "title": "Anime Club",
-      "library": "Fulton County Library System",
-      "library_slug": "fulcolibrary",
-      "description": "Watch anime, read manga, draw, fold origami and play games during our Anime Club meeting!",
-      "link": "https://fulcolibrary.bibliocommons.com/events/69668c0e1e64afd01e5418d3",
-      "image": "http://fulcolibrary.bibliocommons.com/events/uploads/images/full/2e0637701904f1888e357bd55e1723e2/Untitleddesign(3).png",
-      "start_date": "2026-12-23T21:00:00+00:00",
-      "end_date": "2026-12-23T22:00:00+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "Louise Watley Library at Southeast Atlanta",
-        "street": "Pryor Road",
-        "number": "1463",
-        "city": "Atlanta",
-        "state": "GA",
-        "zip": "30315",
-        "details": ""
-      },
-      "registration": {
-        "required": false,
-        "full": false,
-        "capacity": "",
-        "registered": ""
-      },
-      "categories": [
-        "The Year of the Book",
-        "Arts/Crafts/Hobbies",
-        "Kids",
-        "English"
-      ],
-      "book": null,
-      "state": "GA",
-      "state_full": "Georgia",
-      "city": "Atlanta"
-    },
-    {
-      "id": "6af4f35b9bd80b004518d1a7",
-      "title": "Level Up Book Club",
-      "library": "Chicago Public Library",
-      "library_slug": "chipublib",
-      "description": "Join us for a monthly book club! This month, we're reading and discussing This Is A Door by Daniel Nayeri. We're also working on a fun activity. Please stop by the library for a copy of the book. For children 8 to 11 (in grades 3 through 5). How to AttendRegister by 4 p.m. Tuesday, December 22. Chicago Public Library cannot collect personal information online from kids 0 to 13. A parent or guardian’s email address must be used to register. As a reminder, school email addresses may block external emails such as those from CPL. Due to space limitations, please include only the total number of children as attendees when you register. AccessibilityNeed sign language interpretation or other accessibility assistance for this event? Please call (312) 747-8184 or email access@chipublib.org to request accommodations. Requests must be made at least 14 business days before the event.",
-      "link": "https://chipublib.bibliocommons.com/events/6af4f35b9bd80b004518d1a7",
-      "image": "http://chipublib.bibliocommons.com/events/uploads/images/full/f549858cd8172b3dffa3f55be5482698/SummeratCPL.png",
-      "start_date": "2026-12-23T22:00:00+00:00",
-      "end_date": "2026-12-23T23:00:00+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "Mount Greenwood",
-        "street": "S. Kedzie Avenue",
-        "number": "11010",
-        "city": "Chicago",
-        "state": "IL",
-        "zip": "60655",
-        "details": ""
-      },
-      "registration": {
-        "required": true,
-        "full": false,
-        "capacity": "12",
-        "registered": "4"
-      },
-      "categories": [
-        "Summer at CPL",
-        "Book Clubs",
-        "Kids: 6 to 13 years",
-        "English"
-      ],
-      "book": null,
-      "state": "IL",
-      "state_full": "Illinois",
-      "city": "Chicago"
-    },
-    {
-      "id": "6ab4666908693b0f737430ac",
-      "title": "Kobetich Book Club",
-      "library": "Tacoma Public Library",
-      "library_slug": "tacoma",
-      "description": "Join us at Kobetich Branch to discuss a new book each month. This month we will be reading Remarkably Bright Creatures by Shelby Van Pelt. \"For fans of A Man Called Ove, a luminous debut novel about a widow's unlikely friendship with a giant Pacific octopus reluctantly residing at the local aquarium-and the truths she finally uncovers about her son's disappearance 30 years ago\"-- The book is available for check out at the Kobetich circulation desk. The Kobetich Book Club will meets on the last Wednesday of the month. New members are always welcome! Please call Kobetich library staff at 253-280-2921 for assistance with locating or reserving a copy.",
-      "link": "https://tacoma.bibliocommons.com/events/6ab4666908693b0f737430ac",
-      "image": "http://tacoma.bibliocommons.com/events/uploads/images/full/bcacc2243fa6e500c06aabb0c5519d2f/DecBC.png",
-      "start_date": "2026-12-24T00:00:00+00:00",
-      "end_date": "2026-12-24T01:00:00+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "Kobetich Branch",
-        "street": "Browns Point Blvd. NE",
-        "number": "212",
-        "city": "Tacoma",
-        "state": "WA",
-        "zip": "98422",
-        "details": "Reading area"
-      },
-      "registration": {
-        "required": false,
-        "full": false,
-        "capacity": "",
-        "registered": ""
-      },
-      "categories": [
-        "Book Clubs",
-        "Adults",
-        "English"
-      ],
-      "book": {
-        "title": "Remarkably Bright Creatures"
-      },
-      "state": "WA",
-      "state_full": "Washington",
-      "city": "Tacoma"
-    },
-    {
-      "id": "6abe96f396ec3a003ad7858a",
-      "title": "Book Clubs of EPL: Bring Your Own Book!",
-      "library": "Edmonton Public Library",
-      "library_slug": "epl",
-      "description": "Love reading? Love to talk about books you've read? Come join us for lively discussions on all types of fiction and non-fiction. We'll feature different titles and authors each month. Come and share your impressions, thoughts and interpretations of a book you have read and hear about all the books everyone else has read too.Some months we will have a theme to go with the books, but for this month anything goes. Bring any book that you love!",
-      "link": "https://epl.bibliocommons.com/events/6abe96f396ec3a003ad7858a",
-      "image": "http://epl.bibliocommons.com/events/uploads/images/full/95cd1a49f5f18d94290bfa673ac63ed1/2020-10-29%2021_31_44-BookClubs_Relaunch_PROOFS_OCT2020_V2.pdf%20-%20Adobe%20Acrobat%20Reader%20DC.png",
-      "start_date": "2026-12-24T01:00:00+00:00",
-      "end_date": "2026-12-24T02:00:00+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "Londonderry",
-        "street": "Londonderry Mall, 137 Ave 66 St NW",
-        "number": "Suite 166",
-        "city": "Edmonton",
-        "state": "AB",
-        "zip": "T5C 3C8",
-        "details": "Program Room"
-      },
-      "registration": {
-        "required": true,
-        "full": false,
-        "capacity": "15",
-        "registered": "8"
-      },
-      "categories": [
-        "Book Clubs",
-        "Adult",
-        "English"
-      ],
-      "book": null,
-      "state": "AB",
-      "state_full": "Alberta",
-      "city": "Edmonton"
-    },
-    {
-      "id": "6a68e9c0c7e02e3d006c35f8",
-      "title": "Page to Screen Book Club",
-      "library": "Red Deer Public Library",
-      "library_slug": "rdpl",
-      "description": "Do you love seeing your favourite books adapted on screen? Join this book club to discuss books that became films or tv shows. Talk about the changes, which is better, and everything in between. Fall 2026 Titles September 30 - Jurassic Park by Michael Crichton October 28 - The Hunger Games by Suzanne Collins November 25 - Rita Hayworth and Shawshank Redemption by Stephen King December 23 - A Christmas Carol by Charles Dickens",
-      "link": "https://rdpl.bibliocommons.com/events/6a68e9c0c7e02e3d006c35f8",
-      "image": "http://rdpl.bibliocommons.com/events/uploads/images/full/dbd0a75ca0c9425d29e63ae57325d00e/BiblioEventsHeaders-New2024(1780x890px)(9).png",
-      "start_date": "2026-12-24T01:00:00+00:00",
-      "end_date": "2026-12-24T02:00:00+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "Timberlands Branch",
-        "street": "Timothy Drive",
-        "number": "300",
-        "city": "Red Deer",
-        "state": "Alberta",
-        "zip": "T4P 0L1",
-        "details": ""
-      },
-      "registration": {
-        "required": false,
-        "full": false,
-        "capacity": "",
-        "registered": ""
-      },
-      "categories": [
-        "Page to Screen Book Club",
-        "Book Clubs",
-        "Adults",
-        "Seniors",
-        "English"
-      ],
-      "book": null,
-      "state": "Alberta",
-      "state_full": "Alberta",
-      "city": "Red Deer"
-    },
-    {
-      "id": "6b28888a821b6e002c13d20c",
-      "title": "Sewing Club",
-      "library": "Christchurch City Libraries NgÄ Kete WÄnanga o Åtautahi",
-      "library_slug": "christchurch",
-      "description": "Sewing club @ New Brighton is a welcoming space for all sewists no matter your skill level. Bring along any project, whether you’re fixing something, altering clothes, working with a pattern, or starting something new. You can sew alongside others, share ideas, and build your skills in a welcoming and friendly environment. Sewing machine and overlocker available to use during library opening hours. Suitable for 18+ | Free to attend | No booking required",
-      "link": "https://christchurch.bibliocommons.com/events/6b28888a821b6e002c13d20c",
-      "image": "http://christchurch.bibliocommons.com/events/uploads/images/full/8e41696fc47ae5d6539e65ed591b18e9/sewing-new-brighton.jpg",
-      "start_date": "2026-12-24T01:30:00+00:00",
-      "end_date": "2026-12-24T03:30:00+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "New Brighton Library",
-        "street": "Marine Parade",
-        "number": "213",
-        "city": "New Brighton",
-        "state": "Christchurch",
-        "zip": "8061",
-        "details": ""
-      },
-      "registration": {
-        "required": false,
-        "full": false,
-        "capacity": "",
-        "registered": ""
-      },
-      "categories": [
-        "Craft Together",
-        "Adults (ages 18+)",
-        "English"
-      ],
-      "book": null,
-      "state": "Christchurch",
-      "state_full": "Christchurch",
-      "city": "New Brighton"
-    },
-    {
-      "id": "6a6bdc0cb44674e2601be57d",
-      "title": "Matatiki Sewing Club – Create Together!",
-      "library": "Christchurch City Libraries NgÄ Kete WÄnanga o Åtautahi",
-      "library_slug": "christchurch",
-      "description": "Got a sewing project in mind or just want to try something new? Come hang out at the Matatiki Sewing Club! It’s all about creative people getting together and making cool things. Whether you’re a sewing veteran or you’ve never touched a sewing machine, there’s a place for you here. We’ve got sewing machines and all the basics ready for you! Just bring your ideas and some fabric and see what happens. Work on your own thing, swap tips, do your mending or just enjoy the company of other makers. The Sewing Club happens during regular Open Hours, so the space is still available for other creative projects. Free. No bookings required.",
-      "link": "https://christchurch.bibliocommons.com/events/6a6bdc0cb44674e2601be57d",
-      "image": "http://christchurch.bibliocommons.com/events/uploads/images/full/0789f7503a8da1286699f721061082a4/sewing-club.jpg",
-      "start_date": "2026-12-24T03:00:00+00:00",
-      "end_date": "2026-12-24T05:00:00+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "Matatiki Hornby Centre",
-        "street": "Smarts Road",
-        "number": "25",
-        "city": "Hornby",
-        "state": "Christchurch",
-        "zip": "8042",
-        "details": "Auahatanga Creative Space"
-      },
-      "registration": {
-        "required": false,
-        "full": false,
-        "capacity": "",
-        "registered": ""
-      },
-      "categories": [
-        "Pua | Imagine. Explore. Create.",
-        "Creative Times",
-        "Craft Together",
-        "Adults (ages 18+)",
-        "New adults (ages 18-24)",
-        "Older adults (ages 60+)",
-        "English"
-      ],
-      "book": null,
-      "state": "Christchurch",
-      "state_full": "Christchurch",
-      "city": "Hornby"
     },
     {
       "id": "69c7f6379057005337d0ef1c",
@@ -958,7 +482,7 @@
         "required": true,
         "full": true,
         "capacity": "40",
-        "registered": "40"
+        "registered": "46"
       },
       "categories": [
         "Story Time",
@@ -1988,7 +1512,7 @@
         "required": true,
         "full": false,
         "capacity": "12",
-        "registered": "5"
+        "registered": "6"
       },
       "categories": [
         "Book Discussion",
@@ -2966,7 +2490,7 @@
         "required": true,
         "full": false,
         "capacity": "18",
-        "registered": "11"
+        "registered": "12"
       },
       "categories": [
         "Clubs & Gatherings",
@@ -4309,7 +3833,7 @@
       "title": "Black Comics Club",
       "library": "Cincinnati & Hamilton County Public Library",
       "library_slug": "cincinnatilibrary",
-      "description": "Black Comics Club Comics aren’t just stories on a page—they’re whole worlds waiting to be explored. At Black Comics Club, we dive into graphic novels by Black authors and artists, celebrating voices that bring bold new perspectives, unforgettable characters, and powerful storytelling to the medium. Whether you’ve been collecting comics for years or you’re just picking up your first graphic novel, you’ll find a welcoming space to connect, share, and discover the depth and diversity of Black storytelling.2026-2027 Reading List December: Parable of the Sower- Octavia Butler January: Hardware- Brandon Thomas February: Lion Man- John JenningsMarch: Nubia- Stephanie WilliamApril: Storm- Murewa Ayodele May: Afro Samurai- Takashi Okazaki June: BytchCraft- Aaron Reese",
+      "description": "Black Comics Club Comics aren’t just stories on a page—they’re whole worlds waiting to be explored. At Black Comics Club, we dive into graphic novels by Black authors and artists, celebrating voices that bring bold new perspectives, unforgettable characters, and powerful storytelling to the medium. Whether you’ve been collecting comics for years or you’re just picking up your first graphic novel, you’ll find a welcoming space to connect, share, and discover the depth and diversity of Black storytelling. 2027 Reading List January 4th: Hardware- Brandon Thomas February 1st: The Adventures of Lion Man: Volume One- John Jennings March 1st: Storm: Volume 1. Earth's Mightiest Mutant- Murewa Ayodele April 5th: Prince of Cats- Ronald WimberlyMay 3rd: Afro Samurai: Volume 1- Takashi Okazaki June 7th: Bytchcraft- Aaron Reese",
       "link": "https://cincinnatilibrary.bibliocommons.com/events/6b2445626c2ff6003a15ce26",
       "image": "http://cincinnatilibrary.bibliocommons.com/events/uploads/images/full/22adcf9393b7f6f100f96f4692bf842b/event-black-exhibit-program-africanamerican.jpg",
       "start_date": "2027-01-04T23:00:00+00:00",
@@ -5188,6 +4712,44 @@
       "state": "OH",
       "state_full": "Ohio",
       "city": "Youngstown"
+    },
+    {
+      "id": "6aba836660748300382a0d3b",
+      "title": "Miami Township Book Club",
+      "library": "Cincinnati & Hamilton County Public Library",
+      "library_slug": "cincinnatilibrary",
+      "description": "On Tuesday, January 5th, join us for a lively discussion of The Feather Thief: Beauty, Obsession, and the Natural History Heist of the Century by Kirk W. Johnson. Physical copies of the book can be picked up at the Miami Township Branch. New members are always welcome! Please contact us at 513-369-6050, option 2 if you have any questions!",
+      "link": "https://cincinnatilibrary.bibliocommons.com/events/6aba836660748300382a0d3b",
+      "image": "http://cincinnatilibrary.bibliocommons.com/events/uploads/images/full/fb23a631a586725a64eedc5121578de2/event-bookclub-reading.jpg",
+      "start_date": "2027-01-05T15:00:00+00:00",
+      "end_date": "2027-01-05T16:00:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Miami Township Branch Library",
+        "street": "North Miami Avenue",
+        "number": "8",
+        "city": "Cleves",
+        "state": "Ohio",
+        "zip": "45002",
+        "details": ""
+      },
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "10",
+        "registered": ""
+      },
+      "categories": [
+        "Book Clubs and Reading",
+        "Adults",
+        "English"
+      ],
+      "book": {
+        "title": "The Feather Thief: Beauty, Obsession, and the Natural History Heist of the Century"
+      },
+      "state": "Ohio",
+      "state_full": "Ohio",
+      "city": "Cleves"
     },
     {
       "id": "6a98526abe148200298bedd1",
@@ -6129,7 +5691,7 @@
         "required": true,
         "full": false,
         "capacity": "60",
-        "registered": "9"
+        "registered": "11"
       },
       "categories": [
         "Arts & Culture",
@@ -7838,6 +7400,43 @@
       "city": "Linwood"
     },
     {
+      "id": "6b11d04da2cc91003a52184f",
+      "title": "English Conversation Club",
+      "library": "Christchurch City Libraries NgÄ Kete WÄnanga o Åtautahi",
+      "library_slug": "christchurch",
+      "description": "The conversation group is a drop-in group where anyone is welcome to come and practice conversations in English, in a friendly and relaxed environment.This is not a class, but an opportunity to talk with others in English and to meet new people in the community. It is specially good for ESOL learners. Free and no bookings are needed.",
+      "link": "https://christchurch.bibliocommons.com/events/6b11d04da2cc91003a52184f",
+      "image": "http://christchurch.bibliocommons.com/events/uploads/images/full/91ba262d3c1918139997ca7a0a57d1bf/english-conversation-group.jpg",
+      "start_date": "2027-01-06T21:00:00+00:00",
+      "end_date": "2027-01-06T22:00:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Fendalton Library",
+        "street": "Jeffreys Road",
+        "number": "4",
+        "city": "Fendalton",
+        "state": "Christchurch",
+        "zip": "8053",
+        "details": ""
+      },
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "",
+        "registered": ""
+      },
+      "categories": [
+        "Culture and language",
+        "Kōrero Together",
+        "Adults (ages 18+)",
+        "English"
+      ],
+      "book": null,
+      "state": "Christchurch",
+      "state_full": "Christchurch",
+      "city": "Fendalton"
+    },
+    {
       "id": "6ae3f9fede300e00451de77f",
       "title": "55+ Book Club",
       "library": "Hennepin County Library",
@@ -8315,6 +7914,44 @@
       "city": "Erlanger"
     },
     {
+      "id": "6aea24f4ebad2200454a0345",
+      "title": "40 Years, 40 Horror Films With Nick Digilio",
+      "library": "Chicago Public Library",
+      "library_slug": "chipublib",
+      "description": "Join us for a special event celebrating the release of 40 Years, 40 Horror Films with author in attendance! Award-winning film critic and beloved Chicago broadcaster Nick Digilio has passionately reviewed genre movies, championed underappreciated gems, and entertained audiences across radio, podcasts, theaters, and live events. Now, in this follow-up collection to his last book, he reflects on 40 years of horror moviegoing, movie reviewing, movie-loving — one scary movie at a time. We’ll discuss favorite films and play short scenes from titles. If you love movies, don’t miss this! For more info: https://nickdigilio.com A lifelong Chicagoan who grew up 6 blocks away from Wrigley Field, Nick Digilio is an award-winning broadcaster, film critic, writer, performer, comedian, podcast host, and professional speaker/interviewer who has entertained and informed the public for almost four decades. As a radio show host, he spent over 35 years with WGN-AM radio reviewing films and appearing on every daypart. He hosted the #1 rated overnight show on WGN for over 20 years, which featured incredible guests, fantastic interviews, popular celebrities, film reviews, and hilarious regular segments that kept listeners glued to their radios. Nick also studied and performed at The Second City, spent over 15 years as an actor, director, and playwright in Chicago’s theater community, and has performed stand-up comedy at Zanie’s comedy clubs. Nick is also an accomplished speaker, who has hosted and spoken at corporate meetings and social events throughout the Midwest. AccessibilityNeed sign language interpretation or other accessibility assistance for this event? Please call (312) 747-8184 or email access@chipublib.org to request accommodations. Requests must be made at least 14 business days before the event. Photos provided by author",
+      "link": "https://chipublib.bibliocommons.com/events/6aea24f4ebad2200454a0345",
+      "image": "http://chipublib.bibliocommons.com/events/uploads/images/full/6bc2826ee312b04c7dc8958ce9ca6a9a/012364_ArtMusicandPerformances_Banner_Biblio.jpg",
+      "start_date": "2027-01-07T00:00:00+00:00",
+      "end_date": "2027-01-07T01:30:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Rogers Park",
+        "street": "N. Clark Street",
+        "number": "6907",
+        "city": "Chicago",
+        "state": "IL",
+        "zip": "60626",
+        "details": "Community Room, 2nd Floor"
+      },
+      "registration": {
+        "required": true,
+        "full": false,
+        "capacity": "40",
+        "registered": "16"
+      },
+      "categories": [
+        "Art, Music and Performances",
+        "Author Events",
+        "Adults: 18 and up",
+        "Teens: 13 to 19 years",
+        "English"
+      ],
+      "book": null,
+      "state": "IL",
+      "state_full": "Illinois",
+      "city": "Chicago"
+    },
+    {
       "id": "6b16f3df81a48c1d779a0565",
       "title": "Science Fiction & Fantasy Book Club",
       "library": "Evanston Public Library",
@@ -8737,6 +8374,42 @@
       "city": "Lakewood"
     },
     {
+      "id": "6b28888a821b6e002c13d20e",
+      "title": "Sewing Club",
+      "library": "Christchurch City Libraries NgÄ Kete WÄnanga o Åtautahi",
+      "library_slug": "christchurch",
+      "description": "Sewing club @ New Brighton is a welcoming space for all sewists no matter your skill level. Bring along any project, whether you’re fixing something, altering clothes, working with a pattern, or starting something new. You can sew alongside others, share ideas, and build your skills in a welcoming and friendly environment. Sewing machine and overlocker available to use during library opening hours. Suitable for 18+ | Free to attend | No booking required",
+      "link": "https://christchurch.bibliocommons.com/events/6b28888a821b6e002c13d20e",
+      "image": "http://christchurch.bibliocommons.com/events/uploads/images/full/8e41696fc47ae5d6539e65ed591b18e9/sewing-new-brighton.jpg",
+      "start_date": "2027-01-07T01:30:00+00:00",
+      "end_date": "2027-01-07T03:30:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "New Brighton Library",
+        "street": "Marine Parade",
+        "number": "213",
+        "city": "New Brighton",
+        "state": "Christchurch",
+        "zip": "8061",
+        "details": ""
+      },
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "",
+        "registered": ""
+      },
+      "categories": [
+        "Craft Together",
+        "Adults (ages 18+)",
+        "English"
+      ],
+      "book": null,
+      "state": "Christchurch",
+      "state_full": "Christchurch",
+      "city": "New Brighton"
+    },
+    {
       "id": "6ae4bd6f96ec3a003ade10c3",
       "title": "LGBTQ+ Book Club and Social",
       "library": "Arapahoe Libraries",
@@ -8788,7 +8461,7 @@
         "required": true,
         "full": false,
         "capacity": "15",
-        "registered": "2"
+        "registered": "3"
       },
       "categories": [
         "Book Clubs & Author Visits",
@@ -8874,6 +8547,46 @@
       "state": "WA",
       "state_full": "Washington",
       "city": "Tacoma"
+    },
+    {
+      "id": "6a6bdc0cb44674e2601be57f",
+      "title": "Matatiki Sewing Club – Create Together!",
+      "library": "Christchurch City Libraries NgÄ Kete WÄnanga o Åtautahi",
+      "library_slug": "christchurch",
+      "description": "Got a sewing project in mind or just want to try something new? Come hang out at the Matatiki Sewing Club! It’s all about creative people getting together and making cool things. Whether you’re a sewing veteran or you’ve never touched a sewing machine, there’s a place for you here. We’ve got sewing machines and all the basics ready for you! Just bring your ideas and some fabric and see what happens. Work on your own thing, swap tips, do your mending or just enjoy the company of other makers. The Sewing Club happens during regular Open Hours, so the space is still available for other creative projects. Free. No bookings required.",
+      "link": "https://christchurch.bibliocommons.com/events/6a6bdc0cb44674e2601be57f",
+      "image": "http://christchurch.bibliocommons.com/events/uploads/images/full/0789f7503a8da1286699f721061082a4/sewing-club.jpg",
+      "start_date": "2027-01-07T03:00:00+00:00",
+      "end_date": "2027-01-07T05:00:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Matatiki Hornby Centre",
+        "street": "Smarts Road",
+        "number": "25",
+        "city": "Hornby",
+        "state": "Christchurch",
+        "zip": "8042",
+        "details": "Auahatanga Creative Space"
+      },
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "",
+        "registered": ""
+      },
+      "categories": [
+        "Pua | Imagine. Explore. Create.",
+        "Creative Times",
+        "Craft Together",
+        "Adults (ages 18+)",
+        "New adults (ages 18-24)",
+        "Older adults (ages 60+)",
+        "English"
+      ],
+      "book": null,
+      "state": "Christchurch",
+      "state_full": "Christchurch",
+      "city": "Hornby"
     },
     {
       "id": "6af38394f018c30033439570",
@@ -9508,43 +9221,6 @@
       "city": "Sherwood Park"
     },
     {
-      "id": "6b19d3d8f73c4c0284f62cc1",
-      "title": "Silent Reading Time",
-      "library": "Saint Paul Public Library",
-      "library_slug": "sppl",
-      "description": "Having trouble setting aside time to read? Reading is good for mental and physical health, but can be hard to squeeze into a busy schedule. Join us for silent reading time. Light snacks, coffee and tea will be served in the beautiful Magazine Room. Please save any discussion for the last 30 minutes of the event.",
-      "link": "https://sppl.bibliocommons.com/events/6b19d3d8f73c4c0284f62cc1",
-      "image": "http://sppl.bibliocommons.com/events/uploads/images/full/1eb08678cd00b3c175092c7b6e66bb6e/PhotoMay24,124032AM.jpg",
-      "start_date": "2027-01-07T20:00:00+00:00",
-      "end_date": "2027-01-07T21:30:00+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "George Latimer Central Library",
-        "street": "West 4th Street",
-        "number": "90",
-        "city": "Saint Paul",
-        "state": "MN",
-        "zip": "55102",
-        "details": "Innovation Lab, 3rd floor"
-      },
-      "registration": {
-        "required": true,
-        "full": false,
-        "capacity": "15",
-        "registered": "0"
-      },
-      "categories": [
-        "Book Clubs",
-        "Adult",
-        "Teen",
-        "English"
-      ],
-      "book": null,
-      "state": "MN",
-      "state_full": "Minnesota",
-      "city": "Saint Paul"
-    },
-    {
       "id": "6b0757eb45248f0033afea62",
       "title": "Virtual Author Talk: Jeff Kinney",
       "library": "Santa Clara County Library",
@@ -9823,9 +9499,9 @@
       },
       "registration": {
         "required": true,
-        "full": false,
+        "full": true,
         "capacity": "10",
-        "registered": "2"
+        "registered": "10"
       },
       "categories": [
         "Book clubs",
@@ -10485,6 +10161,47 @@
       "state": "CO",
       "state_full": "Colorado",
       "city": "Byers"
+    },
+    {
+      "id": "6b2c2b2e821b6e002c1495a7",
+      "title": "Adaptive Book Club -  All Abilities Welcome",
+      "library": "Santa Clara County Library",
+      "library_slug": "sccl",
+      "description": "Come together to read and discuss at this free, accessible meeting where ADA accommodations are provided. Discover new titles and interact with fellow participants. Whether you’re choosing your next great read or looking to share your thoughts with others, this book club is designed to support and inspire every reader. Come explore with us! No registration needed. This Book Club is facilitated by Hope Services, a nonprofit organization that provides assistance to individuals with developmental disabilities and their families through donation supported programs and advocacy.The Library supports book clubs by offering title recommendations, Book Club Kits, accessible audiobook options, and more.",
+      "link": "https://sccl.bibliocommons.com/events/6b2c2b2e821b6e002c1495a7",
+      "image": "http://sccl.bibliocommons.com/events/uploads/images/full/5a42ee5e96c0f46b48a70e942574ff30/Screenshot2026-10-01135904.png",
+      "start_date": "2027-01-08T18:00:00+00:00",
+      "end_date": "2027-01-08T19:00:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Gilroy Library",
+        "street": "W. Sixth Street",
+        "number": "350",
+        "city": "Gilroy",
+        "state": "CA",
+        "zip": "95020",
+        "details": "upstairs Quiet Study B"
+      },
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "",
+        "registered": ""
+      },
+      "categories": [
+        "Author Visits & Book Clubs",
+        "Arts & Culture",
+        "Adults",
+        "Older Adults",
+        "English"
+      ],
+      "book": {
+        "title": "clubs",
+        "author": "offering title recommendations, Book Club Kits, accessible audiobook options, and more."
+      },
+      "state": "CA",
+      "state_full": "California",
+      "city": "Gilroy"
     },
     {
       "id": "6b0eefe9821b6e002c0d6a54",
@@ -11368,7 +11085,7 @@
         "required": true,
         "full": false,
         "capacity": "20",
-        "registered": "0"
+        "registered": "1"
       },
       "categories": [
         "Book Clubs",
@@ -12275,6 +11992,42 @@
       "state": "CA",
       "state_full": "California",
       "city": "Saratoga"
+    },
+    {
+      "id": "6b2c0afe15b7b8713db6709c",
+      "title": "Advanced ESL Book Club",
+      "library": "Frisco Public Library",
+      "library_slug": "friscolibrary",
+      "description": "Are you learning English and want to practice reading and speaking in a group setting? Then the Advanced ESL Book Club is the place for you! Join other adults learning English as a Second Language in this fun and engaging club. You'll read one book a month and then come discuss it with the rest of the club. Be ready to read your favorite passages to the group! If the books on this list look too difficult. Try our Intermediate ESL Book Club. Here's the reading list: 2027 Reading List",
+      "link": "https://friscolibrary.bibliocommons.com/events/6b2c0afe15b7b8713db6709c",
+      "image": "http://friscolibrary.bibliocommons.com/events/uploads/images/full/5156b7e846356f75baf3c3f5776017f8/ESLClasses942x235.png",
+      "start_date": "2027-01-10T20:00:00+00:00",
+      "end_date": "2027-01-10T21:00:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Frisco Library",
+        "street": "Dallas Pkwy",
+        "number": "8000",
+        "city": "Frisco",
+        "state": "TX",
+        "zip": "75034",
+        "details": "Creativity Commons"
+      },
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "",
+        "registered": ""
+      },
+      "categories": [
+        "ESL Classes",
+        "Adults",
+        "English"
+      ],
+      "book": null,
+      "state": "TX",
+      "state_full": "Texas",
+      "city": "Frisco"
     },
     {
       "id": "6a7fd9234cb69d003e20f1af",
@@ -14746,7 +14499,7 @@
         "required": true,
         "full": false,
         "capacity": "100",
-        "registered": "1"
+        "registered": "3"
       },
       "categories": [
         "Author Visits & Book Clubs",
@@ -18138,7 +17891,7 @@
         "required": true,
         "full": false,
         "capacity": "20",
-        "registered": "2"
+        "registered": "3"
       },
       "categories": [
         "Silicon Valley Reads",
@@ -18245,7 +17998,7 @@
         "required": true,
         "full": false,
         "capacity": "20",
-        "registered": "0"
+        "registered": "1"
       },
       "categories": [
         "Adult Events",
@@ -18593,6 +18346,45 @@
       "city": "Englewood"
     },
     {
+      "id": "6b0759a2c225ba002c106de6",
+      "title": "Friends of the Penn Lake Library Book Club",
+      "library": "Hennepin County Library",
+      "library_slug": "hclib",
+      "description": "Join our discussion of new and interesting fiction and nonfiction titles. A limited number of lending copies will be available at the service desk. The book club meets the second Thursday of every month. Collaborator: Friends of the Penn Lake Library. Sponsor: Friends of the Hennepin County Library.January 14: Fever Beach by Carl Hiaasen",
+      "link": "https://hclib.bibliocommons.com/events/6b0759a2c225ba002c106de6",
+      "image": "http://hclib.bibliocommons.com/events/uploads/images/full/8fde4258fcaae5fe98b5a84ff4f8d7c2/BookClubs_EventBanner_942x2354.jpg",
+      "start_date": "2027-01-14T19:00:00+00:00",
+      "end_date": "2027-01-14T20:00:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Penn Lake",
+        "street": "Penn Ave. S.",
+        "number": "8800",
+        "city": "Bloomington,",
+        "state": "MN",
+        "zip": "55431",
+        "details": ""
+      },
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "",
+        "registered": ""
+      },
+      "categories": [
+        "Book Clubs",
+        "Adults",
+        "Seniors",
+        "English"
+      ],
+      "book": {
+        "title": "Fever Beach"
+      },
+      "state": "MN",
+      "state_full": "Minnesota",
+      "city": "Bloomington,"
+    },
+    {
       "id": "6b1d6564357d162f6abb35e3",
       "title": "Civic Center Morning Mystery Book Group: The Misletoe Murder and Other Stories by P. D. James",
       "library": "Marin County Free Library",
@@ -18704,6 +18496,43 @@
       "state": "AB",
       "state_full": "Alberta",
       "city": "Edmonton"
+    },
+    {
+      "id": "6b19d3d8f73c4c0284f62cc1",
+      "title": "Silent Reading Time",
+      "library": "Saint Paul Public Library",
+      "library_slug": "sppl",
+      "description": "Having trouble setting aside time to read? Reading is good for mental and physical health, but can be hard to squeeze into a busy schedule. Join us for silent reading time. Light snacks, coffee and tea will be served in the beautiful Magazine Room. Please save any discussion for the last 30 minutes of the event.",
+      "link": "https://sppl.bibliocommons.com/events/6b19d3d8f73c4c0284f62cc1",
+      "image": "http://sppl.bibliocommons.com/events/uploads/images/full/1eb08678cd00b3c175092c7b6e66bb6e/PhotoMay24,124032AM.jpg",
+      "start_date": "2027-01-14T20:00:00+00:00",
+      "end_date": "2027-01-14T21:30:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "George Latimer Central Library",
+        "street": "West 4th Street",
+        "number": "90",
+        "city": "Saint Paul",
+        "state": "MN",
+        "zip": "55102",
+        "details": "Innovation Lab, 3rd floor"
+      },
+      "registration": {
+        "required": true,
+        "full": false,
+        "capacity": "15",
+        "registered": "0"
+      },
+      "categories": [
+        "Book Clubs",
+        "Adult",
+        "Teen",
+        "English"
+      ],
+      "book": null,
+      "state": "MN",
+      "state_full": "Minnesota",
+      "city": "Saint Paul"
     },
     {
       "id": "6af8d208899b61003313ad44",
@@ -21142,6 +20971,43 @@
       "city": "Norton Shores"
     },
     {
+      "id": "6b2c26b6f19038750cef0f25",
+      "title": "Albany Library Saturday Afternoon Book Club: Poetry and Potluck",
+      "library": "Alameda County Library",
+      "library_slug": "aclibrary",
+      "description": "Looking for your next great read? Join Albany Library's Saturday Afternoon Book Club! The group meets on the third Saturday of each month and is open to teens and adults. Members collaboratively choose all reading materials, making every meeting unique. Grab a spot and join our next discussion!January Gathering: Poetry and Potluck Join us for an afternoon of poetry, conversation, and shared refreshments. * Bring a poem to share with the group. It can be an original, an old favorite, a new discovery, or even song lyrics. * If possible, bring 10 copies of the poem to share with the group. * If you would like, bring a small contribution of finger food for our potluck. Think cookies, fruit, cheese & crackers, nuts. Please bring food that does not require plates or utensils. Remember, this is a safe space where members provide meaningful feedback to all who participate.Space is limited to 25 participants. First come, first served. Library staff may take photos, videos, or audio recordings at our events. Please tell us if you do not wish to be photographed, video-recorded, or audio-recorded. We will always respect your requests. An ASL (American Sign Language) interpreter or closed captioning can be provided for this program if requested at least seven (7) days in advance. For assistance, please contact your library or accessibility@aclibrary.org.",
+      "link": "https://aclibrary.bibliocommons.com/events/6b2c26b6f19038750cef0f25",
+      "image": "http://aclibrary.bibliocommons.com/events/uploads/images/full/9ed80835b24c7e95f55a62179fa680b4/BookClubs.png",
+      "start_date": "2027-01-16T21:00:00+00:00",
+      "end_date": "2027-01-16T23:00:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Albany",
+        "street": "Marin Ave",
+        "number": "1247",
+        "city": "Albany",
+        "state": "CA",
+        "zip": "94706",
+        "details": "Edith Stone Room."
+      },
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "",
+        "registered": ""
+      },
+      "categories": [
+        "Book Clubs",
+        "Adults",
+        "Teens",
+        "English"
+      ],
+      "book": null,
+      "state": "CA",
+      "state_full": "California",
+      "city": "Albany"
+    },
+    {
       "id": "6a871a2836204e08fbb5d4b2",
       "title": "Other Worlds Book Club",
       "library": "Omaha Public Library",
@@ -22016,6 +21882,44 @@
         "English"
       ],
       "book": null,
+      "state": "AB",
+      "state_full": "Alberta",
+      "city": "Edmonton"
+    },
+    {
+      "id": "6ac3b60311bbf300684b011e",
+      "title": "Book Clubs of EPL: This Place: 150 Years Retold",
+      "library": "Edmonton Public Library",
+      "library_slug": "epl",
+      "description": "Love reading? Love to talk about books you've read? Come join us for lively discussions on all types of fiction and non-fiction. We'll feature different titles and authors each month. Join us to share your impressions, thoughts and interpretations of a book we have all read. This Place: 150 Years Retold by Kateri Akiwenzie-Damm Explore the last 150 years through the eyes of Indigenous creators in this groundbreaking graphic novel anthology. Beautifully illustrated, these stories are an emotional and enlightening journey through magic realism, serial killings, psychic battles, and time travel. See how Indigenous peoples have survived a post-apocalyptic world since Contact.",
+      "link": "https://epl.bibliocommons.com/events/6ac3b60311bbf300684b011e",
+      "image": "http://epl.bibliocommons.com/events/uploads/images/full/95cd1a49f5f18d94290bfa673ac63ed1/2020-10-29%2021_31_44-BookClubs_Relaunch_PROOFS_OCT2020_V2.pdf%20-%20Adobe%20Acrobat%20Reader%20DC.png",
+      "start_date": "2027-01-19T01:00:00+00:00",
+      "end_date": "2027-01-19T02:00:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Heritage Valley",
+        "street": "119A Street SW",
+        "number": "2873",
+        "city": "Edmonton",
+        "state": "AB",
+        "zip": "T6W 3R3",
+        "details": "Program Room"
+      },
+      "registration": {
+        "required": true,
+        "full": true,
+        "capacity": "1",
+        "registered": "2"
+      },
+      "categories": [
+        "Book Clubs",
+        "Adult",
+        "English"
+      ],
+      "book": {
+        "title": "This Place: 150 Years Retold by Kateri Akiwenzie-Damm"
+      },
       "state": "AB",
       "state_full": "Alberta",
       "city": "Edmonton"
@@ -22900,6 +22804,44 @@
       "state": "Michigan",
       "state_full": "Michigan",
       "city": "Holland"
+    },
+    {
+      "id": "6b2c313f361da083c4a83ea0",
+      "title": "One Book One San Diego: Tween Time",
+      "library": "San Diego County Library",
+      "library_slug": "sdcl",
+      "description": "Join us for a One Book One San Diego themed Tween Time. Tweens and middle schoolers are welcome to participate in a craft and snack inspired by the book, \"The Cartoonists Club.\" Copies of the book will be available for participants. First come, first served.",
+      "link": "https://sdcl.bibliocommons.com/events/6b2c313f361da083c4a83ea0",
+      "image": "http://sdcl.bibliocommons.com/events/uploads/images/full/9510e7e7aaea0be211260cd830fa4dd4/EventsCalendarBanner-Afterschool.png",
+      "start_date": "2027-01-19T23:30:00+00:00",
+      "end_date": "2027-01-20T00:30:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Vista",
+        "street": "Eucalyptus Avenue",
+        "number": "700",
+        "city": "Vista",
+        "state": "CA",
+        "zip": "92084",
+        "details": ""
+      },
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "",
+        "registered": ""
+      },
+      "categories": [
+        "One Book One San Diego",
+        "Afterschool",
+        "Kids",
+        "Teens",
+        "English"
+      ],
+      "book": null,
+      "state": "CA",
+      "state_full": "California",
+      "city": "Vista"
     },
     {
       "id": "6ae4be6df9d28050ccafeca4",
@@ -24060,6 +24002,42 @@
       "state": "NC",
       "state_full": "North Carolina",
       "city": "Charlotte"
+    },
+    {
+      "id": "6b2c3a045730ef40f2992e63",
+      "title": "Arivaca Book Club",
+      "library": "Pima County Public Library",
+      "library_slug": "pima",
+      "description": "Join us in our discussion about the book A Confederacy of Dunces By John Kennedy Toole Meet Ignatius J. Reilly, an eccentric, outspoken, and unapologetically unconventional man living in New Orleans. After an unexpected turn of events forces him to find a job, Ignatius embarks on a series of misadventures that bring him into contact with the city's colorful characters and chaotic world. Filled with outrageous situations, sharp wit, and social satire, A Confederacy of Dunces is a hilariously absurd tale of one man's struggle against a world he believes has gone completely mad.",
+      "link": "https://pima.bibliocommons.com/events/6b2c3a045730ef40f2992e63",
+      "image": "http://pima.bibliocommons.com/events/uploads/images/full/2547483f0ffbdb50129b00e4952f24d3/BookClub.png",
+      "start_date": "2027-01-20T21:00:00+00:00",
+      "end_date": "2027-01-20T22:30:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Caviglia-Arivaca Library",
+        "street": "W. Arivaca Rd.",
+        "number": "17050",
+        "city": "Arivaca",
+        "state": "AZ",
+        "zip": "85601",
+        "details": ""
+      },
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "",
+        "registered": ""
+      },
+      "categories": [
+        "Book Club",
+        "Adults (18+)",
+        "English"
+      ],
+      "book": null,
+      "state": "AZ",
+      "state_full": "Arizona",
+      "city": "Arivaca"
     },
     {
       "id": "6ae500ed9d27a00045548e99",
@@ -25602,43 +25580,6 @@
       "city": "Markham"
     },
     {
-      "id": "6af664b4899b610033135309",
-      "title": "Borrego Springs Book Club",
-      "library": "San Diego County Library",
-      "library_slug": "sdcl",
-      "description": "Join us to discuss this year's One Book, One San Diego selection. \"The Buffalo Hunter\" by Stephen Graham Jones. It will be a great opportunity to meet other book lovers and discover a new author.",
-      "link": "https://sdcl.bibliocommons.com/events/6af664b4899b610033135309",
-      "image": "http://sdcl.bibliocommons.com/events/uploads/images/full/15706881ee52106f7cdf31a7c337fa0d/EventsCalendarBanner-BookDiscussion.png",
-      "start_date": "2027-01-21T23:30:00+00:00",
-      "end_date": "2027-01-22T00:30:00+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "Borrego Springs",
-        "street": "Country Club Road",
-        "number": "2580",
-        "city": "Borrego Springs",
-        "state": "California",
-        "zip": "92004",
-        "details": ""
-      },
-      "registration": {
-        "required": false,
-        "full": false,
-        "capacity": "",
-        "registered": ""
-      },
-      "categories": [
-        "One Book One San Diego",
-        "Book Club",
-        "Older Adults 55+",
-        "English"
-      ],
-      "book": null,
-      "state": "California",
-      "state_full": "California",
-      "city": "Borrego Springs"
-    },
-    {
       "id": "6ae9fdae3c35b95bcb295c37",
       "title": "All Booked Up!",
       "library": "SDG Library",
@@ -26010,48 +25951,6 @@
       "state": "CA",
       "state_full": "California",
       "city": "Novato"
-    },
-    {
-      "id": "6aeb7a903c35b95bcb29affa",
-      "title": "Adult Book Discussion: The True True Story of Raja the Gullible and his mother",
-      "library": "Santa Clara County Library",
-      "library_slug": "sccl",
-      "description": "In January, the Cupertino Library Adult Book Discussion Group will talk about the novel The True True Story of Raja the Gullible and his mother by Rabih Alameddine (2025) Raja is a gay 63 year-old High School philosophy teacher who loves books, meditative walks and solitude. But solitude is almost impossible to achieve while sharing a tiny apartment in Beirut with his curious mother. So when Raja is offered an all expenses paid writing residency in America, he jumps at the chance. He is not prepared for the way his apparent good fortune forces him to recall a lifetime full of painful memories.The Adult Book Group meets on the third Wednesday morning of each month at 11 am, and on the third Thursday evening of each month at 7pm. Both meetings are held in Room 201B Adults of all ages are welcome. All meetings are sponsored by The Friends of the Cupertino Library.For accessibility accommodations (ex. ASL), please fill out the online form at sccld.org/accessibility 7+days prior to the event. If you need assistance with the form, speak with a staff member at your local library, call (408) 540-3945, or email us at ask@sccl.org.",
-      "link": "https://sccl.bibliocommons.com/events/6aeb7a903c35b95bcb29affa",
-      "image": "http://sccl.bibliocommons.com/events/uploads/images/full/4e806f3e630e974f7a5e80c1f516bf29/AuthorVisit&BookClubsBibliowebCalendar.png",
-      "start_date": "2027-01-22T03:00:00+00:00",
-      "end_date": "2027-01-22T04:15:00+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "Cupertino Library",
-        "street": "Torre Avenue",
-        "number": "10800",
-        "city": "Cupertino",
-        "state": "CA",
-        "zip": "95014",
-        "details": "Room 201B"
-      },
-      "registration": {
-        "required": false,
-        "full": false,
-        "capacity": "",
-        "registered": ""
-      },
-      "categories": [
-        "Author Visits & Book Clubs",
-        "Arts & Culture",
-        "Entertainment & Recreation",
-        "Adults",
-        "Older Adults",
-        "English"
-      ],
-      "book": {
-        "title": "Group meets on the third Wednesday morning of each month at 11 am, and on the third Thursday evening of each month at 7pm. Both meetings are held in Room 201B Adults of all ages are welcome. All meetings are sponsored",
-        "author": "The Friends of the Cupertino Library."
-      },
-      "state": "CA",
-      "state_full": "California",
-      "city": "Cupertino"
     },
     {
       "id": "69617d7d1e64afd01e537580",
@@ -26466,6 +26365,46 @@
       "city": "Foster City"
     },
     {
+      "id": "6b2c04e8bc2a2300335945e5",
+      "title": "Family Literacy Day Fair",
+      "library": "Halifax Public Libraries",
+      "library_slug": "halifax",
+      "description": "Non-branch Location: BGC Greater Halifax, Dartmouth North | 60 Farrell St, Dartmouth, B3A 4B3 Craft together, learn forever! Join us at this free family event as we celebrate Family Literacy Day. Families will be able to play games, make puppets, contribute to the felt wall, enjoy a puppet show, and more. Bring the whole family, there will be activities for all ages. Free books will be offered to everyone, please bring a bag. In partnership with the Dartmouth Learning Network, the North Grove, BGC Greater Halifax Club, United for Literacy, the Mobile Food Market, and the Government of Nova Scotia.",
+      "link": "https://halifax.bibliocommons.com/events/6b2c04e8bc2a2300335945e5",
+      "image": "http://halifax.bibliocommons.com/events/uploads/images/full/18e2629bdc2c896360f7f6d527b84dd7/Biblio-Events-V2-760x230-Arts&Crafts.jpg",
+      "start_date": "2027-01-23T14:00:00+00:00",
+      "end_date": "2027-01-23T17:00:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "BGC Greater Halifax, Dartmouth North Location",
+        "street": "Farrell Street",
+        "number": "60",
+        "city": "Dartmouth",
+        "state": "NS",
+        "zip": "B3A 4B3",
+        "details": ""
+      },
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "",
+        "registered": ""
+      },
+      "categories": [
+        "Arts & Crafts",
+        "Special Events",
+        "All Ages",
+        "Kids",
+        "Preschoolers",
+        "Teens",
+        "English"
+      ],
+      "book": null,
+      "state": "NS",
+      "state_full": "Nova Scotia",
+      "city": "Dartmouth"
+    },
+    {
       "id": "6b15f0ccc3c08a00336a1dd7",
       "title": "Business Book Club: Pitch",
       "library": "Frisco Public Library",
@@ -26778,7 +26717,7 @@
         "required": true,
         "full": false,
         "capacity": "20",
-        "registered": "1"
+        "registered": "2"
       },
       "categories": [
         "Book Clubs",
@@ -27011,6 +26950,43 @@
         "Books and Reading",
         "City of Atlanta/Dekalb",
         "District 5",
+        "Adults",
+        "English"
+      ],
+      "book": null,
+      "state": "GA",
+      "state_full": "Georgia",
+      "city": "Atlanta"
+    },
+    {
+      "id": "6acfc7c7de300e00451a6da9",
+      "title": "Cascade Library Book Club",
+      "library": "Fulton County Library System",
+      "library_slug": "fulcolibrary",
+      "description": "Do you enjoy reading and discussing books? Join the Cascade Library's monthly book club to explore a range of genres and, most importantly, make new friends who share your passion!",
+      "link": "https://fulcolibrary.bibliocommons.com/events/6acfc7c7de300e00451a6da9",
+      "image": "http://fulcolibrary.bibliocommons.com/events/uploads/images/full/ff48b96408c548717da3f3378e6f5472/BookClubDigital.jpg",
+      "start_date": "2027-01-25T23:00:00+00:00",
+      "end_date": "2027-01-26T00:30:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Cascade Branch",
+        "street": "Cascade Road SW",
+        "number": "3665",
+        "city": "Atlanta",
+        "state": "GA",
+        "zip": "30331",
+        "details": ""
+      },
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "",
+        "registered": ""
+      },
+      "categories": [
+        "The Year of the Book",
+        "Book Clubs",
         "Adults",
         "English"
       ],
@@ -27372,6 +27348,46 @@
       "state": "AZ",
       "state_full": "Arizona",
       "city": "Chandler"
+    },
+    {
+      "id": "6b24574212cb5700450f76d1",
+      "title": "Lit Lovers Book Club",
+      "library": "San Mateo County Libraries",
+      "library_slug": "smcl",
+      "description": "Love great books and thoughtful conversations? Join the Lit Lovers Book Club at Foster City Library! Connect with fellow literature lovers as we explore acclaimed books, works by award-winning authors and thought-provoking stories. No literary expertise needed. Just a love of reading and a willingness to share! Share your thoughts on the plot, writing style or anything that catches your interest. Enjoy our lively discussions as we exchange perspectives and discover new ideas together. Our reading list is shaped by member suggestions, librarian picks, award-winning titles and books featured at author talks. Whether in-person or online, all adult readers are welcome. Be sure to join our mailing list to receive up-to-date info on titles and how to join us online. Explore upcoming books!",
+      "link": "https://smcl.bibliocommons.com/events/6b24574212cb5700450f76d1",
+      "image": "",
+      "start_date": "2027-01-26T02:45:00+00:00",
+      "end_date": "2027-01-26T03:45:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Foster City",
+        "street": "East Hillsdale Boulevard",
+        "number": "1000",
+        "city": "Foster City",
+        "state": "CA",
+        "zip": "94404",
+        "details": "Discovery Room (aka Conference Room)"
+      },
+      "registration": {
+        "required": true,
+        "full": false,
+        "capacity": "",
+        "registered": ""
+      },
+      "categories": [
+        "Book Clubs",
+        "Adults (19+)",
+        "Adults (55+)",
+        "English"
+      ],
+      "book": {
+        "title": "Club at Foster City Library! Connect with fellow literature lovers as we explore acclaimed books, works",
+        "author": "award-winning authors and thought-provoking stories."
+      },
+      "state": "CA",
+      "state_full": "California",
+      "city": "Foster City"
     },
     {
       "id": "6b1c52bc87ef20256806a834",
@@ -28208,7 +28224,7 @@
         "required": true,
         "full": false,
         "capacity": "18",
-        "registered": "7"
+        "registered": "8"
       },
       "categories": [
         "Book & Movie Clubs",
@@ -29456,6 +29472,42 @@
       "city": "Erlanger"
     },
     {
+      "id": "6b2bf07bf344b94fcbe3a702",
+      "title": "LEGO Club",
+      "library": "Laurel County Public Library",
+      "library_slug": "laurellibrary",
+      "description": "Did you know that building with LEGOS enhances fine motor skills? Bring your favorite master builder and take advantage of the library’s LEGO collection. Take home a LEGO book full of fun ideas that will keep building on your child’s imagination.",
+      "link": "https://laurellibrary.bibliocommons.com/events/6b2bf07bf344b94fcbe3a702",
+      "image": "http://laurellibrary.bibliocommons.com/events/uploads/images/full/574eada6c2bff62a15eb665ae4a7e019/stock_LEGOClub.jpg",
+      "start_date": "2027-01-28T23:00:00+00:00",
+      "end_date": "2027-01-29T00:00:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Main Branch",
+        "street": "College Park Drive",
+        "number": "120",
+        "city": "London",
+        "state": "KY",
+        "zip": "40741",
+        "details": "Community Room"
+      },
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "",
+        "registered": ""
+      },
+      "categories": [
+        "Gaming",
+        "Kids",
+        "English"
+      ],
+      "book": null,
+      "state": "KY",
+      "state_full": "Kentucky",
+      "city": "London"
+    },
+    {
       "id": "6b13338e24f6e3162af0190b",
       "title": "Been There, Read That Book Club",
       "library": "Aurora Public Library",
@@ -29603,6 +29655,42 @@
       "state": "Ontario",
       "state_full": "Ontario",
       "city": "Lancaster"
+    },
+    {
+      "id": "6ae4be36de300e00451dfe98",
+      "title": "Graphic Arts Book Club (Ages 9-12)",
+      "library": "Arapahoe Libraries",
+      "library_slug": "arapahoelibraries",
+      "description": "Calling all tween graphic novel readers and artists! Join us for our monthly \"Graphic Arts Book Club\" where we will discuss a graphic novel and build up our drawing skills.For our book selection, we're going to discuss the manga Say Hello to Mr Wallaby!You can access it through the library, or get a digital copy through Hoopla with your library card! This program is designed for kids (ages 9-12) based on the skills we'll be practicing or the tools used. Offering age-appropriate programming allows us to craft memorable and personalized experiences for all our patrons, no matter their age.Manage your event registration through \"My Events\" when signed in to a library account.",
+      "link": "https://arapahoelibraries.bibliocommons.com/events/6ae4be36de300e00451dfe98",
+      "image": "http://arapahoelibraries.bibliocommons.com/events/uploads/images/full/c2b39408e86bf91bb45ab8168c30cbd4/GraphicNovelBookClub_webbanner.jpg",
+      "start_date": "2027-01-29T00:00:00+00:00",
+      "end_date": "2027-01-29T01:00:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Southglenn Library",
+        "street": "S. Vine St.",
+        "number": "6972",
+        "city": "Centennial",
+        "state": "CO",
+        "zip": "80122",
+        "details": "Meeting Room A"
+      },
+      "registration": {
+        "required": true,
+        "full": false,
+        "capacity": "20",
+        "registered": "10"
+      },
+      "categories": [
+        "Book & Movie Clubs",
+        "Tweens (9–12)",
+        "English"
+      ],
+      "book": null,
+      "state": "CO",
+      "state_full": "Colorado",
+      "city": "Centennial"
     },
     {
       "id": "6b242f8a7e8dd0230b90611b",
@@ -30819,7 +30907,7 @@
         "required": true,
         "full": false,
         "capacity": "15",
-        "registered": "6"
+        "registered": "7"
       },
       "categories": [
         "Book Groups",
@@ -30842,42 +30930,6 @@
       "image": "http://pima.bibliocommons.com/events/uploads/images/full/804d2066dbf18af1ccf68d086086e9e3/CommunityMeeting.png",
       "start_date": "2027-02-02T22:30:00+00:00",
       "end_date": "2027-02-02T23:30:00+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "Dusenberry-River Library",
-        "street": "E. River Rd., Ste. 105",
-        "number": "5605",
-        "city": "Tucson",
-        "state": "AZ",
-        "zip": "85750",
-        "details": "Meeting Room"
-      },
-      "registration": {
-        "required": false,
-        "full": false,
-        "capacity": "",
-        "registered": ""
-      },
-      "categories": [
-        "Community Meeting",
-        "Adults (18+)",
-        "English"
-      ],
-      "book": null,
-      "state": "AZ",
-      "state_full": "Arizona",
-      "city": "Tucson"
-    },
-    {
-      "id": "6a338ebd4407827f8aa5bc3a",
-      "title": "Community Meeting: River Readers Book Club",
-      "library": "Pima County Public Library",
-      "library_slug": "pima",
-      "description": "Community meeting. This is not a library-sponsored event. Date and time may change without notice.",
-      "link": "https://pima.bibliocommons.com/events/6a338ebd4407827f8aa5bc3a",
-      "image": "http://pima.bibliocommons.com/events/uploads/images/full/804d2066dbf18af1ccf68d086086e9e3/CommunityMeeting.png",
-      "start_date": "2027-02-02T23:00:00+00:00",
-      "end_date": "2027-02-03T00:30:00+00:00",
       "is_virtual": false,
       "location": {
         "name": "Dusenberry-River Library",
@@ -32259,9 +32311,9 @@
       },
       "registration": {
         "required": true,
-        "full": false,
+        "full": true,
         "capacity": "10",
-        "registered": "3"
+        "registered": "10"
       },
       "categories": [
         "Book clubs",
@@ -34579,7 +34631,7 @@
         "required": true,
         "full": false,
         "capacity": "15",
-        "registered": "0"
+        "registered": "2"
       },
       "categories": [
         "Books & Movies",
@@ -34700,42 +34752,6 @@
       "state": "NS",
       "state_full": "Nova Scotia",
       "city": "Upper Tantallon"
-    },
-    {
-      "id": "6b0627472e92520090b3a829",
-      "title": "Read & Write Book Club - For Adults Learning English",
-      "library": "Alameda County Library",
-      "library_slug": "aclibrary",
-      "description": "Do you want to improve your English reading, writing, and conversation skills? This is the book club for you! We will be reading The Endless Steppe: Growing Up in Siberia by Esther Hautzig. This book is a memoir that takes place during the WWII historical era. It has themes of hope and resilience. Copies of the book and notebooks for writing practice will be provided. This book club is recommended for adults learning English who are at an intermediate level. Library staff may take photos, videos, or audio recordings at our events. Please tell us if you do not wish to be photographed, video-recorded, or audio-recorded. We will always respect your requests! An ASL (American Sign Language) interpreter or closed captioning can be provided for this program if requested at least seven (7) days in advance. For assistance, please contact your library or accessibility@aclibrary.org.",
-      "link": "https://aclibrary.bibliocommons.com/events/6b0627472e92520090b3a829",
-      "image": "http://aclibrary.bibliocommons.com/events/uploads/images/full/9ed80835b24c7e95f55a62179fa680b4/BookClubs.png",
-      "start_date": "2027-02-11T18:00:00+00:00",
-      "end_date": "2027-02-11T20:00:00+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "Newark",
-        "street": "Newark Blvd.",
-        "number": "37055",
-        "city": "Newark",
-        "state": "CA",
-        "zip": "94560",
-        "details": "Learning Lab, Second Floor"
-      },
-      "registration": {
-        "required": true,
-        "full": true,
-        "capacity": "9",
-        "registered": "9"
-      },
-      "categories": [
-        "Book Clubs",
-        "Adults",
-        "English"
-      ],
-      "book": null,
-      "state": "CA",
-      "state_full": "California",
-      "city": "Newark"
     },
     {
       "id": "6b215dd2a032b13ea4e98674",
@@ -35474,6 +35490,42 @@
       "state": "California",
       "state_full": "California",
       "city": "Oakland"
+    },
+    {
+      "id": "6b2c0afe15b7b8713db6709d",
+      "title": "Advanced ESL Book Club",
+      "library": "Frisco Public Library",
+      "library_slug": "friscolibrary",
+      "description": "Are you learning English and want to practice reading and speaking in a group setting? Then the Advanced ESL Book Club is the place for you! Join other adults learning English as a Second Language in this fun and engaging club. You'll read one book a month and then come discuss it with the rest of the club. Be ready to read your favorite passages to the group! If the books on this list look too difficult. Try our Intermediate ESL Book Club. Here's the reading list: 2027 Reading List",
+      "link": "https://friscolibrary.bibliocommons.com/events/6b2c0afe15b7b8713db6709d",
+      "image": "http://friscolibrary.bibliocommons.com/events/uploads/images/full/5156b7e846356f75baf3c3f5776017f8/ESLClasses942x235.png",
+      "start_date": "2027-02-14T20:00:00+00:00",
+      "end_date": "2027-02-14T21:00:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Frisco Library",
+        "street": "Dallas Pkwy",
+        "number": "8000",
+        "city": "Frisco",
+        "state": "TX",
+        "zip": "75034",
+        "details": "Creativity Commons"
+      },
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "",
+        "registered": ""
+      },
+      "categories": [
+        "ESL Classes",
+        "Adults",
+        "English"
+      ],
+      "book": null,
+      "state": "TX",
+      "state_full": "Texas",
+      "city": "Frisco"
     },
     {
       "id": "6ada6ceb901b02002cc46796",
@@ -38221,42 +38273,6 @@
       "city": "Chandler"
     },
     {
-      "id": "6b1c52bc87ef20256806a838",
-      "title": "Seniors Social",
-      "library": "Halifax Public Libraries",
-      "library_slug": "halifax",
-      "description": "Join us for a relaxed and welcoming Seniors Social designed to support activity, connection, and community. This free program offers a mix of activity, games, and social time in a friendly, inclusive space. Participants can enjoy a variety of activities, games, and sometimes guests, or simply sit back with a coffee or tea and connect with others. We’ll also feature large-print books and recipes for easy browsing. All abilities are welcome, and activities are optional. Come for what interests you and stay for what feels good.",
-      "link": "https://halifax.bibliocommons.com/events/6b1c52bc87ef20256806a838",
-      "image": "http://halifax.bibliocommons.com/events/uploads/images/full/3a2a0d59147c160da0073a68faf973ad/Biblio-Events-V2-760x230-Socials&CLubs.jpg",
-      "start_date": "2027-02-23T14:00:00+00:00",
-      "end_date": "2027-02-23T15:30:00+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "Halifax North Memorial Public Library",
-        "street": "Gottingen Street",
-        "number": "2285",
-        "city": "Halifax",
-        "state": "NS",
-        "zip": "B3K 3B6",
-        "details": ""
-      },
-      "registration": {
-        "required": false,
-        "full": false,
-        "capacity": "",
-        "registered": ""
-      },
-      "categories": [
-        "Socials & Clubs",
-        "Adults",
-        "English"
-      ],
-      "book": null,
-      "state": "NS",
-      "state_full": "Nova Scotia",
-      "city": "Halifax"
-    },
-    {
       "id": "6b230416357d162f6abc4852",
       "title": "OCFPL Whodunits Book Club: Dentist by Tim Sullivan.",
       "library": "Ocean City Free Public Library",
@@ -40622,7 +40638,7 @@
         "required": true,
         "full": false,
         "capacity": "10",
-        "registered": "2"
+        "registered": "7"
       },
       "categories": [
         "Book clubs",
@@ -41867,7 +41883,7 @@
         "required": true,
         "full": false,
         "capacity": "15",
-        "registered": "0"
+        "registered": "1"
       },
       "categories": [
         "Books & Movies",
@@ -42249,6 +42265,42 @@
       "state": "WA",
       "state_full": "Washington",
       "city": "Tacoma"
+    },
+    {
+      "id": "6b2c0afe15b7b8713db6709e",
+      "title": "Advanced ESL Book Club",
+      "library": "Frisco Public Library",
+      "library_slug": "friscolibrary",
+      "description": "Are you learning English and want to practice reading and speaking in a group setting? Then the Advanced ESL Book Club is the place for you! Join other adults learning English as a Second Language in this fun and engaging club. You'll read one book a month and then come discuss it with the rest of the club. Be ready to read your favorite passages to the group! If the books on this list look too difficult. Try our Intermediate ESL Book Club. Here's the reading list: 2027 Reading List",
+      "link": "https://friscolibrary.bibliocommons.com/events/6b2c0afe15b7b8713db6709e",
+      "image": "http://friscolibrary.bibliocommons.com/events/uploads/images/full/5156b7e846356f75baf3c3f5776017f8/ESLClasses942x235.png",
+      "start_date": "2027-03-14T19:00:00+00:00",
+      "end_date": "2027-03-14T20:00:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Frisco Library",
+        "street": "Dallas Pkwy",
+        "number": "8000",
+        "city": "Frisco",
+        "state": "TX",
+        "zip": "75034",
+        "details": "Creativity Commons"
+      },
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "",
+        "registered": ""
+      },
+      "categories": [
+        "ESL Classes",
+        "Adults",
+        "English"
+      ],
+      "book": null,
+      "state": "TX",
+      "state_full": "Texas",
+      "city": "Frisco"
     },
     {
       "id": "6aea25848389bd86bfa45d1c",
@@ -43725,6 +43777,43 @@
       "city": ""
     },
     {
+      "id": "6b11c1e1821b6e002c0dff9d",
+      "title": "Books on Tap",
+      "library": "Tacoma Public Library",
+      "library_slug": "tacoma",
+      "description": "Join us at Books on Tap to discuss Biological War: A Scenario, by Annie Jacobsen. \"A lab accident, a bio-attack, a global pandemic, and the collapse of human society. In this essential new book, based on dozens of new interviews with experts with high-level political, governmental, medical, and military responsibility, Annie Jacobsen examines this very scenario. It would be only a matter of days from such a global infection before the infrastructure built to handle this gravest of situations would be in a battle for human existence. The fallout: mass death, total societal breakdown, widespread insurrection, anarchy, and a plague-ravaged wasteland that no longer resembles modern civilization. In other words: dystopia. Following the gripping narrative style that launched Nuclear War to the New York Times bestseller list, Jacobsen looks deeply at a situation that is in some ways the opposite of a nuclear bomb: There is no mushroom cloud, no shock wave or blast. Instead, the scenario that could end the world as we know it begins with something so small, and something so malicious, that when used for evil, only evil can result. This is what could happen; a ticking-clock roadmap to the hours, days, and weeks following the release of a biological agent, that serves as the most essential, forward-looking journalism in preparation for urgent societal upheaval.\" -amazon.com Print copies are available via our website. This month's location will be E9 Brewing Co. & Taproom Explore all of Tacoma Public Library's Book Clubs.",
+      "link": "https://tacoma.bibliocommons.com/events/6b11c1e1821b6e002c0dff9d",
+      "image": "http://tacoma.bibliocommons.com/events/uploads/images/full/904e993dcb90f80b0eb7eb7633dca245/booksontap_spotlight.jpg",
+      "start_date": "2027-03-24T02:00:00+00:00",
+      "end_date": "2027-03-24T03:00:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "E9 Brewing & Tap Room",
+        "street": "Fawcett Avenue",
+        "number": "2506",
+        "city": "Tacoma",
+        "state": "WA",
+        "zip": "98402",
+        "details": ""
+      },
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "",
+        "registered": ""
+      },
+      "categories": [
+        "Around Town",
+        "Book Clubs",
+        "Adults",
+        "English"
+      ],
+      "book": null,
+      "state": "WA",
+      "state_full": "Washington",
+      "city": "Tacoma"
+    },
+    {
       "id": "6a89c29a57c264087ad2ee08",
       "title": "Next Chapter Book Club",
       "library": "Glenview Public Library",
@@ -44288,7 +44377,7 @@
         "required": true,
         "full": false,
         "capacity": "10",
-        "registered": "2"
+        "registered": "5"
       },
       "categories": [
         "Book clubs",
@@ -44970,6 +45059,42 @@
       "city": "Palo Alto"
     },
     {
+      "id": "6b2c0afe15b7b8713db6709f",
+      "title": "Advanced ESL Book Club",
+      "library": "Frisco Public Library",
+      "library_slug": "friscolibrary",
+      "description": "Are you learning English and want to practice reading and speaking in a group setting? Then the Advanced ESL Book Club is the place for you! Join other adults learning English as a Second Language in this fun and engaging club. You'll read one book a month and then come discuss it with the rest of the club. Be ready to read your favorite passages to the group! If the books on this list look too difficult. Try our Intermediate ESL Book Club. Here's the reading list: 2027 Reading List",
+      "link": "https://friscolibrary.bibliocommons.com/events/6b2c0afe15b7b8713db6709f",
+      "image": "http://friscolibrary.bibliocommons.com/events/uploads/images/full/5156b7e846356f75baf3c3f5776017f8/ESLClasses942x235.png",
+      "start_date": "2027-04-11T19:00:00+00:00",
+      "end_date": "2027-04-11T20:00:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Frisco Library",
+        "street": "Dallas Pkwy",
+        "number": "8000",
+        "city": "Frisco",
+        "state": "TX",
+        "zip": "75034",
+        "details": "Creativity Commons"
+      },
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "",
+        "registered": ""
+      },
+      "categories": [
+        "ESL Classes",
+        "Adults",
+        "English"
+      ],
+      "book": null,
+      "state": "TX",
+      "state_full": "Texas",
+      "city": "Frisco"
+    },
+    {
       "id": "6a7a0755e700090faa693f00",
       "title": "Mystery Lovers Book Club",
       "library": "Kenosha Public Library",
@@ -45589,7 +45714,7 @@
         "required": true,
         "full": false,
         "capacity": "15",
-        "registered": "0"
+        "registered": "1"
       },
       "categories": [
         "Books & Movies",
@@ -46845,42 +46970,6 @@
       "city": "East Lansing"
     },
     {
-      "id": "6b15e95bd1d542002ccbed88",
-      "title": "Undead & UnRead: The Fifth Season",
-      "library": "Frisco Public Library",
-      "library_slug": "friscolibrary",
-      "description": "Meets monthly to discuss science fiction, horror, and fantasy books. Undead & UnRead members meet the 2nd Tuesday of every month at 7 p.m. in Creativity Commons on Level 1. Are you unable to attend an in-person meeting? You can still join the discussion online in Zoom. Click here to join the discussion online. (Link available after previous month's meeting.) Meeting ID: TBDPasscode: TBD The Fifth Season",
-      "link": "https://friscolibrary.bibliocommons.com/events/6b15e95bd1d542002ccbed88",
-      "image": "http://friscolibrary.bibliocommons.com/events/uploads/images/full/53dc2e315f90c72849ce66fa6acac796/BookClubsandReadingEvents942x235.jpg",
-      "start_date": "2027-05-12T00:00:00+00:00",
-      "end_date": "2027-05-12T01:30:00+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "Frisco Library",
-        "street": "Dallas Pkwy",
-        "number": "8000",
-        "city": "Frisco",
-        "state": "TX",
-        "zip": "75034",
-        "details": "Creativity Commons"
-      },
-      "registration": {
-        "required": false,
-        "full": false,
-        "capacity": "",
-        "registered": ""
-      },
-      "categories": [
-        "Book Clubs & Reading Events",
-        "Adults",
-        "English"
-      ],
-      "book": null,
-      "state": "TX",
-      "state_full": "Texas",
-      "city": "Frisco"
-    },
-    {
       "id": "6a89c29a57c264087ad2ee0f",
       "title": "Next Chapter Book Club",
       "library": "Glenview Public Library",
@@ -46919,45 +47008,6 @@
       "city": "Glenview"
     },
     {
-      "id": "6af74cc54896360041d13a98",
-      "title": "Read to Rover",
-      "library": "Frisco Public Library",
-      "library_slug": "friscolibrary",
-      "description": "Grab a book and practice read-aloud skills with a therapeutic furry friend. For independent readers in grades 1st through 5th only. Guardians and siblings will be asked to wait outside the room and are welcome to enjoy the rest of the library. Certified dogs graciously provided by Heart of Texas Therapy Dogs and Pet Partners of Greater Dallas. Space is limited. Tickets for available time slots will be handed out in front of the Storytime Room beginning at 4pm.",
-      "link": "https://friscolibrary.bibliocommons.com/events/6af74cc54896360041d13a98",
-      "image": "http://friscolibrary.bibliocommons.com/events/uploads/images/full/53dc2e315f90c72849ce66fa6acac796/BookClubsandReadingEvents942x235.jpg",
-      "start_date": "2027-05-12T21:00:00+00:00",
-      "end_date": "2027-05-12T22:00:00+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "Frisco Library",
-        "street": "Dallas Pkwy",
-        "number": "8000",
-        "city": "Frisco",
-        "state": "TX",
-        "zip": "75034",
-        "details": "Storytime Room"
-      },
-      "registration": {
-        "required": false,
-        "full": false,
-        "capacity": "",
-        "registered": ""
-      },
-      "categories": [
-        "Book Clubs & Reading Events",
-        "Children (6-12)",
-        "English"
-      ],
-      "book": {
-        "title": "and practice read-aloud skills with a therapeutic furry friend. For independent readers in grades 1st through 5th only. Guardians and siblings will be asked to wait outside the room and are welcome to enjoy the rest of the library. Certified dogs graciously provided",
-        "author": "Heart of Texas Therapy Dogs and Pet Partners of Greater Dallas."
-      },
-      "state": "TX",
-      "state_full": "Texas",
-      "city": "Frisco"
-    },
-    {
       "id": "6b243ea3abea5c5cd45015aa",
       "title": "Teen “Bring Your Own Book” Online Book Group",
       "library": "Sno-Isle Libraries",
@@ -46973,7 +47023,7 @@
         "required": true,
         "full": false,
         "capacity": "15",
-        "registered": "0"
+        "registered": "1"
       },
       "categories": [
         "Books & Movies",
@@ -47427,43 +47477,6 @@
       "city": "Independence"
     },
     {
-      "id": "6b249107357d162f6abc9b5e",
-      "title": "Business Book Club: Tiny Experiments",
-      "library": "Frisco Public Library",
-      "library_slug": "friscolibrary",
-      "description": "Meets monthly to discuss current business, management, and personal professional growth books. There will be a discussion regarding the topics within the chosen book each month to help further business ventures and other personal goals.The Business Book Club meets on the 4th Saturday of each month at 10:00am in Creativity Commons in the Lobby. Tiny Experiments",
-      "link": "https://friscolibrary.bibliocommons.com/events/6b249107357d162f6abc9b5e",
-      "image": "http://friscolibrary.bibliocommons.com/events/uploads/images/full/53dc2e315f90c72849ce66fa6acac796/BookClubsandReadingEvents942x235.jpg",
-      "start_date": "2027-05-22T15:00:00+00:00",
-      "end_date": "2027-05-22T16:30:00+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "Frisco Library",
-        "street": "Dallas Pkwy",
-        "number": "8000",
-        "city": "Frisco",
-        "state": "TX",
-        "zip": "75034",
-        "details": "Creativity Commons"
-      },
-      "registration": {
-        "required": false,
-        "full": false,
-        "capacity": "",
-        "registered": ""
-      },
-      "categories": [
-        "Book Clubs & Reading Events",
-        "Career Development",
-        "Adults",
-        "English"
-      ],
-      "book": null,
-      "state": "TX",
-      "state_full": "Texas",
-      "city": "Frisco"
-    },
-    {
       "id": "6ac55f9d901b02002cc089b2",
       "title": "Once Upon a Genre Book Club",
       "library": "East Lansing Public Library",
@@ -47824,42 +47837,6 @@
       "city": "White Bear Lake"
     },
     {
-      "id": "6b24a15389c5d52f836125d9",
-      "title": "Silent Book Club",
-      "library": "Frisco Public Library",
-      "library_slug": "friscolibrary",
-      "description": "Do you find it difficult to find time to read? Do you hate reading assigned books? Are you anxious in a traditional book club setting? If you answered yes to any of these, then check out Silent Book Club. A new type of book club, where there's no assigned reading and all readers are welcome.BYOBook (print, eBooks, audiobooks, textbooks, comic books, etc.) and settle in for an hour of silent, sustained reading. At the end of the hour, attendees can discuss what they're reading—or not! A fun way to hear about what others are reading and share what you're reading. Best of all, there's dedicated time each month to read something that interests you. Silent Book Club meets the first Wednesday of the month in Creativity Commons on Level 1.",
-      "link": "https://friscolibrary.bibliocommons.com/events/6b24a15389c5d52f836125d9",
-      "image": "http://friscolibrary.bibliocommons.com/events/uploads/images/full/53dc2e315f90c72849ce66fa6acac796/BookClubsandReadingEvents942x235.jpg",
-      "start_date": "2027-06-03T00:00:00+00:00",
-      "end_date": "2027-06-03T01:30:00+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "Frisco Library",
-        "street": "Dallas Pkwy",
-        "number": "8000",
-        "city": "Frisco",
-        "state": "TX",
-        "zip": "75034",
-        "details": "Creativity Commons"
-      },
-      "registration": {
-        "required": false,
-        "full": false,
-        "capacity": "",
-        "registered": ""
-      },
-      "categories": [
-        "Book Clubs & Reading Events",
-        "Adults",
-        "English"
-      ],
-      "book": null,
-      "state": "TX",
-      "state_full": "Texas",
-      "city": "Frisco"
-    },
-    {
       "id": "6b12d90492adca12d1830129",
       "title": "Gentle Read Book Club",
       "library": "Clark County Public Library",
@@ -47978,7 +47955,7 @@
         "required": true,
         "full": false,
         "capacity": "15",
-        "registered": "0"
+        "registered": "1"
       },
       "categories": [
         "Books & Movies",
@@ -48658,7 +48635,7 @@
         "required": true,
         "full": false,
         "capacity": "15",
-        "registered": "0"
+        "registered": "1"
       },
       "categories": [
         "Books & Movies",
@@ -49050,7 +49027,7 @@
         "required": true,
         "full": false,
         "capacity": "15",
-        "registered": "0"
+        "registered": "1"
       },
       "categories": [
         "Books & Movies",
@@ -49645,6 +49622,34 @@
       "state": "Ohio",
       "state_full": "Ohio",
       "city": "Enon"
+    },
+    {
+      "id": "6b2c6becc3c08a00336e503a",
+      "title": "Camano Island Library Online Book Group - \"Gardening Can Be Murder\" by Marta McDowell",
+      "library": "Sno-Isle Libraries",
+      "library_slug": "sno-isle",
+      "description": "In Marta McDowell's \"Gardening Can Be Murder\", Marta looks at the detectives, motives, methods, opportunities, and writers that have used the garden as their point of departure. The result is a diverting and eye-opening study that deepens our appreciation of the great crime fiction writers while illuminating the close link between murder mysteries and the world of gardening. Note: This book club meeting is being held a week early due to the second Thursday's library closure for Veteran's Day. Registration is required to receive a reminder email with the Zoom link 24 hours before the event begins. If you register less than 24 hours before the event, your confirmation email will have the Zoom link.Contact us with questions Programs & Events FAQs To request a sign language interpreter, complete this online form or contact your local library at least two weeks prior to the library event. Interpreters will be provided based on availability.",
+      "link": "https://sno-isle.bibliocommons.com/events/6b2c6becc3c08a00336e503a",
+      "image": "",
+      "start_date": "2027-11-04T23:00:00+00:00",
+      "end_date": "2027-11-05T00:00:00+00:00",
+      "is_virtual": true,
+      "location": {},
+      "registration": {
+        "required": true,
+        "full": false,
+        "capacity": "15",
+        "registered": "0"
+      },
+      "categories": [
+        "Books & Movies",
+        "Adults",
+        "English"
+      ],
+      "book": null,
+      "state": "",
+      "state_full": "",
+      "city": ""
     },
     {
       "id": "6afcb10104009d003389279f",
