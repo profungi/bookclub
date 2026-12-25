@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T09:47:07.673060Z",
-  "total_events": 1354,
+  "generated_at": "2026-12-25T09:50:13.865060Z",
+  "total_events": 1356,
   "total_libraries": 63,
   "events": [
     {
@@ -114,49 +114,6 @@
       "state": "Ohio",
       "state_full": "Ohio",
       "city": "Harrison"
-    },
-    {
-      "id": "69c7f6379057005337d0ef1c",
-      "title": "Teen Geek Club",
-      "library": "Charlotte Mecklenburg Library",
-      "library_slug": "cmlibrary",
-      "description": "Participate in discussion and activities about recent films, television shows, books, graphic novels, science fiction, fantasy, anime, manga, and gaming. Learn about the history and future of growing popular geek culture interests among teens. This program will be provided by University City library staff and is recommended for teens ages 12 to 18.Want to stay in the know about programs and resources for teens? Follow us @cmlibraryteens on Instagram.",
-      "link": "https://cmlibrary.bibliocommons.com/events/69c7f6379057005337d0ef1c",
-      "image": "http://cmlibrary.bibliocommons.com/events/uploads/images/full/c7988ebd67ab91f0dc321f1834588164/TeenGeekClub.png",
-      "start_date": "2026-12-24T21:00:00+00:00",
-      "end_date": "2026-12-24T23:00:00+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "University City Regional",
-        "street": "Waters Edge Village Drive",
-        "number": "5528",
-        "city": "Charlotte",
-        "state": "NC",
-        "zip": "28262",
-        "details": "2nd Floor, Teen Loft"
-      },
-      "registration": {
-        "required": false,
-        "full": false,
-        "capacity": "",
-        "registered": ""
-      },
-      "categories": [
-        "Books/Literature",
-        "Educational Support",
-        "Gaming",
-        "Movies/Film",
-        "STEAM",
-        "High School",
-        "Homeschool",
-        "Middle School",
-        "Teens (12-18)",
-        "English"
-      ],
-      "book": null,
-      "state": "NC",
-      "state_full": "North Carolina",
-      "city": "Charlotte"
     },
     {
       "id": "6908faa80176055300ff3de7",
@@ -290,7 +247,7 @@
         "required": true,
         "full": false,
         "capacity": "10",
-        "registered": "2"
+        "registered": "3"
       },
       "categories": [
         "Book Clubs",
@@ -482,7 +439,7 @@
         "required": true,
         "full": true,
         "capacity": "40",
-        "registered": "46"
+        "registered": "47"
       },
       "categories": [
         "Story Time",
@@ -1512,7 +1469,7 @@
         "required": true,
         "full": false,
         "capacity": "12",
-        "registered": "6"
+        "registered": "8"
       },
       "categories": [
         "Book Discussion",
@@ -2985,7 +2942,7 @@
         "required": true,
         "full": false,
         "capacity": "30",
-        "registered": "3"
+        "registered": "4"
       },
       "categories": [
         "Book Clubs & Author Visits",
@@ -4843,7 +4800,7 @@
         "required": true,
         "full": false,
         "capacity": "100",
-        "registered": "3"
+        "registered": "4"
       },
       "categories": [
         "Author Visits & Book Clubs",
@@ -5691,7 +5648,7 @@
         "required": true,
         "full": false,
         "capacity": "60",
-        "registered": "11"
+        "registered": "12"
       },
       "categories": [
         "Arts & Culture",
@@ -7952,6 +7909,34 @@
       "city": "Chicago"
     },
     {
+      "id": "6ae0cb99de685359098bdfec",
+      "title": "The Short of It: A Short Story Book Club",
+      "library": "Chicago Public Library",
+      "library_slug": "chipublib",
+      "description": "A different kind of book club focusing on narratives that can be read in a single sitting. Short stories are a great way to explore genres, authors, and ideas without the commitment of a longer book. Read a unique story every month and meet virtually with other adults for discussion. This month's story is \"The Quiet Limit of the World\" by Mark Haddon from Dogs and Monsters. “The Quiet Limit of the World” is a retelling of the story of Tithonus, who was granted eternal life without eternal youth, and who makes his way from the ancient world to the modern day while aging very, very slowly. --Reactor Email Mikaela with questions or if you need a copy of this month's story. How to Attend This event takes place on Zoom. Register at least 24 hours before the event. Only one registration per household is needed. You’ll receive an email with a link to the secure Zoom meeting about 24 hours before the meeting. Automatic transcription is included in all CPL events using Zoom. Accessibility Need sign language interpretation or other accessibility assistance for this event? Please call (312) 747-8184 or email access@chipublib.org to request accommodations. Requests must be made at least 14 business days before the event. Attending CPL Online Events Questions about attending online events? Check out our Events FAQs.",
+      "link": "https://chipublib.bibliocommons.com/events/6ae0cb99de685359098bdfec",
+      "image": "http://chipublib.bibliocommons.com/events/uploads/images/full/2833e5ec86743aff82c21e245928dc24/BookClubs.png",
+      "start_date": "2027-01-07T00:00:00+00:00",
+      "end_date": "2027-01-07T01:00:00+00:00",
+      "is_virtual": true,
+      "location": {},
+      "registration": {
+        "required": true,
+        "full": false,
+        "capacity": "25",
+        "registered": "12"
+      },
+      "categories": [
+        "Book Clubs",
+        "Adults: 18 and up",
+        "English"
+      ],
+      "book": null,
+      "state": "",
+      "state_full": "",
+      "city": ""
+    },
+    {
       "id": "6b16f3df81a48c1d779a0565",
       "title": "Science Fiction & Fantasy Book Club",
       "library": "Evanston Public Library",
@@ -7975,7 +7960,7 @@
         "required": true,
         "full": false,
         "capacity": "25",
-        "registered": "3"
+        "registered": "4"
       },
       "categories": [
         "Clubs & Gatherings",
@@ -8433,7 +8418,7 @@
         "required": true,
         "full": false,
         "capacity": "20",
-        "registered": "1"
+        "registered": "2"
       },
       "categories": [
         "Book & Movie Clubs",
@@ -9236,7 +9221,7 @@
         "required": true,
         "full": false,
         "capacity": "100",
-        "registered": "5"
+        "registered": "8"
       },
       "categories": [
         "Author Visits & Book Clubs",
@@ -14499,7 +14484,7 @@
         "required": true,
         "full": false,
         "capacity": "100",
-        "registered": "3"
+        "registered": "4"
       },
       "categories": [
         "Author Visits & Book Clubs",
@@ -17421,7 +17406,7 @@
         "required": true,
         "full": false,
         "capacity": "25",
-        "registered": "20"
+        "registered": "22"
       },
       "categories": [
         "Events",
@@ -19521,7 +19506,7 @@
         "required": true,
         "full": false,
         "capacity": "100",
-        "registered": "4"
+        "registered": "5"
       },
       "categories": [
         "Author Visits & Book Clubs",
@@ -20734,7 +20719,7 @@
         "required": true,
         "full": false,
         "capacity": "15",
-        "registered": "6"
+        "registered": "8"
       },
       "categories": [
         "Author Talks",
@@ -21180,7 +21165,7 @@
         "required": true,
         "full": false,
         "capacity": "12",
-        "registered": "2"
+        "registered": "3"
       },
       "categories": [
         "Book Clubs",
@@ -21390,7 +21375,7 @@
       "library_slug": "sdcl",
       "description": "Pick up a copy of Pumpkinheads by Rainbow Rowell at the desk any time. We'll talk about what we thought of it and vote on the next title to read. Open to 6th-12th graders. Snacks provided.",
       "link": "https://sdcl.bibliocommons.com/events/6a9df94ac1e2e42c4a9d4fe6",
-      "image": "http://sdcl.bibliocommons.com/events/uploads/images/full/15706881ee52106f7cdf31a7c337fa0d/EventsCalendarBanner-BookDiscussion.png",
+      "image": "http://sdcl.bibliocommons.com/events/uploads/images/full/23e98f7d30bb0c20299e871184816f84/TeenBookClub(1).jpg",
       "start_date": "2027-01-17T22:30:00+00:00",
       "end_date": "2027-01-17T23:30:00+00:00",
       "is_virtual": false,
@@ -24046,7 +24031,7 @@
       "library_slug": "sdcl",
       "description": "Join us as we discuss this month's selection, The Future by Naomi Alderman. Pick up a copy from the front desk or request a digital copy in Libby.",
       "link": "https://sdcl.bibliocommons.com/events/6ae500ed9d27a00045548e99",
-      "image": "http://sdcl.bibliocommons.com/events/uploads/images/full/15706881ee52106f7cdf31a7c337fa0d/EventsCalendarBanner-BookDiscussion.png",
+      "image": "http://sdcl.bibliocommons.com/events/uploads/images/full/c2df941ba1cb7584ace4062d5220a6c2/BookClub.jpg",
       "start_date": "2027-01-20T21:00:00+00:00",
       "end_date": "2027-01-20T22:00:00+00:00",
       "is_virtual": false,
@@ -24190,6 +24175,83 @@
       "state": "FL",
       "state_full": "Florida",
       "city": "Delray Beach"
+    },
+    {
+      "id": "6ad7d1e5e06996003a84d16e",
+      "title": "Unknown Universes: Science Fiction & Fantasy Book Club",
+      "library": "Charlotte Mecklenburg Library",
+      "library_slug": "cmlibrary",
+      "description": "Join us on the 3rd Wednesday of each month at 6 pm for the Unknown Universes Science Fiction & Fantasy Book Club! In January, we will be discussing A Drop of Corruption by Robert Jackson Bennett. Summary: In the canton of Yarrowdale, at the very edge of the Empire’s reach, a Treasury officer has disappeared into thin air—vanishing from a room within a heavily guarded tower, its door and windows locked from the inside.To solve the case, the Empire calls on its most brilliant and mercurial detective, the great Ana Dolabra. At her side, as always, is her bemused assistant Dinios Kol.Ana soon discovers that they are investigating not a disappearance but a murder—and one of surpassing cunning, carried out by an opponent who can pass through warded doors like a ghost.Worse still, the killer may be targeting the high-security compound known as the Shroud, where the Empire harvests fallen titans for the volatile magic found in their blood. Should it fall, the Empire itself will grind to a halt, robbed of the magic that allows its wheels of power to turn.Din has seen his superior solve impossible cases before. But as the death toll grows and their quarry predicts each of Ana’s moves with uncanny foresight, he fears that she has at last met an enemy she can’t defeat. Looking for the book? Copies will be available at the University City Library at the Reference Desk. Put a copy on hold: Click Here The e-audiobook is available through Libby: Click here This program will be provided by UC Library staff. Information about this Group The Unknown Universes Book Club meets monthly to discuss fantasy, science fiction, and speculative fiction novels, short stories, and novelettes.",
+      "link": "https://cmlibrary.bibliocommons.com/events/6ad7d1e5e06996003a84d16e",
+      "image": "http://cmlibrary.bibliocommons.com/events/uploads/images/full/eef1b6e689e55b24fcb9a59338ecdf98/januaryread.jpg",
+      "start_date": "2027-01-20T23:00:00+00:00",
+      "end_date": "2027-01-21T00:30:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "University City Regional",
+        "street": "Waters Edge Village Drive",
+        "number": "5528",
+        "city": "Charlotte",
+        "state": "NC",
+        "zip": "28262",
+        "details": ""
+      },
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "",
+        "registered": ""
+      },
+      "categories": [
+        "Book Club",
+        "Adults",
+        "Older Adults",
+        "English"
+      ],
+      "book": {
+        "title": "Click Here"
+      },
+      "state": "NC",
+      "state_full": "North Carolina",
+      "city": "Charlotte"
+    },
+    {
+      "id": "6b2dc2dba37c1389156b62d8",
+      "title": "Wednesday Kids' Club: First Chapter Book Club and Craft",
+      "library": "Marin County Free Library",
+      "library_slug": "marinlibrary",
+      "description": "Join us for First Chapter Book Club and Craft! Together we will read aloud the first chapter of the book, \"Zoey and Sassafras: Dragons and Marshmallows\" (no pre-reading required!) and then make a craft together. This month's craft is a dragon egg! All supplies will be provided. Ages 7-12 are welcome. No registration required. This event is made possible by the Friends of the Civic Center Library.",
+      "link": "https://marinlibrary.bibliocommons.com/events/6b2dc2dba37c1389156b62d8",
+      "image": "http://marinlibrary.bibliocommons.com/events/uploads/images/full/b15d21a8e3f32c66cca36a7056a6dbd1/DragonsandMarshmallows.png",
+      "start_date": "2027-01-20T23:00:00+00:00",
+      "end_date": "2027-01-21T00:00:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Civic Center",
+        "street": "Civic Center Dr, Room 427",
+        "number": "3501",
+        "city": "San Rafael",
+        "state": "CA",
+        "zip": "94903",
+        "details": ""
+      },
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "",
+        "registered": ""
+      },
+      "categories": [
+        "Book Clubs and Author Events",
+        "Crafts and Making",
+        "Kids (5-9 yrs)",
+        "Tweens (9-12 yrs)",
+        "English"
+      ],
+      "book": null,
+      "state": "CA",
+      "state_full": "California",
+      "city": "San Rafael"
     },
     {
       "id": "6a6d33ca33ca713c89d4a8ac",
@@ -24521,6 +24583,46 @@
       "state": "",
       "state_full": "",
       "city": ""
+    },
+    {
+      "id": "6b2d792fc3c08a00336e770d",
+      "title": "Poway Adult Book Club",
+      "library": "San Diego County Library",
+      "library_slug": "sdcl",
+      "description": "Join us every 3rd Wednesday of the month at 6 pm in the Community room for the Book Discussion Poway Book Club Selections for 2027 January 20: The Bandit Queens by Parini Shroff (Historical Fiction) February 17: I Know Why the Caged Bird Sings by Maya Angelou (Biography) March 17: The Buffalo Hunter Hunter by Stephen Graham Jones (Historical Fiction) April 21: The Book of Hope: A Survival Guide for Trying Times by Jane Goodall (Non-Fiction) May 19: The Mystery of Mrs. Christie by Marie Benedict (Mystery Fiction) June 16: Wrong Place Wrong Time by Gillian McAllister (Thriller Fiction) July 21: This Book Made Me Think of You by Libby Page (Romance Fiction) August 18: Whistler by Ann Patchett (Literary Fiction) September 15: Discussion— Book selections for 2028 October 20: The Lion Women of Tehran by Marjan Kamali (Historical Fiction) November 17: The Correspondent by Virginia Evans (Fiction) December 15: Theo of Golden by Allen Levi (Fiction)",
+      "link": "https://sdcl.bibliocommons.com/events/6b2d792fc3c08a00336e770d",
+      "image": "http://sdcl.bibliocommons.com/events/uploads/images/full/15706881ee52106f7cdf31a7c337fa0d/EventsCalendarBanner-BookDiscussion.png",
+      "start_date": "2027-01-21T02:00:00+00:00",
+      "end_date": "2027-01-21T03:00:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Poway",
+        "street": "Poway Road",
+        "number": "13137",
+        "city": "Poway",
+        "state": "CA",
+        "zip": "92064",
+        "details": ""
+      },
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "",
+        "registered": ""
+      },
+      "categories": [
+        "Book Club",
+        "Adults",
+        "Older Adults 55+",
+        "English"
+      ],
+      "book": {
+        "title": "of Hope: A Survival Guide for Trying Times",
+        "author": "Jane Goodall (Non-Fiction)"
+      },
+      "state": "CA",
+      "state_full": "California",
+      "city": "Poway"
     },
     {
       "id": "6aca74d0ea50a10050a6d3cb",
@@ -24997,43 +25099,6 @@
       "state": "ON",
       "state_full": "Ontario",
       "city": "Oshawa"
-    },
-    {
-      "id": "6b0f25ad7716d90049f17ad1",
-      "title": "Friends of the Cardiff-by-the-Sea Library Book Club",
-      "library": "San Diego County Library",
-      "library_slug": "sdcl",
-      "description": "Book Discussion: TBD When: The third Thursday of the month @10:00 AM Where: In the Community Room",
-      "link": "https://sdcl.bibliocommons.com/events/6b0f25ad7716d90049f17ad1",
-      "image": "http://sdcl.bibliocommons.com/events/uploads/images/full/949ae71a0c72746e08a681c5c8efe6aa/FOLbookclub.png",
-      "start_date": "2027-01-21T18:00:00+00:00",
-      "end_date": "2027-01-21T19:00:00+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "Cardiff-by-the-Sea",
-        "street": "Newcastle Avenue",
-        "number": "2081",
-        "city": "Cardiff-by-the-Sea",
-        "state": "CA",
-        "zip": "92007",
-        "details": ""
-      },
-      "registration": {
-        "required": false,
-        "full": false,
-        "capacity": "",
-        "registered": ""
-      },
-      "categories": [
-        "Book Club",
-        "Adults",
-        "Older Adults 55+",
-        "English"
-      ],
-      "book": null,
-      "state": "CA",
-      "state_full": "California",
-      "city": "Cardiff-by-the-Sea"
     },
     {
       "id": "6ab12feff9ed2e0038524f02",
@@ -28224,7 +28289,7 @@
         "required": true,
         "full": false,
         "capacity": "18",
-        "registered": "8"
+        "registered": "9"
       },
       "categories": [
         "Book & Movie Clubs",
@@ -30491,6 +30556,44 @@
       "city": "Walnut Creek"
     },
     {
+      "id": "6b2d5f7fa37c1389156b5a55",
+      "title": "Point Reyes Book Club: Mrs. Dalloway",
+      "library": "Marin County Free Library",
+      "library_slug": "marinlibrary",
+      "description": "Join the Point Reyes Library Book Club to discuss Mrs. Dalloway by Virginia Woolf on Monday, February 1 from 7 to 8 pm. We will meet online.Facilitator - Lorelei Sontag; Library Liaison - Mattie Ivy Leeds Contact: Mattie Ivy Leeds at 415-663-8375 or mattie.ivyleeds@marincounty.gov to register, to request a copy of the book, or for more information. About the Book: The authorized, original edition of Virginia Woolf’s masterpiece and one of the most \"moving, revolutionary artworks of the twentieth century\" (Michael Cunningham), with a foreword by Maureen Howard. In this vivid portrait of a single day in a woman’s life, Mrs. Clarissa Dalloway is preoccupied with the last-minute details of preparation for a party while in her mind she is something much more than a perfect society hostess. As she readies her house in post-WWI London for friends and neighbors, she is flooded with remembrances of the past―the passionate loves of her carefree youth, her practical choice of husband, and the approach and retreat of war. And, met with the realities of the present, Clarissa reexamines the choices that brought her there, hesitantly looking ahead to the unfamiliar work of growing old. From the introspective Clarissa, to the lover who never fully recovered from her rejection, to a war-ravaged stranger in the park, the characters and scope of Mrs. Dalloway―a landmark of psychological fiction―reshape our sense of ordinary life and reshaped English literature as we know it. “Perhaps her masterpiece…Exquisite and superbly constructed…Required like most writers to choose between the surface and the depths as the basis of her operations, she chooses the surface and then burrows in as far as she can.” –E. M. Forster",
+      "link": "https://marinlibrary.bibliocommons.com/events/6b2d5f7fa37c1389156b5a55",
+      "image": "http://marinlibrary.bibliocommons.com/events/uploads/images/full/cdb2c4cf4c89438e4a96108b736c30f6/bookkclubsandauthoreventsbanner.png",
+      "start_date": "2027-02-02T03:00:00+00:00",
+      "end_date": "2027-02-02T04:00:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Point Reyes",
+        "street": "State Route One",
+        "number": "11431",
+        "city": "Point Reyes Station",
+        "state": "CA",
+        "zip": "94956",
+        "details": ""
+      },
+      "registration": {
+        "required": true,
+        "full": false,
+        "capacity": "",
+        "registered": ""
+      },
+      "categories": [
+        "Book Clubs and Author Events",
+        "Adults",
+        "English"
+      ],
+      "book": {
+        "title": "Mrs. Dalloway"
+      },
+      "state": "CA",
+      "state_full": "California",
+      "city": "Point Reyes Station"
+    },
+    {
       "id": "6b1c52bc87ef20256806a835",
       "title": "Seniors Social",
       "library": "Halifax Public Libraries",
@@ -30907,7 +31010,7 @@
         "required": true,
         "full": false,
         "capacity": "15",
-        "registered": "7"
+        "registered": "8"
       },
       "categories": [
         "Book Groups",
@@ -32238,7 +32341,7 @@
         "required": true,
         "full": false,
         "capacity": "15",
-        "registered": "0"
+        "registered": "2"
       },
       "categories": [
         "Book Groups",
@@ -36636,7 +36739,7 @@
         "required": true,
         "full": false,
         "capacity": "10",
-        "registered": "2"
+        "registered": "3"
       },
       "categories": [
         "Book Discussion",
@@ -37245,6 +37348,42 @@
       "state": "MI",
       "state_full": "Michigan",
       "city": "Holland"
+    },
+    {
+      "id": "6afb8a8e32ce6d08d54b471e",
+      "title": "Genre Jumpers Book Club",
+      "library": "Palm Beach County Library System",
+      "library_slug": "pbclibrary",
+      "description": "Read a new genre every month! This month, we delve into Historical Fantasy Romance. Set against the vibrant backdrop of modern-day and historical Harlem, free-spirited Ricki Wilde leaps at the chance for a fresh start by moving to New York to open her own flower shop. When a chance encounter brings her face-to-face with a handsome, mysterious musician named Ezra, their deep emotional connection unleashes a sweeping, time-bending romance rich in Harlem Renaissance lore. A Love Song for Ricki Wilde is a soulful, enchanting, and heartwarming tale of art, destiny, and everlasting love. Copies will be available at the Information Desk, and the e-book and e-audiobook versions are available on CloudLibrary.A Love Song for Ricki WildeA Love Song for Ricki Wilde",
+      "link": "https://pbclibrary.bibliocommons.com/events/6afb8a8e32ce6d08d54b471e",
+      "image": "http://pbclibrary.bibliocommons.com/events/uploads/images/full/ccf2444b08d6df71eefc8e9f125908f0/BookDiscussion.png",
+      "start_date": "2027-02-18T19:30:00+00:00",
+      "end_date": "2027-02-18T20:30:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Royal Palm Beach Branch",
+        "street": "Civic Center Way",
+        "number": "500",
+        "city": "Royal Palm Beach",
+        "state": "FL",
+        "zip": "33411",
+        "details": "Meeting room"
+      },
+      "registration": {
+        "required": true,
+        "full": false,
+        "capacity": "10",
+        "registered": "0"
+      },
+      "categories": [
+        "Book Discussion",
+        "Adults",
+        "English"
+      ],
+      "book": null,
+      "state": "FL",
+      "state_full": "Florida",
+      "city": "Royal Palm Beach"
     },
     {
       "id": "6af8d24cec8cc5003a23fd19",
@@ -39874,6 +40013,44 @@
       "city": "Evanston"
     },
     {
+      "id": "6b2d5f74ee7fa0750ba31d6f",
+      "title": "Point Reyes Book Club: Mother Mary Comes to Me",
+      "library": "Marin County Free Library",
+      "library_slug": "marinlibrary",
+      "description": "Join the Point Reyes Library Book Club to discuss Mother Mary Comes to Me by Arundhati Roy on Monday, March 1 from 7 to 8 pm. We will meet in person at the Point Reyes Library. Facilitator - Lorelei Sontag; Library Liaison - Mattie Ivy Leeds Contact: Mattie Ivy Leeds at 415-663-8375 or mattie.ivyleeds@marincounty.gov to register, to request a copy of the book, or for more information. About the Book: Mother Mary Comes to Me, Arundhati Roy’s first work of memoir, is a soaring account, both intimate and inspirational, of how the author became the person and the writer she is, shaped by circumstance, but above all by her complex relationship to the extraordinary, singular mother she describes as “my shelter and my storm.” “Heart-smashed” by her mother Mary’s death in September 2022 yet puzzled and “more than a little ashamed” by the intensity of her response, Roy began to write, to make sense of her feelings about the mother she ran from at age eighteen, “not because I didn’t love her, but in order to be able to continue to love her.” And so begins this astonishing, sometimes disturbing, and surprisingly funny memoir of the author’s journey from her childhood in Kerala, India, where her single mother founded a school, to the writing of her prizewinning novels and essays, through today. With the scale, sweep, and depth of her novels, The God of Small Things and The Ministry of Utmost Happiness, and the passion, political clarity, and warmth of her essays, Mother Mary Comes to Me is an ode to freedom, a tribute to thorny love and savage grace—a memoir like no other. - publisher's annotation",
+      "link": "https://marinlibrary.bibliocommons.com/events/6b2d5f74ee7fa0750ba31d6f",
+      "image": "http://marinlibrary.bibliocommons.com/events/uploads/images/full/cdb2c4cf4c89438e4a96108b736c30f6/bookkclubsandauthoreventsbanner.png",
+      "start_date": "2027-03-02T03:00:00+00:00",
+      "end_date": "2027-03-02T04:00:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Point Reyes",
+        "street": "State Route One",
+        "number": "11431",
+        "city": "Point Reyes Station",
+        "state": "CA",
+        "zip": "94956",
+        "details": ""
+      },
+      "registration": {
+        "required": true,
+        "full": false,
+        "capacity": "",
+        "registered": ""
+      },
+      "categories": [
+        "Book Clubs and Author Events",
+        "Adults",
+        "English"
+      ],
+      "book": {
+        "title": "Mother Mary Comes to Me"
+      },
+      "state": "CA",
+      "state_full": "California",
+      "city": "Point Reyes Station"
+    },
+    {
       "id": "6b11c60e2c76170041d0c220",
       "title": "Brewed Awakenings Book Club",
       "library": "Public Library of Youngstown and Mahoning County",
@@ -40638,7 +40815,7 @@
         "required": true,
         "full": false,
         "capacity": "10",
-        "registered": "7"
+        "registered": "9"
       },
       "categories": [
         "Book clubs",
@@ -44902,48 +45079,6 @@
       "city": "Mukilteo"
     },
     {
-      "id": "6b1b013ef73c4c0284f66435",
-      "title": "Teen Book and Cinema Club: Project Hail Mary",
-      "library": "Marin County Free Library",
-      "library_slug": "marinlibrary",
-      "description": "Is the book really always better than the movie? You decide!\"Science teacher Ryland Grace wakes up on a spaceship light year from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction... but an unexpected friendship means he may not have to do it alone.\"April's Teen Book + Cinema Club's title is: \"Project Hail Mary\" by Andy Weir. We'll convene on Thursday, April 8th at 5pm in Novato Library's Community Room to watch the movie adaptation and vote on whether you enjoyed the book or movie more. Some book club copies of Project Hail Mary will be available first-come, first-served at Novato Library' Children's Room Desk starting on Thursday, March 11th. Click here to place \"Project Hail Mary\" on hold. Please be advised: this movie is rated PG-13 for \"thematic material, peril, and brief suggestive references or mild swearing\". Ages 11-18 are welcome. Reading the book is not required to attend the movie screening, but is of course encouraged! Want to join our Teen Book + Cinema Club newsletter? Sign up here.",
-      "link": "https://marinlibrary.bibliocommons.com/events/6b1b013ef73c4c0284f66435",
-      "image": "http://marinlibrary.bibliocommons.com/events/uploads/images/full/da855ea2738837ebd718e5aa2e331c38/XZGi7iXwxb82V4KELhM4Em.jpg",
-      "start_date": "2027-04-09T00:00:00+00:00",
-      "end_date": "2027-04-09T02:45:00+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "Novato",
-        "street": "Novato Blvd",
-        "number": "1720",
-        "city": "Novato",
-        "state": "CA",
-        "zip": "94947",
-        "details": "Community Room"
-      },
-      "registration": {
-        "required": false,
-        "full": false,
-        "capacity": "",
-        "registered": ""
-      },
-      "categories": [
-        "Spring",
-        "Book Clubs and Author Events",
-        "Community and Social Events",
-        "Literacy Programs",
-        "Performances and Films",
-        "Teens (12-18 yrs)",
-        "English"
-      ],
-      "book": {
-        "title": "\"Project Hail Mary\""
-      },
-      "state": "CA",
-      "state_full": "California",
-      "city": "Novato"
-    },
-    {
       "id": "6a5e7eca88e9bf28003222e1",
       "title": "Any Book Book Club",
       "library": "Red Deer Public Library",
@@ -45875,45 +46010,6 @@
       "state": "MI",
       "state_full": "Michigan",
       "city": "Grand Rapids"
-    },
-    {
-      "id": "6b21d70289c5d52f83608758",
-      "title": "Fairfax Book Club: Hungered by Amanda Rizkalla",
-      "library": "Marin County Free Library",
-      "library_slug": "marinlibrary",
-      "description": "The Fairfax Library Book Club will meet in-person every other month to discuss a new book. Everyone is welcome to attend whether or not you have read the selected book for that meeting. This month we will be discussing our selection: Hungered by Amanda Rizkalla.Sofia's mother promises that she'll have her own bedroom to decorate soon. Soon, too, she'll be able to see her friends, go back to school, and eat the colorful, tempting cakes in the grocery store's display case. For now, though, twelve-year-old Sofia lives with her mother and brother, Rafa, in their car. For now, Sofia's days are a blur of freeways and strip malls across the West Coast as her mother searches for a safe place to park for the night. For now, her mother contemplates impossible choices, while Sofia catches glimpses of kindness and cruelty from strangers, and tries to carve out a space and an identity for herself while grappling with her family's disintegration. This haunting and lyrical novel captures the fault lines of an existence marked by economic insecurity, exploring what it means to come of age during a moment of displacement.Fairfax Book Club is sponsored by the Friends of the Fairfax Library.",
-      "link": "https://marinlibrary.bibliocommons.com/events/6b21d70289c5d52f83608758",
-      "image": "http://marinlibrary.bibliocommons.com/events/uploads/images/full/cdb2c4cf4c89438e4a96108b736c30f6/bookkclubsandauthoreventsbanner.png",
-      "start_date": "2027-04-20T18:30:00+00:00",
-      "end_date": "2027-04-20T19:30:00+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "Fairfax",
-        "street": "Sir Francis Drake Blvd",
-        "number": "2097",
-        "city": "Fairfax",
-        "state": "CA",
-        "zip": "94930",
-        "details": ""
-      },
-      "registration": {
-        "required": false,
-        "full": false,
-        "capacity": "",
-        "registered": ""
-      },
-      "categories": [
-        "Book Clubs and Author Events",
-        "Adults",
-        "English"
-      ],
-      "book": {
-        "title": "Club is sponsored",
-        "author": "the Friends of the Fairfax Library."
-      },
-      "state": "CA",
-      "state_full": "California",
-      "city": "Fairfax"
     },
     {
       "id": "6aee445cebad2200454ade90",
@@ -47028,37 +47124,6 @@
       "categories": [
         "Books & Movies",
         "Teens",
-        "English"
-      ],
-      "book": null,
-      "state": "",
-      "state_full": "",
-      "city": ""
-    },
-    {
-      "id": "6ad7f9252b40e729fed321b4",
-      "title": "Jewish American Fiction Book Club: History of Love",
-      "library": "Marin County Free Library",
-      "library_slug": "marinlibrary",
-      "description": "Everyone is welcome to join our online (Zoom) book discussion group on Wednesday May 12, 2027. For more information and a Zoom invite, contact Davo Knepler at nuevodavos@yahoo.com. We will be discussing The History of Love by Nicole Krauss. Leo Gursky taps his radiator each evening to let his upstairs neighbor know he's still alive. But it wasn't always like this: in the Polish village of his youth, he fell in love and wrote a book...Sixty years later and half a world away, fourteen-year-old Alma, who was named after a character in that book, undertakes an adventure to find her namesake and save her family. With virtuosic skill and soaring imaginative power, Nicole Krauss gradually draws these stories together toward a climax of \"extraordinary depth and beauty.\"For more information and a Zoom invite, contact Davo Knepler at nuevodavos@yahoo.com. Everyone is welcome to attend.Sponsored by Gan HaLev-the Jewish Congregation of San Geronimo Valley and the Fairfax Library, and assisted by the Jewish Library of San Francisco",
-      "link": "https://marinlibrary.bibliocommons.com/events/6ad7f9252b40e729fed321b4",
-      "image": "http://marinlibrary.bibliocommons.com/events/uploads/images/full/0a68d84bd37c3f2eb35f4ec50383b1af/pexels-roman-odintsov-7540020.jpg",
-      "start_date": "2027-05-13T02:00:00+00:00",
-      "end_date": "2027-05-13T03:30:00+00:00",
-      "is_virtual": true,
-      "location": {},
-      "registration": {
-        "required": true,
-        "full": false,
-        "capacity": "",
-        "registered": ""
-      },
-      "categories": [
-        "Jewish American Heritage Celebration",
-        "Book Clubs and Author Events",
-        "Community and Social Events",
-        "Adults",
-        "Teens (12-18 yrs)",
         "English"
       ],
       "book": null,

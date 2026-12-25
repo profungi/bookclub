@@ -58,7 +58,7 @@
     <div class="container">
       <div class="header-badge">
         <span class="badge-icon">✨</span>
-        <span class="badge-text">1 Events Today</span>
+        <span class="badge-text">0 Events Today</span>
       </div>
       <h1 class="main-title">
         Book Club Events <span class="highlight">Today</span>
@@ -105,7 +105,7 @@
 
   <!-- Results Info -->
   <div class="results-info" id="results-info">
-    Showing <span class="results-count">1</span> events
+    Showing <span class="results-count">0</span> events
   </div>
 
   <!-- Events Table -->
@@ -124,24 +124,18 @@
         </thead>
         <tbody id="events-container">
           
-          
           <tr>
-            <td class="event-name">
-              <a href="event.html?id=69c7f6379057005337d0ef1c">Teen Geek Club</a>
-            </td>
-            <td>
-              
-              <span class="type-badge in-person">IN PERSON</span>
-              
-            </td>
-            <td class="library-name">Charlotte Mecklenburg Library</td>
-            <td class="event-date">Thu · Dec 24 · 9:00 PM</td>
-            <td><div class="week-slots"><div class="week-slot">M</div><div class="week-slot">T</div><div class="week-slot">W</div><div class="week-slot active">T</div><div class="week-slot">F</div><div class="week-slot">S</div><div class="week-slot">S</div></div></td>
-            <td>
-              <a href="event.html?id=69c7f6379057005337d0ef1c" class="details-link">View →</a>
+            <td colspan="6">
+              <div class="empty-state">
+                <div class="empty-state-icon">📚</div>
+                <h3>No events found</h3>
+                <p>No events scheduled for today. Check back tomorrow or view all events!</p>
+                <p style="margin-top: 16px;">
+                  <a href="/" style="color: var(--primary-color);">← View all events</a>
+                </p>
+              </div>
             </td>
           </tr>
-          
           
         </tbody>
       </table>
@@ -151,7 +145,7 @@
   <!-- Footer -->
   <footer class="footer">
     <div class="container">
-      <p>Data updated daily from library RSS feeds · Generated: 2026-12-24 09:47 UTC</p>
+      <p>Data updated daily from library RSS feeds · Generated: 2026-12-25 09:50 UTC</p>
       <p style="margin-top: 8px; font-size: 13px;">
         Built with ❤️ for book lovers everywhere
       </p>
@@ -162,7 +156,7 @@
   <script src="js/utils.js"></script>
   <script>
     // Preloaded event data for JavaScript enhancement
-    window.preloadedEvents = [{"id": "69c7f6379057005337d0ef1c", "title": "Teen Geek Club", "library": "Charlotte Mecklenburg Library", "library_slug": "cmlibrary", "description": "Participate in discussion and activities about recent films, television shows, books, graphic novels, science fiction, fantasy, anime, manga, and gaming. Learn about the history and future of growing popular geek culture interests among teens. This program will be provided by University City library staff and is recommended for teens ages 12 to 18.Want to stay in the know about programs and resources for teens? Follow us @cmlibraryteens on Instagram.", "link": "https://cmlibrary.bibliocommons.com/events/69c7f6379057005337d0ef1c", "image": "http://cmlibrary.bibliocommons.com/events/uploads/images/full/c7988ebd67ab91f0dc321f1834588164/TeenGeekClub.png", "start_date": "2026-12-24T21:00:00+00:00", "end_date": "2026-12-24T23:00:00+00:00", "is_virtual": false, "location": {"name": "University City Regional", "street": "Waters Edge Village Drive", "number": "5528", "city": "Charlotte", "state": "NC", "zip": "28262", "details": "2nd Floor, Teen Loft"}, "registration": {"required": false, "full": false, "capacity": "", "registered": ""}, "categories": ["Books/Literature", "Educational Support", "Gaming", "Movies/Film", "STEAM", "High School", "Homeschool", "Middle School", "Teens (12-18)", "English"], "book": null, "state": "NC", "state_full": "North Carolina", "city": "Charlotte", "formatted_date": "Thu \u00b7 Dec 24 \u00b7 9:00 PM", "week_slots": "<div class=\"week-slots\"><div class=\"week-slot\">M</div><div class=\"week-slot\">T</div><div class=\"week-slot\">W</div><div class=\"week-slot active\">T</div><div class=\"week-slot\">F</div><div class=\"week-slot\">S</div><div class=\"week-slot\">S</div></div>"}];
+    window.preloadedEvents = [];
     window.initialFilter = 'today';
   </script>
 </body>
