@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T09:50:13.865060Z",
+  "generated_at": "2026-12-26T09:21:57.386120Z",
   "total_events": 1356,
   "total_libraries": 63,
   "events": [
@@ -2942,7 +2942,7 @@
         "required": true,
         "full": false,
         "capacity": "30",
-        "registered": "4"
+        "registered": "5"
       },
       "categories": [
         "Book Clubs & Author Visits",
@@ -4353,7 +4353,7 @@
         "required": true,
         "full": false,
         "capacity": "30",
-        "registered": "17"
+        "registered": "18"
       },
       "categories": [
         "Book Club",
@@ -9984,7 +9984,7 @@
         "required": true,
         "full": false,
         "capacity": "20",
-        "registered": "5"
+        "registered": "4"
       },
       "categories": [
         "Book & Movie Clubs",
@@ -17629,7 +17629,7 @@
         "required": true,
         "full": false,
         "capacity": "15",
-        "registered": "2"
+        "registered": "3"
       },
       "categories": [
         "Book & Movie Clubs",
@@ -17775,7 +17775,7 @@
         "required": true,
         "full": false,
         "capacity": "15",
-        "registered": "13"
+        "registered": "14"
       },
       "categories": [
         "Book Clubs",
@@ -20273,9 +20273,9 @@
       },
       "registration": {
         "required": true,
-        "full": true,
+        "full": false,
         "capacity": "12",
-        "registered": "12"
+        "registered": "11"
       },
       "categories": [
         "Book Clubs",
@@ -21859,7 +21859,7 @@
         "required": true,
         "full": false,
         "capacity": "15",
-        "registered": "7"
+        "registered": "8"
       },
       "categories": [
         "Book Clubs",
@@ -28289,7 +28289,7 @@
         "required": true,
         "full": false,
         "capacity": "18",
-        "registered": "9"
+        "registered": "10"
       },
       "categories": [
         "Book & Movie Clubs",
@@ -30035,7 +30035,7 @@
         "required": true,
         "full": false,
         "capacity": "20",
-        "registered": "16"
+        "registered": "17"
       },
       "categories": [
         "Book Clubs",
@@ -30107,9 +30107,9 @@
       },
       "registration": {
         "required": true,
-        "full": true,
+        "full": false,
         "capacity": "12",
-        "registered": "12"
+        "registered": "11"
       },
       "categories": [
         "Book Clubs",
