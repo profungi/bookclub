@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T09:21:57.386120Z",
-  "total_events": 1356,
+  "generated_at": "2026-12-27T09:46:21.665890Z",
+  "total_events": 1357,
   "total_libraries": 63,
   "events": [
     {
@@ -114,154 +114,6 @@
       "state": "Ohio",
       "state_full": "Ohio",
       "city": "Harrison"
-    },
-    {
-      "id": "6908faa80176055300ff3de7",
-      "title": "Kids Reading Club",
-      "library": "Omaha Public Library",
-      "library_slug": "omaha",
-      "description": "The Kids Reading Club is for elementary students who are new to reading! We will talk about books, practice reading, and sometimes have special guests. The Kids Reading Club meets on the fourth Saturday of the month at 1pm for one hour. The book is chosen and handed out at the previous month's meeting. Limited copies of the book are available at Benson Branch.Parents/caregivers must remain with their child(ren) for the duration of the program.",
-      "link": "https://omaha.bibliocommons.com/events/6908faa80176055300ff3de7",
-      "image": "",
-      "start_date": "2026-12-26T19:00:00+00:00",
-      "end_date": "2026-12-26T20:00:00+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "Benson Branch",
-        "street": "Binney Street",
-        "number": "6015",
-        "city": "Omaha",
-        "state": "NE",
-        "zip": "68104",
-        "details": "Meeting Room"
-      },
-      "registration": {
-        "required": false,
-        "full": false,
-        "capacity": "",
-        "registered": ""
-      },
-      "categories": [
-        "Book Clubs",
-        "Kids",
-        "English"
-      ],
-      "book": null,
-      "state": "NE",
-      "state_full": "Nebraska",
-      "city": "Omaha"
-    },
-    {
-      "id": "6ae23f9d377296003a4f4d1c",
-      "title": "Silent Reading Hour",
-      "library": "Cincinnati & Hamilton County Public Library",
-      "library_slug": "cincinnatilibrary",
-      "description": "Join us in the windowed area at the middle of the library every Saturday for silent reading hour. Want to read the same book along with others? Ask the front desk for the current Read Along title (will be at 3rd-5th grade reading level) and also how you can enjoy pizza when we watch the book's movie! For all ages. No registration required.",
-      "link": "https://cincinnatilibrary.bibliocommons.com/events/6ae23f9d377296003a4f4d1c",
-      "image": "http://cincinnatilibrary.bibliocommons.com/events/uploads/images/full/fb23a631a586725a64eedc5121578de2/event-bookclub-reading.jpg",
-      "start_date": "2026-12-26T20:00:00+00:00",
-      "end_date": "2026-12-26T21:00:00+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "Harrison Branch Library",
-        "street": "New Haven Road",
-        "number": "10398",
-        "city": "Harrison",
-        "state": "Ohio",
-        "zip": "45030",
-        "details": "Windowed Reading room at center of the library."
-      },
-      "registration": {
-        "required": false,
-        "full": false,
-        "capacity": "",
-        "registered": ""
-      },
-      "categories": [
-        "Book Clubs and Reading",
-        "All Ages",
-        "English"
-      ],
-      "book": null,
-      "state": "Ohio",
-      "state_full": "Ohio",
-      "city": "Harrison"
-    },
-    {
-      "id": "697b8d0b834cbb3dea2a275a",
-      "title": "Late-Identified Neurodivergent Book Club",
-      "library": "Cincinnati & Hamilton County Public Library",
-      "library_slug": "cincinnatilibrary",
-      "description": "This book club welcomes all neurotypes. Whether you’re self-identified, officially diagnosed, questioning, or an ally, we would love to have you! The club has a special eye toward those discovering their ADHD or autism in adulthood, but we celebrate all neurodiversity. This month, we are reading Sapiens by Yuval Noah Harari. It is available in various formats, including a series of 3 graphic novels. Any format is fine. This selection happens to be the longest book we have read this year. Please don't worry if you don't finish it—join us if you can! We meet monthly on 4th Saturdays at the Downtown Main Library. Newcomers are always welcome! About the space and the event: Getting to the event: The Main Library is easily accessible by public transit, with the streetcar and several bus lines stopping nearby. A bike rack is available on the east side of Vine Street, between 8th and 9th Streets. Paid street parking and nearby parking lots are also available. Accessible parking can be found in the gated lot next to our North Building on the north side of 9th Street, just west of Walnut Street. To enter this lot, press the button outside the gate to speak with a staff member. Please be prepared to show your placard.Navigating the building: The library is a large, busy, urban public building. If you are sensitive to noise, you may want to bring noise-canceling headphones or earplugs. The building is wheelchair accessible, with both stairs and elevators available to reach the 3rd floor. Staff members are available to assist if you need help finding the room.Meeting location: The event will take place in the South Building, Room 3E, a spacious meeting room on the 3rd floor. The room features ample seating and natural lighting, supplemented by overhead LED lighting.Ventilation: The room is well-ventilated and equipped with air conditioning.Arrival: The staff facilitator will open the room approximately 30 minutes early. You are welcome to arrive early to check out the space, get settled, and ask any questions. The facilitator will begin with a brief introduction, invite participants to introduce themselves if they wish, and provide an overview of the session.Discussion: The book discussion will last approximately one hour.Wrap-up: After the discussion, participants are welcome to stay for socializing if they so choose. If you would like to visit the space in advance of the event or have any questions, please email michelle.thompson@chpl.org.",
-      "link": "https://cincinnatilibrary.bibliocommons.com/events/697b8d0b834cbb3dea2a275a",
-      "image": "http://cincinnatilibrary.bibliocommons.com/events/uploads/images/full/ca66f2dd18bb56a1855bf1d14ab7ec46/Neurodivergent_Events_WebsiteHeader-01.jpg",
-      "start_date": "2026-12-26T20:30:00+00:00",
-      "end_date": "2026-12-26T21:30:00+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "Downtown Main Library",
-        "street": "Vine St.",
-        "number": "800",
-        "city": "Cincinnati",
-        "state": "Ohio",
-        "zip": "45202",
-        "details": "South Building;  Room SE on the 3rd floor"
-      },
-      "registration": {
-        "required": false,
-        "full": false,
-        "capacity": "",
-        "registered": ""
-      },
-      "categories": [
-        "Book Clubs and Reading",
-        "Adults",
-        "English"
-      ],
-      "book": null,
-      "state": "Ohio",
-      "state_full": "Ohio",
-      "city": "Cincinnati"
-    },
-    {
-      "id": "6b047a9a290c832b02078d07",
-      "title": "Chinatown Cultural Reads: Joy Luck Club by Amy Tan",
-      "library": "Chicago Public Library",
-      "library_slug": "chipublib",
-      "description": "Come read with your community! Teens and adults of all ages are invited to join us for a monthly discussion of a book written by and related to the Chinese and Chinese American experience. This month's discussion is: The Joy Luck Club by Amy Tan. \"In 1949, four Chinese women, recent immigrants to San Francisco, begin meeting to play mah jong, remember the past, and gossip into the night. United in unspeakable loss and new hope, they call themselves the Joy Luck Club. With wit and sensitivity, Amy Tan examines the memories that display these women's strength, worries, and determination. As each woman reveals her secrets, trying to unravel the truth about her life, the strings become more tangled, more entwined. Mothers boast or despair over daughters, and daughters roll their eyes even as they feel the inextricable tightening of the matriarchal ties that they believe have stymied their ability to face the uncertainties of the future. Intimate and moving, The Joy Luck Club shows us how the inheritance of pain and unspoken secrets can lead to misunderstanding--and yet how love can still offer the promise of reconciliation.\" Pick up a copy of the book at the Circulation Desk. Space is limited. Registration is required. For teens and adults 13 and up. AccessibilityNeed sign language interpretation or other accessibility assistance for this event? Please call (312) 747-8184 or email access@chipublib.org to request accommodations. Requests must be made at least 14 business days before the event.",
-      "link": "https://chipublib.bibliocommons.com/events/6b047a9a290c832b02078d07",
-      "image": "http://chipublib.bibliocommons.com/events/uploads/images/full/2833e5ec86743aff82c21e245928dc24/BookClubs.png",
-      "start_date": "2026-12-26T21:30:00+00:00",
-      "end_date": "2026-12-26T22:30:00+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "Chinatown",
-        "street": "S. Wentworth Avenue",
-        "number": "2100",
-        "city": "Chicago",
-        "state": "IL",
-        "zip": "60616",
-        "details": "Chuck Fern and So-Har Quan Community Room, 1st Floor"
-      },
-      "registration": {
-        "required": true,
-        "full": false,
-        "capacity": "10",
-        "registered": "3"
-      },
-      "categories": [
-        "Book Clubs",
-        "Adults: 18 and up",
-        "Teens: 13 to 19 years",
-        "English"
-      ],
-      "book": {
-        "title": "written",
-        "author": "and related to the Chinese and Chinese American experience. This month's discussion is:"
-      },
-      "state": "IL",
-      "state_full": "Illinois",
-      "city": "Chicago"
     },
     {
       "id": "6af293b33c35b95bcb2ae98b",
@@ -919,7 +771,7 @@
         "required": true,
         "full": false,
         "capacity": "10",
-        "registered": "1"
+        "registered": "2"
       },
       "categories": [
         "Book Clubs",
@@ -955,7 +807,7 @@
         "required": true,
         "full": false,
         "capacity": "10",
-        "registered": "0"
+        "registered": "1"
       },
       "categories": [
         "Book Clubs",
@@ -1100,7 +952,7 @@
         "required": true,
         "full": false,
         "capacity": "10",
-        "registered": "3"
+        "registered": "4"
       },
       "categories": [
         "Book Clubs",
@@ -2235,7 +2087,7 @@
         "required": true,
         "full": false,
         "capacity": "10",
-        "registered": "1"
+        "registered": "2"
       },
       "categories": [
         "Book Clubs",
@@ -2942,7 +2794,7 @@
         "required": true,
         "full": false,
         "capacity": "30",
-        "registered": "5"
+        "registered": "6"
       },
       "categories": [
         "Book Clubs & Author Visits",
@@ -4709,6 +4561,43 @@
       "city": "Cleves"
     },
     {
+      "id": "6a0c866a278f7c2f008e1fb1",
+      "title": "Toddler Storytime",
+      "library": "Cincinnati & Hamilton County Public Library",
+      "library_slug": "cincinnatilibrary",
+      "description": "Encourage emerging language skills with books, rhymes, music, and fun. Recommended for ages 18 months – 36 months. Sensory-friendly items including sunglasses, noise-reduction headphones and fidgets are available for use during storytime.",
+      "link": "https://cincinnatilibrary.bibliocommons.com/events/6a0c866a278f7c2f008e1fb1",
+      "image": "http://cincinnatilibrary.bibliocommons.com/events/uploads/images/full/fb23a631a586725a64eedc5121578de2/event-bookclub-reading.jpg",
+      "start_date": "2027-01-05T15:30:00+00:00",
+      "end_date": "2027-01-05T16:00:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Sharonville Branch Library",
+        "street": "Thornview Dr.",
+        "number": "10980",
+        "city": "Cincinnati",
+        "state": "Ohio",
+        "zip": "45241",
+        "details": ""
+      },
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "",
+        "registered": ""
+      },
+      "categories": [
+        "Book Clubs and Reading",
+        "Storytime",
+        "Birth through Preschool",
+        "English"
+      ],
+      "book": null,
+      "state": "Ohio",
+      "state_full": "Ohio",
+      "city": "Cincinnati"
+    },
+    {
       "id": "6a98526abe148200298bedd1",
       "title": "Book Club",
       "library": "Stark Library",
@@ -4800,7 +4689,7 @@
         "required": true,
         "full": false,
         "capacity": "100",
-        "registered": "4"
+        "registered": "5"
       },
       "categories": [
         "Author Visits & Book Clubs",
@@ -5132,6 +5021,42 @@
       "state": "IL",
       "state_full": "Illinois",
       "city": "Chicago"
+    },
+    {
+      "id": "6b2be5f2ee7fa0750ba2f3f9",
+      "title": "Read with Lucy the Dog!",
+      "library": "Cincinnati & Hamilton County Public Library",
+      "library_slug": "cincinnatilibrary",
+      "description": "Read a story to our furry friend Lucy, a certified therapy dog! Children of all reading levels welcome; no registration required.",
+      "link": "https://cincinnatilibrary.bibliocommons.com/events/6b2be5f2ee7fa0750ba2f3f9",
+      "image": "http://cincinnatilibrary.bibliocommons.com/events/uploads/images/full/fb23a631a586725a64eedc5121578de2/event-bookclub-reading.jpg",
+      "start_date": "2027-01-05T21:00:00+00:00",
+      "end_date": "2027-01-05T22:00:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Walnut Hills Branch Library",
+        "street": "Kemper Ln.",
+        "number": "2533",
+        "city": "Cincinnati",
+        "state": "Ohio",
+        "zip": "45206",
+        "details": "Children's Play Area"
+      },
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "",
+        "registered": ""
+      },
+      "categories": [
+        "Book Clubs and Reading",
+        "Children",
+        "English"
+      ],
+      "book": null,
+      "state": "Ohio",
+      "state_full": "Ohio",
+      "city": "Cincinnati"
     },
     {
       "id": "6b006b5432ce6d08d54c4ab1",
@@ -6276,7 +6201,7 @@
         "required": true,
         "full": false,
         "capacity": "20",
-        "registered": "3"
+        "registered": "4"
       },
       "categories": [
         "Book Discussions",
@@ -7781,7 +7706,7 @@
         "required": true,
         "full": false,
         "capacity": "14",
-        "registered": "7"
+        "registered": "9"
       },
       "categories": [
         "Book Club",
@@ -7924,7 +7849,7 @@
         "required": true,
         "full": false,
         "capacity": "25",
-        "registered": "12"
+        "registered": "13"
       },
       "categories": [
         "Book Clubs",
@@ -8956,6 +8881,43 @@
       "city": "Pleasanton"
     },
     {
+      "id": "6b21cc933c44772f5f565feb",
+      "title": "Korean Book Discussion: 매니악",
+      "library": "Chicago Public Library",
+      "library_slug": "chipublib",
+      "description": "알바니팍 도서관 한국어 북클럽에 초대합니다. 이번 달에는 벵하민 라바투의 <매니악> 읽고 토론합니다. 신작 『매니악』은 ①파울 에렌페스트(물리학자) ②존 폰 노이만(수학자ㆍ물리학자ㆍ컴퓨터과학자) ③이세돌(바둑 기사)의 내면과 행동, 그로 인해 격변하는 세계에 초점을 맞춘 소설로, 전작과 마찬가지로 사실에 근거한 허구로 쓰여진 논픽션소설입니다. 이야기는 에렌페스트의 비이성(불확정성ㆍ양자역학)의 발견으로 시작되어 → 폰 노이만에 의해 매니악 컴퓨터가 발명되고 → 그것이 더욱 발전되어 지금의 AI(알파고)로 이어지는 흐름을 만들어내며 전개됩니다. 특히 3부 대미를 장식하는 이세돌 파트는 바둑과 AI라는 과거와 현재가, 동양과 서양이, 인간과 기계가 충돌-대결하는 격전장이 한 편의 영화처럼 생생히 펼쳐집니다. (교보문고 제공)모임은 직접 Little Village Branch에 오시거나 On-Line을 통해 참여하실 수 있습니다. 직접 참여하실 분은 Little Village Branch (2311 S. Kedzie Avenue)로 오세요. 온라인으로 참여하실 분은, 오른쪽 Registration 버튼을 누르고 이메일을 적으세요. 북클럽 24시간 전에 Microsoft Teams 미팅 link를 받게 됩니다. 이 프로그램에 등록하실 때 자동으로 Library Use Guidelines 에 동의하시는 것으로 간주합니다. How to AttendThis event is available in person and online. Attend in person at the Little Village Branch2311 S. Kedzie Avenue. Chicago, Illinois, 60623 Attend online via Microsoft TeamsOnly one registration per household is needed. You’ll receive an email with a link to the secure Microsoft Teams meeting about 24 hours before the meeting. By registering for this event, you agree to abide by the Library Use Guidelines.",
+      "link": "https://chipublib.bibliocommons.com/events/6b21cc933c44772f5f565feb",
+      "image": "http://chipublib.bibliocommons.com/events/uploads/images/full/99509613ca9a1d80ea838fb4c6d8ff79/OBOC.png",
+      "start_date": "2027-01-07T19:00:00+00:00",
+      "end_date": "2027-01-07T20:30:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Little Village",
+        "street": "S. Kedzie Avenue",
+        "number": "2311",
+        "city": "Chicago",
+        "state": "IL",
+        "zip": "60623",
+        "details": ""
+      },
+      "registration": {
+        "required": true,
+        "full": false,
+        "capacity": "15",
+        "registered": "0"
+      },
+      "categories": [
+        "One Book, One Chicago",
+        "Book Clubs",
+        "Adults: 18 and up",
+        "Korean"
+      ],
+      "book": null,
+      "state": "IL",
+      "state_full": "Illinois",
+      "city": "Chicago"
+    },
+    {
       "id": "6a97325757c264087ad57f19",
       "title": "Book Club | Books & Banter",
       "library": "Stark Library",
@@ -9157,7 +9119,7 @@
         "required": true,
         "full": false,
         "capacity": "16",
-        "registered": "0"
+        "registered": "2"
       },
       "categories": [
         "Book Discussion",
@@ -9221,7 +9183,7 @@
         "required": true,
         "full": false,
         "capacity": "100",
-        "registered": "8"
+        "registered": "10"
       },
       "categories": [
         "Author Visits & Book Clubs",
@@ -11070,7 +11032,7 @@
         "required": true,
         "full": false,
         "capacity": "20",
-        "registered": "1"
+        "registered": "3"
       },
       "categories": [
         "Book Clubs",
@@ -11425,7 +11387,7 @@
       "title": "Cultural Connections Book Club",
       "library": "San Diego County Library",
       "library_slug": "sdcl",
-      "description": "Join the Cultural Connections Book Club and explore stories from around the world! Each month we'll discuss a book (fiction or nonfiction) that highlights different cultures, perspectives and life experiences. Selections will be available in multiple languages, making it easy for readers from diverse backgrounds to participate. Connect with fellow readers, discover new voices, and celebrate the richness of global storytelling!2027 titles coming soon!",
+      "description": "Join the Cultural Connections Book Club and explore stories from around the world! Each month we'll discuss a book (fiction or nonfiction) that highlights different cultures, perspectives and life experiences. Selections will be available in multiple languages, making it easy for readers from diverse backgrounds to participate. Connect with fellow readers, discover new voices, and celebrate the richness of global storytelling! January - The Island of Missing Trees by Elif Shafak",
       "link": "https://sdcl.bibliocommons.com/events/6b1efd6a4f94b82ff051b661",
       "image": "http://sdcl.bibliocommons.com/events/uploads/images/full/15706881ee52106f7cdf31a7c337fa0d/EventsCalendarBanner-BookDiscussion.png",
       "start_date": "2027-01-09T19:00:00+00:00",
@@ -11452,7 +11414,9 @@
         "Older Adults 55+",
         "English"
       ],
-      "book": null,
+      "book": {
+        "title": "The Island of Missing Trees by Elif Shafak"
+      },
       "state": "CA",
       "state_full": "California",
       "city": "San Marcos"
@@ -14412,7 +14376,7 @@
         "required": true,
         "full": false,
         "capacity": "35",
-        "registered": "13"
+        "registered": "15"
       },
       "categories": [
         "Book Clubs",
@@ -16999,7 +16963,7 @@
         "required": true,
         "full": false,
         "capacity": "16",
-        "registered": "6"
+        "registered": "8"
       },
       "categories": [
         "Current Events, Lectures, Discussions",
@@ -17188,6 +17152,44 @@
       "state": "",
       "state_full": "",
       "city": ""
+    },
+    {
+      "id": "6b3032edbc2a23003359e616",
+      "title": "Non-Fiction Book Club",
+      "library": "San Diego County Library",
+      "library_slug": "sdcl",
+      "description": "Join other local non-fiction book lovers for this season's reading selections. We meet the second Wednesday of each month at 1:30 pm from November - April. 11/18 Frances Fitzgerald's \"The Evangelicals: The Struggle to Shape America\" 12/9 Charlie English's \"The CIA Book Club: The Secret Mission to Win the Cold War with Forbidden Literature\" 1/13 * Group discussion of TWO books* Janice Sanford Beck's \"No Ordinary Woman: The Story of Mary Schaffer Warren\" AND Claude N. Warren and Joan S. Schneider's \"Purple Hummingbird: A Biography of Elizabeth Warder Crozer Campbell\" 2/10 Zoe Schlanger's \"The Light Eaters: How the Unseen World of Plant Intelligence Offers a New Understanding of Life on Earth\" 3/10 Colin Woodard's \"American Character: A History of the Epic Struggle Between Individual Liberty and the Common Good\" 4/14 John Boessenecker's \"Bring Me the Head of Joaquin Murrieta: The Bandit Chief Who Terrorized California and Launched the Legend of Zorro\"",
+      "link": "https://sdcl.bibliocommons.com/events/6b3032edbc2a23003359e616",
+      "image": "http://sdcl.bibliocommons.com/events/uploads/images/full/15706881ee52106f7cdf31a7c337fa0d/EventsCalendarBanner-BookDiscussion.png",
+      "start_date": "2027-01-13T21:30:00+00:00",
+      "end_date": "2027-01-13T23:00:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Borrego Springs",
+        "street": "Country Club Road",
+        "number": "2580",
+        "city": "Borrego Springs",
+        "state": "California",
+        "zip": "92004",
+        "details": "Conference Room"
+      },
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "",
+        "registered": ""
+      },
+      "categories": [
+        "Book Club",
+        "Older Adults 55+",
+        "English"
+      ],
+      "book": {
+        "title": "The Evangelicals: The Struggle to Shape America"
+      },
+      "state": "California",
+      "state_full": "California",
+      "city": "Borrego Springs"
     },
     {
       "id": "6aa2b112ca248a002914ccf4",
@@ -17983,7 +17985,7 @@
         "required": true,
         "full": false,
         "capacity": "20",
-        "registered": "1"
+        "registered": "2"
       },
       "categories": [
         "Adult Events",
@@ -22188,7 +22190,7 @@
         "required": true,
         "full": false,
         "capacity": "100",
-        "registered": "2"
+        "registered": "3"
       },
       "categories": [
         "Author Visits & Book Clubs",
@@ -24393,7 +24395,7 @@
         "required": true,
         "full": false,
         "capacity": "15",
-        "registered": "0"
+        "registered": "1"
       },
       "categories": [
         "Author Visits & Book Clubs",
@@ -24583,46 +24585,6 @@
       "state": "",
       "state_full": "",
       "city": ""
-    },
-    {
-      "id": "6b2d792fc3c08a00336e770d",
-      "title": "Poway Adult Book Club",
-      "library": "San Diego County Library",
-      "library_slug": "sdcl",
-      "description": "Join us every 3rd Wednesday of the month at 6 pm in the Community room for the Book Discussion Poway Book Club Selections for 2027 January 20: The Bandit Queens by Parini Shroff (Historical Fiction) February 17: I Know Why the Caged Bird Sings by Maya Angelou (Biography) March 17: The Buffalo Hunter Hunter by Stephen Graham Jones (Historical Fiction) April 21: The Book of Hope: A Survival Guide for Trying Times by Jane Goodall (Non-Fiction) May 19: The Mystery of Mrs. Christie by Marie Benedict (Mystery Fiction) June 16: Wrong Place Wrong Time by Gillian McAllister (Thriller Fiction) July 21: This Book Made Me Think of You by Libby Page (Romance Fiction) August 18: Whistler by Ann Patchett (Literary Fiction) September 15: Discussion— Book selections for 2028 October 20: The Lion Women of Tehran by Marjan Kamali (Historical Fiction) November 17: The Correspondent by Virginia Evans (Fiction) December 15: Theo of Golden by Allen Levi (Fiction)",
-      "link": "https://sdcl.bibliocommons.com/events/6b2d792fc3c08a00336e770d",
-      "image": "http://sdcl.bibliocommons.com/events/uploads/images/full/15706881ee52106f7cdf31a7c337fa0d/EventsCalendarBanner-BookDiscussion.png",
-      "start_date": "2027-01-21T02:00:00+00:00",
-      "end_date": "2027-01-21T03:00:00+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "Poway",
-        "street": "Poway Road",
-        "number": "13137",
-        "city": "Poway",
-        "state": "CA",
-        "zip": "92064",
-        "details": ""
-      },
-      "registration": {
-        "required": false,
-        "full": false,
-        "capacity": "",
-        "registered": ""
-      },
-      "categories": [
-        "Book Club",
-        "Adults",
-        "Older Adults 55+",
-        "English"
-      ],
-      "book": {
-        "title": "of Hope: A Survival Guide for Trying Times",
-        "author": "Jane Goodall (Non-Fiction)"
-      },
-      "state": "CA",
-      "state_full": "California",
-      "city": "Poway"
     },
     {
       "id": "6aca74d0ea50a10050a6d3cb",
@@ -24977,7 +24939,7 @@
         "required": true,
         "full": false,
         "capacity": "20",
-        "registered": "4"
+        "registered": "5"
       },
       "categories": [
         "Book Clubs",
@@ -26618,6 +26580,78 @@
       "city": "Lawrence"
     },
     {
+      "id": "6a871a3c29a7dd0d6745490d",
+      "title": "Kids Reading Club",
+      "library": "Omaha Public Library",
+      "library_slug": "omaha",
+      "description": "The Kids Reading Club is for elementary students who are new to reading! We will talk about books, practice reading, and sometimes have special guests. The Kids Reading Club meets on the fourth Saturday of the month at 1pm for one hour. The book is chosen and handed out at the previous month's meeting. Limited copies of the book are available at Benson Branch.Parents/caregivers must remain with their child(ren) for the duration of the program.",
+      "link": "https://omaha.bibliocommons.com/events/6a871a3c29a7dd0d6745490d",
+      "image": "",
+      "start_date": "2027-01-23T19:00:00+00:00",
+      "end_date": "2027-01-23T20:00:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Benson Branch",
+        "street": "Binney Street",
+        "number": "6015",
+        "city": "Omaha",
+        "state": "NE",
+        "zip": "68104",
+        "details": "Meeting Room"
+      },
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "",
+        "registered": ""
+      },
+      "categories": [
+        "Book Clubs",
+        "Kids",
+        "English"
+      ],
+      "book": null,
+      "state": "NE",
+      "state_full": "Nebraska",
+      "city": "Omaha"
+    },
+    {
+      "id": "6acafd5b035faf0033dbd948",
+      "title": "Páginas y Pláticas Club de Lectura",
+      "library": "Omaha Public Library",
+      "library_slug": "omaha",
+      "description": "¡Únete al club de lectura en español, Páginas y Pláticas! Nos reunimos el cuarto sábado de cada mes en la sucursal Willa Cather para hablar sobre el libro del mes y compartir buenas historias. ¡Mira lo que estamos leyendo y reserva los próximos títulos aquí! Se requiere un nivel avanzado de comprensión y conversación en español, ya que la actividad se lleva a cabo completamente en español. Copias limitadas del libro estarán disponibles en la sucursal. ¡Todos son bienvenidos!",
+      "link": "https://omaha.bibliocommons.com/events/6acafd5b035faf0033dbd948",
+      "image": "http://omaha.bibliocommons.com/events/uploads/images/full/8b279f3727222a99c78cfee1c5504d5b/IMG_1120.jpg",
+      "start_date": "2027-01-23T19:00:00+00:00",
+      "end_date": "2027-01-23T20:00:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Willa Cather Branch",
+        "street": "S. 44th St.",
+        "number": "1905",
+        "city": "Omaha",
+        "state": "NE",
+        "zip": "68105",
+        "details": "Sala de Reuniones"
+      },
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "",
+        "registered": ""
+      },
+      "categories": [
+        "Book Clubs",
+        "Adults",
+        "English"
+      ],
+      "book": null,
+      "state": "NE",
+      "state_full": "Nebraska",
+      "city": "Omaha"
+    },
+    {
       "id": "6af36f499bd80b0045188b35",
       "title": "The Sci-Fi Book Club",
       "library": "Palm Beach County Library System",
@@ -27736,7 +27770,7 @@
         "required": true,
         "full": false,
         "capacity": "10",
-        "registered": "0"
+        "registered": "1"
       },
       "categories": [
         "Book Clubs",
@@ -28289,7 +28323,7 @@
         "required": true,
         "full": false,
         "capacity": "18",
-        "registered": "10"
+        "registered": "11"
       },
       "categories": [
         "Book & Movie Clubs",
@@ -34077,7 +34111,7 @@
         "required": true,
         "full": false,
         "capacity": "20",
-        "registered": "4"
+        "registered": "5"
       },
       "categories": [
         "Book Clubs",
@@ -34703,7 +34737,7 @@
         "required": true,
         "full": false,
         "capacity": "10",
-        "registered": "4"
+        "registered": "5"
       },
       "categories": [
         "Book Discussion",
