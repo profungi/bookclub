@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T09:46:21.665890Z",
-  "total_events": 1357,
+  "generated_at": "2026-12-28T10:47:00.253722Z",
+  "total_events": 1358,
   "total_libraries": 63,
   "events": [
     {
@@ -116,158 +116,6 @@
       "city": "Harrison"
     },
     {
-      "id": "6af293b33c35b95bcb2ae98b",
-      "title": "Quick Reads Book Club",
-      "library": "Hennepin County Library",
-      "library_slug": "hclib",
-      "description": "Join our discussion of new and interesting titles, all 250 pages or less. Bring along your recommendations for future meetings. Copies of the book may be picked up at the service desk prior to meeting. December 27: Small Things Like These by Claire Keegan January 24: Passing by Nella Larsen February 28: A Psalm for the Wild-Built by Becky Chambers",
-      "link": "https://hclib.bibliocommons.com/events/6af293b33c35b95bcb2ae98b",
-      "image": "http://hclib.bibliocommons.com/events/uploads/images/full/8fde4258fcaae5fe98b5a84ff4f8d7c2/BookClubs_EventBanner_942x2354.jpg",
-      "start_date": "2026-12-27T19:00:00+00:00",
-      "end_date": "2026-12-27T20:00:00+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "Hopkins",
-        "street": "11th Ave. N.",
-        "number": "22",
-        "city": "Hopkins,",
-        "state": "MN",
-        "zip": "55343",
-        "details": ""
-      },
-      "registration": {
-        "required": false,
-        "full": false,
-        "capacity": "",
-        "registered": ""
-      },
-      "categories": [
-        "Book Clubs",
-        "Adults",
-        "English"
-      ],
-      "book": {
-        "title": "Small Things Like These"
-      },
-      "state": "MN",
-      "state_full": "Minnesota",
-      "city": "Hopkins,"
-    },
-    {
-      "id": "6a33667a90cc4e3a790ef95a",
-      "title": "Golden Book Group and Fieldtrips: Joyride",
-      "library": "Jefferson County Public Library",
-      "library_slug": "jeffcolibrary",
-      "description": "Book some time to connect with others over great reads! Engage in discussions spanning all genres and topics. Relax at Golden Library each month, then look out for two special fieldtrips at the Foothills Art Center at Astor House on August 23 and September 27 which is located at 1133 Arapahoe St, Golden, CO 80401. Soak in the exhibits on those days as they frame the book group conversation. Whether you're a long-time bookworm or looking to discover something new, this group is for you! This Month's Title: Joyride",
-      "link": "https://jeffcolibrary.bibliocommons.com/events/6a33667a90cc4e3a790ef95a",
-      "image": "http://jeffcolibrary.bibliocommons.com/events/uploads/images/full/0b45d6b4ad20e5cfe25b225bc20a3f51/16573_GN_GoldenBookGroup_FE_942x335.png",
-      "start_date": "2026-12-27T22:00:00+00:00",
-      "end_date": "2026-12-27T23:00:00+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "Golden Library",
-        "street": "10th St.",
-        "number": "1019",
-        "city": "Golden",
-        "state": "CO",
-        "zip": "80401",
-        "details": ""
-      },
-      "registration": {
-        "required": false,
-        "full": false,
-        "capacity": "",
-        "registered": ""
-      },
-      "categories": [
-        "Book Club",
-        "Adults",
-        "English"
-      ],
-      "book": null,
-      "state": "CO",
-      "state_full": "Colorado",
-      "city": "Golden"
-    },
-    {
-      "id": "6af623dc9bd80b0045190518",
-      "title": "Queer Cafe - Holiday Edition",
-      "library": "San JosÃ© Public Library",
-      "library_slug": "sjpl",
-      "description": "Queer CafeQueer joy shall abound at the Queer Café! Let's don our elf hats and bring the holiday cheer to December's Queer Cafe. Queer Cafe is an LGBTQ+ friendly space in our community room for folks to gather, read, craft, and chat. A selection of queer reading materials will be available to browse and checkout. In addition to light snacks and refreshments, we'll have craft supplies and a selection of holiday books highlighting queer characters and authors. While the intention of this program is to create a safe and comfortable space for patrons identifying as LGBTQ+, we welcome all participants and reading materials. Café Queer ¡La alegría queer estará presente en cada rincón del Café Queer! El Café Queer es un espacio acogedor para la comunidad LGBTQ+ en nuestra sala comunitaria, donde las personas pueden reunirse, leer, hacer manualidades y conversar. Habrá una selección de libros y otros materiales de lectura con temática LGBTQ+ disponibles para explorar y llevar en préstamo. Además de bocadillos y bebidas ligeras, tendremos materiales para manualidades y una selección de lecturas reconfortantes, incluidas historias sobre familias elegidas, que destacan a personajes y autores LGBTQ+. Se anima a las personas participantes a compartir y conocer a otros lectores con intereses similares, pero no se les pedirá que revelen su identidad ni sus preferencias de lectura. Aunque el propósito de este programa es crear un espacio seguro y cómodo para las personas que se identifican como LGBTQ+, todas las personas y todos los materiales de lectura son bienvenidos.",
-      "link": "https://sjpl.bibliocommons.com/events/6af623dc9bd80b0045190518",
-      "image": "http://sjpl.bibliocommons.com/events/uploads/images/full/e49f78d62c4917f847448e0faea63270/sjplbpt_christmas.png",
-      "start_date": "2026-12-27T22:00:00+00:00",
-      "end_date": "2026-12-28T00:00:00+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "Biblioteca Latinoamericana",
-        "street": "South First St",
-        "number": "921",
-        "city": "San Jose",
-        "state": "CA",
-        "zip": "95110",
-        "details": "Community Room"
-      },
-      "registration": {
-        "required": false,
-        "full": false,
-        "capacity": "",
-        "registered": ""
-      },
-      "categories": [
-        "Christmas",
-        "Book Clubs & Author Visits",
-        "Poetry & Literature",
-        "Self-Directed Activities",
-        "Winter Holidays",
-        "Adults, ages 18+",
-        "Teens, ages 12-18",
-        "English"
-      ],
-      "book": null,
-      "state": "CA",
-      "state_full": "California",
-      "city": "San Jose"
-    },
-    {
-      "id": "6a39d9198d1b82ca9f7bd4bd",
-      "title": "Not Just Cards - Social Games Club",
-      "library": "Christchurch City Libraries NgÄ Kete WÄnanga o Åtautahi",
-      "library_slug": "christchurch",
-      "description": "Mondays at Ōmōkihi - Join our group to play Scrabble, Upwords, Chess and Cards, Free, no bookings required",
-      "link": "https://christchurch.bibliocommons.com/events/6a39d9198d1b82ca9f7bd4bd",
-      "image": "http://christchurch.bibliocommons.com/events/uploads/images/full/d5ce1ad9d0ab52d775d26e2aa9832d27/scrabble.jpg",
-      "start_date": "2026-12-28T01:00:00+00:00",
-      "end_date": "2026-12-28T03:00:00+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "Ōmōkihi",
-        "street": "Colombo Street",
-        "number": "66",
-        "city": "Cashmere",
-        "state": "Christchurch",
-        "zip": "8022",
-        "details": "Te Heru o Kahukura"
-      },
-      "registration": {
-        "required": false,
-        "full": false,
-        "capacity": "",
-        "registered": ""
-      },
-      "categories": [
-        "Game Together",
-        "Adults (ages 18+)",
-        "Older adults (ages 60+)",
-        "English"
-      ],
-      "book": null,
-      "state": "Christchurch",
-      "state_full": "Christchurch",
-      "city": "Cashmere"
-    },
-    {
       "id": "6b1c14c43b82b33b66203b92",
       "title": "Dance Story Time with Tutu School Ballet",
       "library": "Chicago Public Library",
@@ -291,7 +139,7 @@
         "required": true,
         "full": true,
         "capacity": "40",
-        "registered": "47"
+        "registered": "50"
       },
       "categories": [
         "Story Time",
@@ -807,7 +655,7 @@
         "required": true,
         "full": false,
         "capacity": "10",
-        "registered": "1"
+        "registered": "3"
       },
       "categories": [
         "Book Clubs",
@@ -1321,7 +1169,7 @@
         "required": true,
         "full": false,
         "capacity": "12",
-        "registered": "8"
+        "registered": "9"
       },
       "categories": [
         "Book Discussion",
@@ -2299,7 +2147,7 @@
         "required": true,
         "full": false,
         "capacity": "18",
-        "registered": "12"
+        "registered": "13"
       },
       "categories": [
         "Clubs & Gatherings",
@@ -2794,7 +2642,7 @@
         "required": true,
         "full": false,
         "capacity": "30",
-        "registered": "6"
+        "registered": "7"
       },
       "categories": [
         "Book Clubs & Author Visits",
@@ -7426,6 +7274,42 @@
       "city": "Sherwood Park"
     },
     {
+      "id": "6b31416e88a92c8e0688bcbd",
+      "title": "First Wednesday Book Club!",
+      "library": "San Diego County Library",
+      "library_slug": "sdcl",
+      "description": "Meets the first Wednesday of the month at 1pm in Study Room B. January 6 Murder Must Advertise Dorothy Sayers February 3 Jane Austen Society Natalie Jenner March 3 A Fever in the Heartland Timothy Egan April 7 Open Season C. J. Box May 5 The Soul of an Octopus Sy Montgomery June 2 Boys in the Boat Daniel J. Brown July 7 March Geraldine Brooks August 4 Trust Hernan Diaz September 1 Amy and Isabelle Elizabeth Strout October 6 A Gentleman in Moscow Amor Towles November 3 Gone Before Goodbye Harlan Coben December 1 Whistler Ann Patchett",
+      "link": "https://sdcl.bibliocommons.com/events/6b31416e88a92c8e0688bcbd",
+      "image": "http://sdcl.bibliocommons.com/events/uploads/images/full/15706881ee52106f7cdf31a7c337fa0d/EventsCalendarBanner-BookDiscussion.png",
+      "start_date": "2027-01-06T21:00:00+00:00",
+      "end_date": "2027-01-06T22:00:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Vista",
+        "street": "Eucalyptus Avenue",
+        "number": "700",
+        "city": "Vista",
+        "state": "CA",
+        "zip": "92084",
+        "details": "Study Room B"
+      },
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "",
+        "registered": ""
+      },
+      "categories": [
+        "Book Club",
+        "Adults",
+        "English"
+      ],
+      "book": null,
+      "state": "CA",
+      "state_full": "California",
+      "city": "Vista"
+    },
+    {
       "id": "6b11f2e012cb5700450a57e2",
       "title": "Willow Glen Library Book Club",
       "library": "San JosÃ© Public Library",
@@ -7819,7 +7703,7 @@
         "required": true,
         "full": false,
         "capacity": "40",
-        "registered": "16"
+        "registered": "18"
       },
       "categories": [
         "Art, Music and Performances",
@@ -9119,7 +9003,7 @@
         "required": true,
         "full": false,
         "capacity": "16",
-        "registered": "2"
+        "registered": "3"
       },
       "categories": [
         "Book Discussion",
@@ -9168,6 +9052,43 @@
       "city": "Sherwood Park"
     },
     {
+      "id": "6afa1b3de5605400508cbea0",
+      "title": "Scrabble Club",
+      "library": "Christchurch City Libraries NgÄ Kete WÄnanga o Åtautahi",
+      "library_slug": "christchurch",
+      "description": "Come along to our Scrabble club every Friday at 10am -12 midday. No obligation, just come along when you can and join our friendly group. All materials are supplied. Free no bookings required.",
+      "link": "https://christchurch.bibliocommons.com/events/6afa1b3de5605400508cbea0",
+      "image": "http://christchurch.bibliocommons.com/events/uploads/images/full/d5ce1ad9d0ab52d775d26e2aa9832d27/scrabble.jpg",
+      "start_date": "2027-01-07T21:00:00+00:00",
+      "end_date": "2027-01-07T23:00:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Linwood Library",
+        "street": "1st Floor Eastgate Shopping Centre, Buckleys Road",
+        "number": "",
+        "city": "Linwood",
+        "state": "Christchurch",
+        "zip": "8062",
+        "details": ""
+      },
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "",
+        "registered": ""
+      },
+      "categories": [
+        "Game Together",
+        "Adults (ages 18+)",
+        "Older adults (ages 60+)",
+        "English"
+      ],
+      "book": null,
+      "state": "Christchurch",
+      "state_full": "Christchurch",
+      "city": "Linwood"
+    },
+    {
       "id": "6b0757eb45248f0033afea62",
       "title": "Virtual Author Talk: Jeff Kinney",
       "library": "Santa Clara County Library",
@@ -9183,7 +9104,7 @@
         "required": true,
         "full": false,
         "capacity": "100",
-        "registered": "10"
+        "registered": "11"
       },
       "categories": [
         "Author Visits & Book Clubs",
@@ -9199,6 +9120,44 @@
       "state": "",
       "state_full": "",
       "city": ""
+    },
+    {
+      "id": "6b2354b0821b6e002c13034b",
+      "title": "Fendalton Library Book Club",
+      "library": "Christchurch City Libraries NgÄ Kete WÄnanga o Åtautahi",
+      "library_slug": "christchurch",
+      "description": "Discuss your favourite books and authors with other book lovers. Our group is informal and we enjoy serendipity in both fiction and non-fiction books. No booking required just come along when you like. Held on the first Friday on the month at 11am. View all book clubs and reading groups at the library.",
+      "link": "https://christchurch.bibliocommons.com/events/6b2354b0821b6e002c13034b",
+      "image": "http://christchurch.bibliocommons.com/events/uploads/images/full/a29659fa9cdaa3936207567290024a22/books-reading.jpg",
+      "start_date": "2027-01-07T22:00:00+00:00",
+      "end_date": "2027-01-07T23:00:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Fendalton Library",
+        "street": "Jeffreys Road",
+        "number": "4",
+        "city": "Fendalton",
+        "state": "Christchurch",
+        "zip": "8053",
+        "details": ""
+      },
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "",
+        "registered": ""
+      },
+      "categories": [
+        "Read Together: Book Clubs",
+        "Books and reading",
+        "Adults (ages 18+)",
+        "Older adults (ages 60+)",
+        "English"
+      ],
+      "book": null,
+      "state": "Christchurch",
+      "state_full": "Christchurch",
+      "city": "Fendalton"
     },
     {
       "id": "6ae0acbc9dbc2b002c9150ae",
@@ -14855,7 +14814,7 @@
         "required": true,
         "full": false,
         "capacity": "10",
-        "registered": "6"
+        "registered": "7"
       },
       "categories": [
         "Books & Reading",
@@ -15980,7 +15939,7 @@
         "required": true,
         "full": false,
         "capacity": "15",
-        "registered": "7"
+        "registered": "8"
       },
       "categories": [
         "Book Clubs",
@@ -17775,9 +17734,9 @@
       },
       "registration": {
         "required": true,
-        "full": false,
+        "full": true,
         "capacity": "15",
-        "registered": "14"
+        "registered": "15"
       },
       "categories": [
         "Book Clubs",
@@ -18483,6 +18442,43 @@
       "state": "AB",
       "state_full": "Alberta",
       "city": "Edmonton"
+    },
+    {
+      "id": "6b2af766357d162f6abdca07",
+      "title": "Book Club",
+      "library": "Hennepin County Library",
+      "library_slug": "hclib",
+      "description": "Join our discussion of new and interesting titles. Bring along your recommendations for future meetings. Lending copies may be picked up at the previous book club meeting or following the meeting at the service desk if available. January 14: The Measure by Nikki Erlick February 11: Ms. Mebel Goes Back to the Chopping Block by Jesse Sutanto March 11: Your own choice of a meaningful cookbook to yourself; prepare to tell stories about a special dish April 15: Künstlers in Paradise by Cathleen Schine",
+      "link": "https://hclib.bibliocommons.com/events/6b2af766357d162f6abdca07",
+      "image": "http://hclib.bibliocommons.com/events/uploads/images/full/8fde4258fcaae5fe98b5a84ff4f8d7c2/BookClubs_EventBanner_942x2354.jpg",
+      "start_date": "2027-01-14T20:00:00+00:00",
+      "end_date": "2027-01-14T21:00:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "St. Louis Park",
+        "street": "Library Lane",
+        "number": "3240",
+        "city": "St. Louis Park,",
+        "state": "MN",
+        "zip": "55426",
+        "details": "Meeting Room"
+      },
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "",
+        "registered": ""
+      },
+      "categories": [
+        "Book Clubs",
+        "Adults",
+        "Seniors",
+        "English"
+      ],
+      "book": null,
+      "state": "MN",
+      "state_full": "Minnesota",
+      "city": "St. Louis Park,"
     },
     {
       "id": "6b19d3d8f73c4c0284f62cc1",
@@ -23711,7 +23707,7 @@
         "required": true,
         "full": false,
         "capacity": "20",
-        "registered": "7"
+        "registered": "8"
       },
       "categories": [
         "Book Club",
@@ -24102,44 +24098,6 @@
       "state": "CA",
       "state_full": "California",
       "city": "San Jose"
-    },
-    {
-      "id": "6aa9cd4c129d8e0031f28c6e",
-      "title": "Non-Fiction Book Club",
-      "library": "San Diego County Library",
-      "library_slug": "sdcl",
-      "description": "Join other local non-fiction book lovers for this season's reading selections. We meet the second Wednesday of each month at 1:30 pm from November - April. 11/18 Frances Fitzgerald's \"The Evangelicals: The Struggle to Shape America\" 12/9 Charlie English's \"The CIA Book Club: The Secret Mission to Win the Cold War with Forbidden Literature\" 1/13 * Group discussion of TWO books* Janice Sanford Beck's \"No Ordinary Woman: The Story of Mary Schaffer Warren\" AND Claude N. Warren and Joan S. Schneider's \"Purple Hummingbird: A Biography of Elizabeth Warder Crozer Campbell\" 2/10 Zoe Schlanger's \"The Light Eaters: How the Unseen World of Plant Intelligence Offers a New Understanding of Life on Earth\" 3/10 Colin Woodard's \"American Character: A History of the Epic Struggle Between Individual Liberty and the Common Good\" 4/14 John Boessenecker's \"Bring Me the Head of Joaquin Murrieta: The Bandit Chief Who Terrorized California and Launched the Legend of Zorro\"",
-      "link": "https://sdcl.bibliocommons.com/events/6aa9cd4c129d8e0031f28c6e",
-      "image": "http://sdcl.bibliocommons.com/events/uploads/images/full/15706881ee52106f7cdf31a7c337fa0d/EventsCalendarBanner-BookDiscussion.png",
-      "start_date": "2027-01-20T21:30:00+00:00",
-      "end_date": "2027-01-20T22:30:00+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "Borrego Springs",
-        "street": "Country Club Road",
-        "number": "2580",
-        "city": "Borrego Springs",
-        "state": "California",
-        "zip": "92004",
-        "details": ""
-      },
-      "registration": {
-        "required": false,
-        "full": false,
-        "capacity": "",
-        "registered": ""
-      },
-      "categories": [
-        "Book Club",
-        "Older Adults 55+",
-        "English"
-      ],
-      "book": {
-        "title": "The Evangelicals: The Struggle to Shape America"
-      },
-      "state": "California",
-      "state_full": "California",
-      "city": "Borrego Springs"
     },
     {
       "id": "6afce511ec8cc5003a24b2d1",
@@ -24572,7 +24530,7 @@
         "required": true,
         "full": false,
         "capacity": "20",
-        "registered": "5"
+        "registered": "6"
       },
       "categories": [
         "Book & Movie Clubs",
@@ -25448,7 +25406,7 @@
         "required": true,
         "full": false,
         "capacity": "15",
-        "registered": "5"
+        "registered": "6"
       },
       "categories": [
         "Book Groups",
@@ -26652,6 +26610,43 @@
       "city": "Omaha"
     },
     {
+      "id": "6adbe64211bbf300684d1940",
+      "title": "Silent Book Club",
+      "library": "San JosÃ© Public Library",
+      "library_slug": "sjpl",
+      "description": "Join our group and read in silence with others in our cozy fireplace/magazine area. Bring your own book and quiet snacks, or select one from our collection here at the Vineland Library. After an hour of quiet reading, everyone can share what they are reading with the group and why they would, or wouldn't, recommend it to others. No registration required.",
+      "link": "https://sjpl.bibliocommons.com/events/6adbe64211bbf300684d1940",
+      "image": "http://sjpl.bibliocommons.com/events/uploads/images/full/eef8bbcc7ae1f8a97f858c71fe3c2851/sjplbet_bookauthor.png",
+      "start_date": "2027-01-23T19:00:00+00:00",
+      "end_date": "2027-01-23T20:30:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Vineland",
+        "street": "Blossom Hill Rd",
+        "number": "1450",
+        "city": "San Jose",
+        "state": "CA",
+        "zip": "95118",
+        "details": "Fireplace/Magazine Area"
+      },
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "20",
+        "registered": ""
+      },
+      "categories": [
+        "Book Clubs & Author Visits",
+        "Adults, ages 18+",
+        "Seniors, ages 65+",
+        "English"
+      ],
+      "book": null,
+      "state": "CA",
+      "state_full": "California",
+      "city": "San Jose"
+    },
+    {
       "id": "6af36f499bd80b0045188b35",
       "title": "The Sci-Fi Book Club",
       "library": "Palm Beach County Library System",
@@ -27770,7 +27765,7 @@
         "required": true,
         "full": false,
         "capacity": "10",
-        "registered": "1"
+        "registered": "2"
       },
       "categories": [
         "Book Clubs",
@@ -28323,7 +28318,7 @@
         "required": true,
         "full": false,
         "capacity": "18",
-        "registered": "11"
+        "registered": "12"
       },
       "categories": [
         "Book & Movie Clubs",
@@ -29275,7 +29270,7 @@
         "required": true,
         "full": false,
         "capacity": "15",
-        "registered": "3"
+        "registered": "4"
       },
       "categories": [
         "Book & Movie Clubs",
@@ -32375,7 +32370,7 @@
         "required": true,
         "full": false,
         "capacity": "15",
-        "registered": "2"
+        "registered": "3"
       },
       "categories": [
         "Book Groups",
@@ -34817,6 +34812,43 @@
       "state": "MN",
       "state_full": "Minnesota",
       "city": "Saint Paul"
+    },
+    {
+      "id": "6b28070bbcb4835af67b81c4",
+      "title": "BYOB(ook) Group at Blue Nest Coffee",
+      "library": "Jefferson County Public Library",
+      "library_slug": "jeffcolibrary",
+      "description": "Take the book club out of the library! On the second Wednesday of each month, talk about books over a few brews. Read any book that fits the monthly theme and come ready to share recommendations! Head over to Blue Nest Coffee, located at 2050 Youngfield St., Lakewood, CO. 80215, for some handcrafted ales and hearty book discussions. This Month's Theme: Sci-Fi",
+      "link": "https://jeffcolibrary.bibliocommons.com/events/6b28070bbcb4835af67b81c4",
+      "image": "http://jeffcolibrary.bibliocommons.com/events/uploads/images/full/ed09c70f391f5f47e686a10a314c6970/BL_BYOB(ook)Group_BlueNestCoffee_2027_BE.png",
+      "start_date": "2027-02-11T01:00:00+00:00",
+      "end_date": "2027-02-11T02:30:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Belmar Library",
+        "street": "S. Allison Parkway",
+        "number": "555",
+        "city": "Lakewood",
+        "state": "CO",
+        "zip": "80226",
+        "details": "Held at:\nBlue Nest Coffee\n2050 Youngfield St\nLakewood, CO. 80215"
+      },
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "",
+        "registered": ""
+      },
+      "categories": [
+        "Book Club",
+        "Off-Site",
+        "Adults",
+        "English"
+      ],
+      "book": null,
+      "state": "CO",
+      "state_full": "Colorado",
+      "city": "Lakewood"
     },
     {
       "id": "6b04ec398b254c003adb8edd",
@@ -40847,9 +40879,9 @@
       },
       "registration": {
         "required": true,
-        "full": false,
+        "full": true,
         "capacity": "10",
-        "registered": "9"
+        "registered": "10"
       },
       "categories": [
         "Book clubs",
@@ -44588,7 +44620,7 @@
         "required": true,
         "full": false,
         "capacity": "10",
-        "registered": "5"
+        "registered": "6"
       },
       "categories": [
         "Book clubs",
