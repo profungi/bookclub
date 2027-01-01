@@ -1,84 +1,8 @@
 {
-  "generated_at": "2026-12-31T10:06:50.060221Z",
-  "total_events": 1373,
+  "generated_at": "2027-01-01T10:38:01.490962Z",
+  "total_events": 1378,
   "total_libraries": 63,
   "events": [
-    {
-      "id": "69c148a88d5e2d0933670dbf",
-      "title": "Teen Passive Book Club: December",
-      "library": "Cincinnati & Hamilton County Public Library",
-      "library_slug": "cincinnatilibrary",
-      "description": "This month's theme is Holiday. Our featured title is Finding My Elf by David Valdes: Escaping to NYU for college didn’t turn out the way Cameron planned, so when he returns home for winter break, he takes the first acting job he can get - as a mall elf. Grab a copy (or any alternate title) in the teen area & an activity packet!",
-      "link": "https://cincinnatilibrary.bibliocommons.com/events/69c148a88d5e2d0933670dbf",
-      "image": "http://cincinnatilibrary.bibliocommons.com/events/uploads/images/full/fb23a631a586725a64eedc5121578de2/event-bookclub-reading.jpg",
-      "start_date": "2026-12-01T05:00:00+00:00",
-      "end_date": "2027-01-01T04:59:59+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "Harrison Branch Library",
-        "street": "New Haven Road",
-        "number": "10398",
-        "city": "Harrison",
-        "state": "Ohio",
-        "zip": "45030",
-        "details": ""
-      },
-      "registration": {
-        "required": false,
-        "full": false,
-        "capacity": "",
-        "registered": ""
-      },
-      "categories": [
-        "Book Clubs and Reading",
-        "Teens",
-        "English"
-      ],
-      "book": null,
-      "state": "Ohio",
-      "state_full": "Ohio",
-      "city": "Harrison"
-    },
-    {
-      "id": "6ad1310f2b40e729fed29630",
-      "title": "Yarn Crafters Seasonal Showcase",
-      "library": "Muskegon Area District Library",
-      "library_slug": "muskegonadl",
-      "description": "Calling all yarn crafters! For the entire month, we'll be hosting a showcase of festive and wintry crafts at the Norton Shores branch. Bring in your projects starting December 1st to show off for the month, or if you want to keep your project, we can take a photo and display a photo instead. Stuck on what to make next? Check out our knit and crochet holiday book list for some seasonal inspiration. Rules: Must be a yarn craft completed within the past six months. Older projects and works in progress will not be accepted. Must be something YOU created, gifted items will not be accepted. All skill levels and all ages accepted. Must be a craft related to winter or a winter holiday. Cold weather gear like hats and sweaters are also acceptable, as are seasonal dolls like penguins and polar bears. Credit the pattern designer if possible (even if it's you!). All pattern sources are accepted, not just books. We can make a label for you with the pattern source if you have one, or you can bring one in.",
-      "link": "https://muskegonadl.bibliocommons.com/events/6ad1310f2b40e729fed29630",
-      "image": "http://muskegonadl.bibliocommons.com/events/uploads/images/full/72d8c43ce967089583e4c68c5e303ce7/2026-Q4-calendarimages-yarnshowcase.jpg",
-      "start_date": "2026-12-01T05:00:00+00:00",
-      "end_date": "2027-01-01T04:59:59+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "Norton Shores Branch",
-        "street": "Seminole Road",
-        "number": "705",
-        "city": "Norton Shores",
-        "state": "Michigan",
-        "zip": "49441",
-        "details": ""
-      },
-      "registration": {
-        "required": false,
-        "full": false,
-        "capacity": "",
-        "registered": ""
-      },
-      "categories": [
-        "Arts & Crafts",
-        "Clubs",
-        "Adults",
-        "Older Adults",
-        "Teens",
-        "Tweens",
-        "English"
-      ],
-      "book": null,
-      "state": "Michigan",
-      "state_full": "Michigan",
-      "city": "Norton Shores"
-    },
     {
       "id": "6b12d2baad4af600f89a0b85",
       "title": "Adopt a Reading Buddy",
@@ -114,163 +38,6 @@
       "state": "Ohio",
       "state_full": "Ohio",
       "city": "Harrison"
-    },
-    {
-      "id": "69388fbb94297d36009f12be",
-      "title": "Read with Eoin the Dog!",
-      "library": "Cincinnati & Hamilton County Public Library",
-      "library_slug": "cincinnatilibrary",
-      "description": "Read a story to our furry friend Eoin, a certified therapy dog.Children of all reading levels welcome, no registration required.",
-      "link": "https://cincinnatilibrary.bibliocommons.com/events/69388fbb94297d36009f12be",
-      "image": "http://cincinnatilibrary.bibliocommons.com/events/uploads/images/full/fb23a631a586725a64eedc5121578de2/event-bookclub-reading.jpg",
-      "start_date": "2026-12-31T15:30:00+00:00",
-      "end_date": "2026-12-31T16:30:00+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "Madeira Branch Library",
-        "street": "Miami Ave.",
-        "number": "7200",
-        "city": "Cincinnati",
-        "state": "Ohio",
-        "zip": "45243",
-        "details": "Children's Area"
-      },
-      "registration": {
-        "required": false,
-        "full": false,
-        "capacity": "",
-        "registered": ""
-      },
-      "categories": [
-        "Book Clubs and Reading",
-        "Children",
-        "English"
-      ],
-      "book": null,
-      "state": "Ohio",
-      "state_full": "Ohio",
-      "city": "Cincinnati"
-    },
-    {
-      "id": "6ae20d2cde685359098c220a",
-      "title": "Adult Book Discussion",
-      "library": "Cincinnati & Hamilton County Public Library",
-      "library_slug": "cincinnatilibrary",
-      "description": "Join us for lively discussions of different genres of books. Copies of each month's book can be picked up at the Staff Desk in regular print, Large print, or Audiobook. Light refreshments are provided. December's Book: Christmas Cake Murder by Joanne Fluke",
-      "link": "https://cincinnatilibrary.bibliocommons.com/events/6ae20d2cde685359098c220a",
-      "image": "http://cincinnatilibrary.bibliocommons.com/events/uploads/images/full/fb23a631a586725a64eedc5121578de2/event-bookclub-reading.jpg",
-      "start_date": "2026-12-31T17:00:00+00:00",
-      "end_date": "2026-12-31T18:00:00+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "Bond Hill Branch Library",
-        "street": "Langdon Farm Rd.",
-        "number": "1740",
-        "city": "Cincinnati",
-        "state": "Ohio",
-        "zip": "45237",
-        "details": "Meeting Room"
-      },
-      "registration": {
-        "required": false,
-        "full": false,
-        "capacity": "",
-        "registered": ""
-      },
-      "categories": [
-        "Book Clubs and Reading",
-        "Adults",
-        "English"
-      ],
-      "book": {
-        "title": "Christmas Cake Murder",
-        "author": "Joanne Fluke"
-      },
-      "state": "Ohio",
-      "state_full": "Ohio",
-      "city": "Cincinnati"
-    },
-    {
-      "id": "69c7f6379057005337d0ef1d",
-      "title": "Teen Geek Club",
-      "library": "Charlotte Mecklenburg Library",
-      "library_slug": "cmlibrary",
-      "description": "Participate in discussion and activities about recent films, television shows, books, graphic novels, science fiction, fantasy, anime, manga, and gaming. Learn about the history and future of growing popular geek culture interests among teens. This program will be provided by University City library staff and is recommended for teens ages 12 to 18.Want to stay in the know about programs and resources for teens? Follow us @cmlibraryteens on Instagram.",
-      "link": "https://cmlibrary.bibliocommons.com/events/69c7f6379057005337d0ef1d",
-      "image": "http://cmlibrary.bibliocommons.com/events/uploads/images/full/c7988ebd67ab91f0dc321f1834588164/TeenGeekClub.png",
-      "start_date": "2026-12-31T21:00:00+00:00",
-      "end_date": "2026-12-31T23:00:00+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "University City Regional",
-        "street": "Waters Edge Village Drive",
-        "number": "5528",
-        "city": "Charlotte",
-        "state": "NC",
-        "zip": "28262",
-        "details": "2nd Floor, Teen Loft"
-      },
-      "registration": {
-        "required": false,
-        "full": false,
-        "capacity": "",
-        "registered": ""
-      },
-      "categories": [
-        "Books/Literature",
-        "Educational Support",
-        "Gaming",
-        "Movies/Film",
-        "STEAM",
-        "High School",
-        "Homeschool",
-        "Middle School",
-        "Teens (12-18)",
-        "English"
-      ],
-      "book": null,
-      "state": "NC",
-      "state_full": "North Carolina",
-      "city": "Charlotte"
-    },
-    {
-      "id": "6a73d70ea5e5f025a9ce79ab",
-      "title": "Book Club: The Worst Hard Time",
-      "library": "Hennepin County Library",
-      "library_slug": "hclib",
-      "description": "Join us for a discussion of \"The Worst Hard Time\" by Timothy Egan. Copies will be available for checkout at the service desk beginning November 19. All are welcome to attend.",
-      "link": "https://hclib.bibliocommons.com/events/6a73d70ea5e5f025a9ce79ab",
-      "image": "http://hclib.bibliocommons.com/events/uploads/images/full/8fde4258fcaae5fe98b5a84ff4f8d7c2/BookClubs_EventBanner_942x2354.jpg",
-      "start_date": "2026-12-31T21:00:00+00:00",
-      "end_date": "2026-12-31T23:00:00+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "North Regional",
-        "street": "Lowry Ave. N.",
-        "number": "1315",
-        "city": "Minneapolis",
-        "state": "MN",
-        "zip": "55411",
-        "details": ""
-      },
-      "registration": {
-        "required": false,
-        "full": false,
-        "capacity": "",
-        "registered": ""
-      },
-      "categories": [
-        "Book Clubs",
-        "Adults",
-        "Seniors",
-        "English"
-      ],
-      "book": {
-        "title": "The Worst Hard Time"
-      },
-      "state": "MN",
-      "state_full": "Minnesota",
-      "city": "Minneapolis"
     },
     {
       "id": "6b22cdc27e9cc049cc1bf9b2",
@@ -348,6 +115,45 @@
       "state": "IL",
       "state_full": "Illinois",
       "city": "Glenview"
+    },
+    {
+      "id": "6b36ad485730ef40f29b0cff",
+      "title": "Friends of Village Square Library Book Club",
+      "library": "San JosÃ© Public Library",
+      "library_slug": "sjpl",
+      "description": "Read our fiction or non-fiction book selection for the month and meet some new friends! Our monthly book club typically meets on the first Saturday of every month at the Village Square Branch Library. Each month read a new book, and then meet with us to have thoughtful discussions. Our selection for upcoming months are as follows:January 2, 2027 The Henna Artist by Alka Joshi 2020 342 pp, https://sjpl.bibliocommons.com/v2/record/S156C6007712 February 6, 2027 The Art Thief by Michael Finkel 2023 221 pp. https://sjpl.bibliocommons.com/v2/record/S156C6612814 March 6, 2027 The Thinking Machine by Stephen Witt 2025 248 pp. https://sjpl.bibliocommons.com/v2/record/S156C6751311ADA Accommodation Requests",
+      "link": "https://sjpl.bibliocommons.com/events/6b36ad485730ef40f29b0cff",
+      "image": "http://sjpl.bibliocommons.com/events/uploads/images/full/eef8bbcc7ae1f8a97f858c71fe3c2851/sjplbet_bookauthor.png",
+      "start_date": "2027-01-02T18:30:00+00:00",
+      "end_date": "2027-01-02T19:30:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Village Square",
+        "street": "Evergreen Village Square",
+        "number": "4001",
+        "city": "San Jose",
+        "state": "CA",
+        "zip": "95135",
+        "details": "Community Room"
+      },
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "",
+        "registered": ""
+      },
+      "categories": [
+        "Book Clubs & Author Visits",
+        "Adults, ages 18+",
+        "Seniors, ages 65+",
+        "English"
+      ],
+      "book": {
+        "title": "https://sjpl.bibliocommons.com/v2/record/S156C6612814"
+      },
+      "state": "CA",
+      "state_full": "California",
+      "city": "San Jose"
     },
     {
       "id": "6b202bb4bc2a2300335727a2",
@@ -1437,6 +1243,37 @@
       "city": ""
     },
     {
+      "id": "6b36dd554fc05a4fbf4af1cd",
+      "title": "Readability Book Group for Adults with Disabilities",
+      "library": "Evanston Public Library",
+      "library_slug": "evanstonlibrary",
+      "description": "The Readability Book Group is a group for adults with disabilities that is run in partnership with Center for Independent Futures. We meet weekly on Mondays via Zoom. We read a new book (or books!) every 3 months. Our sessions run from January-March, April-June, July-September and October-December. Each meeting, we will recap what we have read so far, then the facilitator will read the next part of the book aloud. Afterwards, we will discuss what we just read. Our book for January-March will be: FINLAY DONOVAN IS KILLING IT by Elle Cosimano. Finlay Donovan Is Killing It Registration can be done here on the library website or via Center for Independent Futures.",
+      "link": "https://evanstonlibrary.bibliocommons.com/events/6b36dd554fc05a4fbf4af1cd",
+      "image": "",
+      "start_date": "2027-01-04T23:00:00+00:00",
+      "end_date": "2027-01-05T00:30:00+00:00",
+      "is_virtual": true,
+      "location": {},
+      "registration": {
+        "required": true,
+        "full": false,
+        "capacity": "30",
+        "registered": "0"
+      },
+      "categories": [
+        "Clubs & Gatherings",
+        "Adults",
+        "English"
+      ],
+      "book": {
+        "title": "Group is a group for adults with disabilities that is run in partnership with Center for Independent Futures. We meet weekly on Mondays via Zoom. We read a new book (or books!) every 3 months. Our sessions run from January-March, April-June, July-September and October-December. Each meeting, we will recap what we have read so far, then the facilitator will read the next part of the book aloud. Afterwards, we will discuss what we just read. Our book for January-March will be: FINLAY DONOVAN IS KILLING IT",
+        "author": "Elle Cosimano."
+      },
+      "state": "",
+      "state_full": "",
+      "city": ""
+    },
+    {
       "id": "6ad7be22a66d123e2bd55398",
       "title": "Kids Club",
       "library": "Jefferson County Public Library",
@@ -2013,7 +1850,7 @@
         "required": true,
         "full": false,
         "capacity": "30",
-        "registered": "23"
+        "registered": "24"
       },
       "categories": [
         "Book Club",
@@ -2455,7 +2292,7 @@
         "required": true,
         "full": false,
         "capacity": "100",
-        "registered": "14"
+        "registered": "15"
       },
       "categories": [
         "Author Visits & Book Clubs",
@@ -3521,7 +3358,7 @@
         "required": true,
         "full": false,
         "capacity": "60",
-        "registered": "13"
+        "registered": "14"
       },
       "categories": [
         "Arts & Culture",
@@ -4104,7 +3941,7 @@
         "required": true,
         "full": false,
         "capacity": "15",
-        "registered": "13"
+        "registered": "14"
       },
       "categories": [
         "Arts & Entertainment",
@@ -4185,7 +4022,7 @@
         "required": true,
         "full": false,
         "capacity": "20",
-        "registered": "5"
+        "registered": "7"
       },
       "categories": [
         "Book Discussions",
@@ -4882,6 +4719,43 @@
       "state": "WA",
       "state_full": "Washington",
       "city": "Kingston"
+    },
+    {
+      "id": "6b36d61c5730ef40f29b184a",
+      "title": "Reader's Book Club: Lonesome Dove",
+      "library": "San Diego County Library",
+      "library_slug": "sdcl",
+      "description": "Read a book and enjoy a lively discussion each month. This month's book is Lonesome Dove by Larry McMurtry.",
+      "link": "https://sdcl.bibliocommons.com/events/6b36d61c5730ef40f29b184a",
+      "image": "http://sdcl.bibliocommons.com/events/uploads/images/full/ec4d82669fedea05dd373f0f1bd14b28/BookDiscussion.png",
+      "start_date": "2027-01-06T18:00:00+00:00",
+      "end_date": "2027-01-06T19:00:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Valley Center",
+        "street": "Cole Grade Road",
+        "number": "29200",
+        "city": "Valley Center",
+        "state": "CA",
+        "zip": "92082",
+        "details": ""
+      },
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "",
+        "registered": ""
+      },
+      "categories": [
+        "Book Club",
+        "Adults",
+        "Older Adults 55+",
+        "English"
+      ],
+      "book": null,
+      "state": "CA",
+      "state_full": "California",
+      "city": "Valley Center"
     },
     {
       "id": "627322567d4ae18b7977b447",
@@ -5643,7 +5517,7 @@
         "required": true,
         "full": false,
         "capacity": "15",
-        "registered": "2"
+        "registered": "3"
       },
       "categories": [
         "Book Discussion",
@@ -6006,7 +5880,7 @@
         "required": true,
         "full": false,
         "capacity": "40",
-        "registered": "24"
+        "registered": "26"
       },
       "categories": [
         "Art, Music and Performances",
@@ -6036,7 +5910,7 @@
         "required": true,
         "full": false,
         "capacity": "25",
-        "registered": "14"
+        "registered": "15"
       },
       "categories": [
         "Book Clubs",
@@ -7315,7 +7189,7 @@
         "required": true,
         "full": false,
         "capacity": "15",
-        "registered": "0"
+        "registered": "5"
       },
       "categories": [
         "Books & Reading",
@@ -7379,7 +7253,7 @@
         "required": true,
         "full": false,
         "capacity": "16",
-        "registered": "4"
+        "registered": "5"
       },
       "categories": [
         "Book Discussion",
@@ -8583,6 +8457,42 @@
       "city": "Cincinnati"
     },
     {
+      "id": "67f03d677374ee901dd94eed",
+      "title": "Friday Morning Book Club",
+      "library": "Cincinnati & Hamilton County Public Library",
+      "library_slug": "cincinnatilibrary",
+      "description": "Join us for lively discussions of new and classic books. Call 369-4447 for this month’s title. New members are always welcome!",
+      "link": "https://cincinnatilibrary.bibliocommons.com/events/67f03d677374ee901dd94eed",
+      "image": "http://cincinnatilibrary.bibliocommons.com/events/uploads/images/full/fb23a631a586725a64eedc5121578de2/event-bookclub-reading.jpg",
+      "start_date": "2027-01-08T15:30:00+00:00",
+      "end_date": "2027-01-08T16:30:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Clifton Branch Library",
+        "street": "Brookline Ave.",
+        "number": "3400",
+        "city": "Cincinnati",
+        "state": "Ohio",
+        "zip": "45220",
+        "details": "Clifton Branch Meeting Room, 2nd floor."
+      },
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "",
+        "registered": ""
+      },
+      "categories": [
+        "Book Clubs and Reading",
+        "Adults",
+        "English"
+      ],
+      "book": null,
+      "state": "Ohio",
+      "state_full": "Ohio",
+      "city": "Cincinnati"
+    },
+    {
       "id": "6b29852c89c5d52f8361fe10",
       "title": "The No Book Club",
       "library": "Chicago Public Library",
@@ -8694,6 +8604,80 @@
       "state": "CO",
       "state_full": "Colorado",
       "city": "Byers"
+    },
+    {
+      "id": "6b36b71dca937b98224c7ccc",
+      "title": "Deer Creek Toddler Time at Ken Caryl Ranch Comm. Center",
+      "library": "Jefferson County Public Library",
+      "library_slug": "jeffcolibrary",
+      "description": "Your little one is constantly on the move. Help their mind stay active, too. Get them ready to read by singing, rhyming, dancing and telling stories together.Held at Ken Caryl Ranch Community Center, 1 Club Drive, Littleton, CO. 80127 Keep the fun going with 1000 Books Before Kindergarten! Get your child ready to read by sharing books together. Read anything, even the same story over and over!",
+      "link": "https://jeffcolibrary.bibliocommons.com/events/6b36b71dca937b98224c7ccc",
+      "image": "http://jeffcolibrary.bibliocommons.com/events/uploads/images/full/d41185edd016e00736ed6452a19b3bd8/ToddlerTime_FE_760x460.jpg",
+      "start_date": "2027-01-08T17:15:00+00:00",
+      "end_date": "2027-01-08T17:45:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Ken Caryl Ranch Community Center",
+        "street": "Club Drive",
+        "number": "1",
+        "city": "Littleton",
+        "state": "CO",
+        "zip": "80127",
+        "details": "Sunshine Room"
+      },
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "100",
+        "registered": ""
+      },
+      "categories": [
+        "Off-Site",
+        "Story Times",
+        "Toddlers",
+        "English"
+      ],
+      "book": null,
+      "state": "CO",
+      "state_full": "Colorado",
+      "city": "Littleton"
+    },
+    {
+      "id": "6b36b562f0f466a81125bcd0",
+      "title": "Deer Creek Preschool Time at Ken Caryl Ranch Comm. Center",
+      "library": "Jefferson County Public Library",
+      "library_slug": "jeffcolibrary",
+      "description": "Create a lifelong love of reading with interactive Story Time. Sing, rhyme and dance together for added fun!Held at Ken Caryl Ranch Community Center, 1 Club Drive, Littleton, CO. 80127 Keep the fun going with 1000 Books Before Kindergarten! Get your child ready to read by sharing books together. Read anything, even the same story over and over!",
+      "link": "https://jeffcolibrary.bibliocommons.com/events/6b36b562f0f466a81125bcd0",
+      "image": "http://jeffcolibrary.bibliocommons.com/events/uploads/images/full/5f02ec8ebba1fda931a1c76147fff276/06092_K&F_Preschooler%20Time_FE_760x460.png",
+      "start_date": "2027-01-08T17:45:00+00:00",
+      "end_date": "2027-01-08T18:15:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Ken Caryl Ranch Community Center",
+        "street": "Club Drive",
+        "number": "1",
+        "city": "Littleton",
+        "state": "CO",
+        "zip": "80127",
+        "details": "Sunshine Room"
+      },
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "39",
+        "registered": ""
+      },
+      "categories": [
+        "Off-Site",
+        "Story Times",
+        "Preschoolers",
+        "English"
+      ],
+      "book": null,
+      "state": "CO",
+      "state_full": "Colorado",
+      "city": "Littleton"
     },
     {
       "id": "6b354eb8118a429cd4b8d6b9",
@@ -9189,6 +9173,43 @@
       "city": "San Ramon"
     },
     {
+      "id": "6b1b1313d1d542002ccced06",
+      "title": "Out Loud Book Club",
+      "library": "Cincinnati & Hamilton County Public Library",
+      "library_slug": "cincinnatilibrary",
+      "description": "Children of all ages can build literacy skills simply by listening to a novel out loud. Join the group to listen in, or join us taking turns reading out loud!",
+      "link": "https://cincinnatilibrary.bibliocommons.com/events/6b1b1313d1d542002ccced06",
+      "image": "http://cincinnatilibrary.bibliocommons.com/events/uploads/images/full/fb23a631a586725a64eedc5121578de2/event-bookclub-reading.jpg",
+      "start_date": "2027-01-08T21:30:00+00:00",
+      "end_date": "2027-01-08T22:00:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Avondale Branch Library",
+        "street": "Reading Road",
+        "number": "3566",
+        "city": "Cincinnati",
+        "state": "Ohio",
+        "zip": "45229",
+        "details": ""
+      },
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "",
+        "registered": ""
+      },
+      "categories": [
+        "Book Clubs and Reading",
+        "Children",
+        "Teens",
+        "English"
+      ],
+      "book": null,
+      "state": "Ohio",
+      "state_full": "Ohio",
+      "city": "Cincinnati"
+    },
+    {
       "id": "6b07587ac0fd33003af47bf1",
       "title": "Early Teen (E.T.) Book Club",
       "library": "Fulton County Library System",
@@ -9560,6 +9581,42 @@
       "state": "Michigan",
       "state_full": "Michigan",
       "city": "Holland"
+    },
+    {
+      "id": "6b119f88821b6e002c0df009",
+      "title": "Norwood Book Club",
+      "library": "Cincinnati & Hamilton County Public Library",
+      "library_slug": "cincinnatilibrary",
+      "description": "Join us for lively discussions of new and classic books. Call 513-369-6037 opt.2 for this month’s title. New members are always welcome! Please Note: Access to the Norwood Branch meeting room requires the navigation of a flight of stairs.",
+      "link": "https://cincinnatilibrary.bibliocommons.com/events/6b119f88821b6e002c0df009",
+      "image": "http://cincinnatilibrary.bibliocommons.com/events/uploads/images/full/fb23a631a586725a64eedc5121578de2/event-bookclub-reading.jpg",
+      "start_date": "2027-01-09T15:30:00+00:00",
+      "end_date": "2027-01-09T16:30:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Norwood Branch Library",
+        "street": "Montgomery Rd.",
+        "number": "4325",
+        "city": "Cincinnati",
+        "state": "Ohio",
+        "zip": "45212",
+        "details": ""
+      },
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "",
+        "registered": ""
+      },
+      "categories": [
+        "Book Clubs and Reading",
+        "Adults",
+        "English"
+      ],
+      "book": null,
+      "state": "Ohio",
+      "state_full": "Ohio",
+      "city": "Cincinnati"
     },
     {
       "id": "6aea0ef29b955d531f7cbae3",
@@ -10563,6 +10620,42 @@
       "city": "San Jose"
     },
     {
+      "id": "6abc38aea85a2c00337bf891",
+      "title": "Comic Book Roundtable: Latino Superheroes",
+      "library": "Chicago Public Library",
+      "library_slug": "chipublib",
+      "description": "Comic Book Roundtable is a monthly meetup for adult comic book fans, featuring a new topic each month!This month, we’re celebrating Latino superheroes! Whether you’re a fan of Miles Morales (Spider-Man), Miguel O’Hara (Spider-Man 2099), Jaime Reyes (Blue Beetle), Robbie Reyes (Ghost Rider), America Chavez (Miss America), or another Latino hero, join us to share your favorite characters, stories, and comics with fellow fans. Please see the list below for suggested titles. This event is for adults ages 18 and up. Example Titles: Blue Beetle Volume 1, Jaime Reyes, by Keith GiffenMiles Morales Vol. 1, Straight Out of Brooklyn by Saladin Ahmed and Javier GarrónAraña and Spider-Man 2099 : Dark Tomorrow by Alex Segura Accessibility Need sign language interpretation or other accessibility assistance for this event? Please call (312) 747-8184 or email access@chipublib.org to request accommodations. Requests must be made at least 14 business days before the event.",
+      "link": "https://chipublib.bibliocommons.com/events/6abc38aea85a2c00337bf891",
+      "image": "http://chipublib.bibliocommons.com/events/uploads/images/full/2833e5ec86743aff82c21e245928dc24/BookClubs.png",
+      "start_date": "2027-01-09T20:30:00+00:00",
+      "end_date": "2027-01-09T22:30:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Sulzer Regional",
+        "street": "N. Lincoln Avenue",
+        "number": "4455",
+        "city": "Chicago",
+        "state": "IL",
+        "zip": "60625",
+        "details": "Small meeting room"
+      },
+      "registration": {
+        "required": true,
+        "full": false,
+        "capacity": "12",
+        "registered": "6"
+      },
+      "categories": [
+        "Book Clubs",
+        "Adults: 18 and up",
+        "English"
+      ],
+      "book": null,
+      "state": "IL",
+      "state_full": "Illinois",
+      "city": "Chicago"
+    },
+    {
       "id": "6b143aae8565fe1721cd39b0",
       "title": "Book Clubs of EPL: Nine Perfect Strangers",
       "library": "Edmonton Public Library",
@@ -10755,7 +10848,7 @@
       "title": "Free Book Swap",
       "library": "Pima County Public Library",
       "library_slug": "pima",
-      "description": "The Joel D. Valdez Main Library is joining the Coalition Space with a Free Book Swap. Get rid of those books you've already read, or got as a present and don't need, and pick up some new ones. Make sure you have a great book to read in preparation for the Reading Rave happening at La Rosa on January 14th. We'll also set up a table just for kids books so bring the kids to share books they no longer need as well. Check out the Coalition Space at 311 E. 7th St (just off 4th Ave) on Sunday, January 10 from 10-12. If you have a tables-worth of books to give away, please get in touch with hfacartsandevents@gmail.com otherwise just drop your books off at the community table. See you there!",
+      "description": "The Joel D. Valdez Main Library is joining the Coalition Space with a Free Book Swap. Get rid of those books you've already read, or got as a present and don't need, and pick up some new ones. Make sure you have a great book to read in preparation for the Reading Rave happening at La Rosa on January 14th. We'll also set up a table just for kids books so bring the kids to share books they no longer need as well. Check out the Coalition Space at 311 E. 7th St (just off 4th Ave) on Sunday, January 10 from 10-12. If you have a tables-worth of books to give away, please get in touch with help@popcycleshop.com, otherwise just drop your books off at the community table. See you there!",
       "link": "https://pima.bibliocommons.com/events/6b247bd6bc2a2300335802c7",
       "image": "http://pima.bibliocommons.com/events/uploads/images/full/050b3f795cf72b5df7146fdc79222fea/ArtsCraftsHobbies.png",
       "start_date": "2027-01-10T17:00:00+00:00",
@@ -12064,6 +12157,37 @@
       "city": "Matthews"
     },
     {
+      "id": "6b36dd554fc05a4fbf4af1ce",
+      "title": "Readability Book Group for Adults with Disabilities",
+      "library": "Evanston Public Library",
+      "library_slug": "evanstonlibrary",
+      "description": "The Readability Book Group is a group for adults with disabilities that is run in partnership with Center for Independent Futures. We meet weekly on Mondays via Zoom. We read a new book (or books!) every 3 months. Our sessions run from January-March, April-June, July-September and October-December. Each meeting, we will recap what we have read so far, then the facilitator will read the next part of the book aloud. Afterwards, we will discuss what we just read. Our book for January-March will be: FINLAY DONOVAN IS KILLING IT by Elle Cosimano. Finlay Donovan Is Killing It Registration can be done here on the library website or via Center for Independent Futures.",
+      "link": "https://evanstonlibrary.bibliocommons.com/events/6b36dd554fc05a4fbf4af1ce",
+      "image": "",
+      "start_date": "2027-01-11T23:00:00+00:00",
+      "end_date": "2027-01-12T00:30:00+00:00",
+      "is_virtual": true,
+      "location": {},
+      "registration": {
+        "required": true,
+        "full": false,
+        "capacity": "30",
+        "registered": "0"
+      },
+      "categories": [
+        "Clubs & Gatherings",
+        "Adults",
+        "English"
+      ],
+      "book": {
+        "title": "Group is a group for adults with disabilities that is run in partnership with Center for Independent Futures. We meet weekly on Mondays via Zoom. We read a new book (or books!) every 3 months. Our sessions run from January-March, April-June, July-September and October-December. Each meeting, we will recap what we have read so far, then the facilitator will read the next part of the book aloud. Afterwards, we will discuss what we just read. Our book for January-March will be: FINLAY DONOVAN IS KILLING IT",
+        "author": "Elle Cosimano."
+      },
+      "state": "",
+      "state_full": "",
+      "city": ""
+    },
+    {
       "id": "6b0b0aacc96ad2003d6c4903",
       "title": "Ponce Library's International Explorers Book Club: The Vegetarian by Kang Han",
       "library": "Fulton County Library System",
@@ -12348,9 +12472,9 @@
       },
       "registration": {
         "required": true,
-        "full": false,
+        "full": true,
         "capacity": "14",
-        "registered": "11"
+        "registered": "14"
       },
       "categories": [
         "Book Clubs",
@@ -13184,7 +13308,7 @@
         "required": true,
         "full": false,
         "capacity": "20",
-        "registered": "1"
+        "registered": "3"
       },
       "categories": [
         "Adult Events",
@@ -13478,7 +13602,7 @@
         "required": true,
         "full": false,
         "capacity": "100",
-        "registered": "10"
+        "registered": "12"
       },
       "categories": [
         "Author Visits & Book Clubs",
@@ -14344,7 +14468,7 @@
         "required": true,
         "full": false,
         "capacity": "15",
-        "registered": "2"
+        "registered": "4"
       },
       "categories": [
         "Book Discussion",
@@ -15420,6 +15544,49 @@
       "city": "Seattle"
     },
     {
+      "id": "6b219a20d1d542002cce0c09",
+      "title": "Reading Buddies",
+      "library": "King County Library System",
+      "library_slug": "kcls",
+      "description": "Volunteers help students practice reading out loud. Two students are paired by reading level with each volunteer. Book selection focuses on readers in grades K-8 and English language learners in grades K-12. Reading Buddies share eBooks on an iPad. Books selection changes every two weeks. Students may bring a book to share. Look for volunteers wearing the green Reading Buddies t-shirt/ Lanyard. Add your name to the sign-up sheet for a 30-minute spot at your reading level. Study Zone Study Zone programs provide volunteer-led academic support for grades K-12. Programs include Tutors, Math Club, Reading Buddies and Kids & Teens Talk Time. Available online and in libraries. Online Study Zone programs are supervised by library staff. Visit Study Zone for the Terms of Use Agreement and steps KCLS is taking to maintain a safe and positive online space. Reasonable accommodation for people with disabilities is available by request. Email access@kcls.org at least seven days before the event. Automated closed captioning is always available for online events.",
+      "link": "https://kcls.bibliocommons.com/events/6b219a20d1d542002cce0c09",
+      "image": "http://kcls.bibliocommons.com/events/uploads/images/full/4eba57da3476f4326280e607bab30bc9/ReadingBuddiesLogo1780x445.png",
+      "start_date": "2027-01-13T01:00:00+00:00",
+      "end_date": "2027-01-13T02:00:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Newcastle",
+        "street": "Newcastle Way",
+        "number": "12901",
+        "city": "Newcastle",
+        "state": "WA",
+        "zip": "98056",
+        "details": ""
+      },
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "",
+        "registered": ""
+      },
+      "categories": [
+        "Reading Buddies",
+        "Back to School",
+        "Language Learning & Literacy",
+        "Tutoring & Homework Help",
+        "Kids (Ages 6 to 8)",
+        "Tweens (Ages 9 to 11)",
+        "English"
+      ],
+      "book": {
+        "title": "out loud. Two students are paired",
+        "author": "reading level with each volunteer. Book selection focuses on readers in grades K-8 and English language learners in grades K-12."
+      },
+      "state": "WA",
+      "state_full": "Washington",
+      "city": "Newcastle"
+    },
+    {
       "id": "6b1b0ace12cb5700450dc7a6",
       "title": "Martha Cooper Book Club",
       "library": "Pima County Public Library",
@@ -16283,7 +16450,7 @@
         "required": true,
         "full": false,
         "capacity": "16",
-        "registered": "8"
+        "registered": "9"
       },
       "categories": [
         "Current Events, Lectures, Discussions",
@@ -16463,7 +16630,7 @@
         "required": true,
         "full": false,
         "capacity": "50",
-        "registered": "22"
+        "registered": "30"
       },
       "categories": [
         "Lifelong Learning",
@@ -16494,7 +16661,7 @@
         "required": true,
         "full": false,
         "capacity": "60",
-        "registered": "33"
+        "registered": "43"
       },
       "categories": [
         "Lifelong Learning",
@@ -17334,7 +17501,7 @@
         "required": true,
         "full": false,
         "capacity": "20",
-        "registered": "4"
+        "registered": "3"
       },
       "categories": [
         "Adult Events",
@@ -18930,7 +19097,7 @@
         "required": true,
         "full": false,
         "capacity": "100",
-        "registered": "45"
+        "registered": "48"
       },
       "categories": [
         "Author Visits & Book Clubs",
@@ -19008,6 +19175,7 @@
         "registered": ""
       },
       "categories": [
+        "Out & About",
         "Book Clubs",
         "Literacy",
         "Reading",
@@ -19054,6 +19222,45 @@
       "state": "CA",
       "state_full": "California",
       "city": "San Pablo"
+    },
+    {
+      "id": "6ae40355de300e00451de892",
+      "title": "Graphic Novel Book Club",
+      "library": "Hennepin County Library",
+      "library_slug": "hclib",
+      "description": "Join our discussion of interesting graphic novels and comic books. Bring along your recommendations for future meetings. Lending copies may be picked up at the information desk prior to meeting. December 10: The Essential Dykes to Watch Out for by Alison Bechdel January 14: The Complete Persepolis by Marjane Satrapi February 11: Kent State: Four Dead in Ohio by Derf Backderf",
+      "link": "https://hclib.bibliocommons.com/events/6ae40355de300e00451de892",
+      "image": "http://hclib.bibliocommons.com/events/uploads/images/full/8fde4258fcaae5fe98b5a84ff4f8d7c2/BookClubs_EventBanner_942x2354.jpg",
+      "start_date": "2027-01-15T00:30:00+00:00",
+      "end_date": "2027-01-15T01:30:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Nokomis",
+        "street": "34th Ave. S.",
+        "number": "5100",
+        "city": "Minneapolis,",
+        "state": "MN",
+        "zip": "55417",
+        "details": ""
+      },
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "",
+        "registered": ""
+      },
+      "categories": [
+        "Book Clubs",
+        "Adults",
+        "Seniors",
+        "English"
+      ],
+      "book": {
+        "title": "The Essential Dykes to Watch Out for"
+      },
+      "state": "MN",
+      "state_full": "Minnesota",
+      "city": "Minneapolis,"
     },
     {
       "id": "6b00d000c58b38184c083fd6",
@@ -19452,6 +19659,80 @@
       "city": "Byers"
     },
     {
+      "id": "6b36b71dca937b98224c7ccd",
+      "title": "Deer Creek Toddler Time at Ken Caryl Ranch Comm. Center",
+      "library": "Jefferson County Public Library",
+      "library_slug": "jeffcolibrary",
+      "description": "Your little one is constantly on the move. Help their mind stay active, too. Get them ready to read by singing, rhyming, dancing and telling stories together.Held at Ken Caryl Ranch Community Center, 1 Club Drive, Littleton, CO. 80127 Keep the fun going with 1000 Books Before Kindergarten! Get your child ready to read by sharing books together. Read anything, even the same story over and over!",
+      "link": "https://jeffcolibrary.bibliocommons.com/events/6b36b71dca937b98224c7ccd",
+      "image": "http://jeffcolibrary.bibliocommons.com/events/uploads/images/full/d41185edd016e00736ed6452a19b3bd8/ToddlerTime_FE_760x460.jpg",
+      "start_date": "2027-01-15T17:15:00+00:00",
+      "end_date": "2027-01-15T17:45:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Ken Caryl Ranch Community Center",
+        "street": "Club Drive",
+        "number": "1",
+        "city": "Littleton",
+        "state": "CO",
+        "zip": "80127",
+        "details": "Sunshine Room"
+      },
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "100",
+        "registered": ""
+      },
+      "categories": [
+        "Off-Site",
+        "Story Times",
+        "Toddlers",
+        "English"
+      ],
+      "book": null,
+      "state": "CO",
+      "state_full": "Colorado",
+      "city": "Littleton"
+    },
+    {
+      "id": "6b36b562f0f466a81125bcd1",
+      "title": "Deer Creek Preschool Time at Ken Caryl Ranch Comm. Center",
+      "library": "Jefferson County Public Library",
+      "library_slug": "jeffcolibrary",
+      "description": "Create a lifelong love of reading with interactive Story Time. Sing, rhyme and dance together for added fun!Held at Ken Caryl Ranch Community Center, 1 Club Drive, Littleton, CO. 80127 Keep the fun going with 1000 Books Before Kindergarten! Get your child ready to read by sharing books together. Read anything, even the same story over and over!",
+      "link": "https://jeffcolibrary.bibliocommons.com/events/6b36b562f0f466a81125bcd1",
+      "image": "http://jeffcolibrary.bibliocommons.com/events/uploads/images/full/5f02ec8ebba1fda931a1c76147fff276/06092_K&F_Preschooler%20Time_FE_760x460.png",
+      "start_date": "2027-01-15T17:45:00+00:00",
+      "end_date": "2027-01-15T18:15:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Ken Caryl Ranch Community Center",
+        "street": "Club Drive",
+        "number": "1",
+        "city": "Littleton",
+        "state": "CO",
+        "zip": "80127",
+        "details": "Sunshine Room"
+      },
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "39",
+        "registered": ""
+      },
+      "categories": [
+        "Off-Site",
+        "Story Times",
+        "Preschoolers",
+        "English"
+      ],
+      "book": null,
+      "state": "CO",
+      "state_full": "Colorado",
+      "city": "Littleton"
+    },
+    {
       "id": "6b354eb8118a429cd4b8d6ba",
       "title": "Book Chat: A Non-Traditional Book Club",
       "library": "Fulton County Library System",
@@ -19634,7 +19915,7 @@
       "title": "Writers LIVE! Presents: Emma Rosenblum",
       "library": "Palm Beach County Library System",
       "library_slug": "pbclibrary",
-      "description": "An in-conversation event with internationally bestselling author Emma Rosenblum as she discusses her newest novel, Members Only, a fast-paced, satirical thriller set at an exclusive country club, where a sudden death on the day of an important wedding unravels the carefully held secrets of its status-obsessed members. Books available for purchase. A book signing will follow. Moderated by Oline Cogdill.",
+      "description": "An in-conversation event with internationally bestselling author Emma Rosenblum as she discusses her newest novel, Members Only, a fast-paced, satirical thriller set at an exclusive country club, where a sudden death on the day of an important wedding unravels the carefully held secrets of its status-obsessed members. Books available for purchase. A book signing will follow.",
       "link": "https://pbclibrary.bibliocommons.com/events/6afdef17ec8cc5003a24dd74",
       "image": "http://pbclibrary.bibliocommons.com/events/uploads/images/full/f44dcbb6873b79987f845d5a025654e0/rediscoveringReading.jpg",
       "start_date": "2027-01-15T19:30:00+00:00",
@@ -19662,10 +19943,7 @@
         "Adults",
         "English"
       ],
-      "book": {
-        "title": "s available for purchase. A book signing will follow. Moderated",
-        "author": "Oline Cogdill."
-      },
+      "book": null,
       "state": "FL",
       "state_full": "Florida",
       "city": "West Palm Beach"
@@ -20179,7 +20457,7 @@
         "required": true,
         "full": false,
         "capacity": "15",
-        "registered": "10"
+        "registered": "11"
       },
       "categories": [
         "Author Talks",
@@ -21153,6 +21431,37 @@
       "city": ""
     },
     {
+      "id": "6b36dd554fc05a4fbf4af1cf",
+      "title": "Readability Book Group for Adults with Disabilities",
+      "library": "Evanston Public Library",
+      "library_slug": "evanstonlibrary",
+      "description": "The Readability Book Group is a group for adults with disabilities that is run in partnership with Center for Independent Futures. We meet weekly on Mondays via Zoom. We read a new book (or books!) every 3 months. Our sessions run from January-March, April-June, July-September and October-December. Each meeting, we will recap what we have read so far, then the facilitator will read the next part of the book aloud. Afterwards, we will discuss what we just read. Our book for January-March will be: FINLAY DONOVAN IS KILLING IT by Elle Cosimano. Finlay Donovan Is Killing It Registration can be done here on the library website or via Center for Independent Futures.",
+      "link": "https://evanstonlibrary.bibliocommons.com/events/6b36dd554fc05a4fbf4af1cf",
+      "image": "",
+      "start_date": "2027-01-18T23:00:00+00:00",
+      "end_date": "2027-01-19T00:30:00+00:00",
+      "is_virtual": true,
+      "location": {},
+      "registration": {
+        "required": true,
+        "full": false,
+        "capacity": "30",
+        "registered": "0"
+      },
+      "categories": [
+        "Clubs & Gatherings",
+        "Adults",
+        "English"
+      ],
+      "book": {
+        "title": "Group is a group for adults with disabilities that is run in partnership with Center for Independent Futures. We meet weekly on Mondays via Zoom. We read a new book (or books!) every 3 months. Our sessions run from January-March, April-June, July-September and October-December. Each meeting, we will recap what we have read so far, then the facilitator will read the next part of the book aloud. Afterwards, we will discuss what we just read. Our book for January-March will be: FINLAY DONOVAN IS KILLING IT",
+        "author": "Elle Cosimano."
+      },
+      "state": "",
+      "state_full": "",
+      "city": ""
+    },
+    {
       "id": "6b18157681a48c1d779a1e64",
       "title": "Popular Pages Book Club | Yankee Clipper Branch",
       "library": "Grand Rapids Public Library",
@@ -21611,7 +21920,7 @@
         "required": true,
         "full": false,
         "capacity": "100",
-        "registered": "10"
+        "registered": "11"
       },
       "categories": [
         "Author Visits & Book Clubs",
@@ -22181,6 +22490,45 @@
       "city": "Beavercreek"
     },
     {
+      "id": "6b36d8dbf78e139f78f98625",
+      "title": "Bonding Over Books Teen Book Club",
+      "library": "Pima County Public Library",
+      "library_slug": "pima",
+      "description": "A club for teens to talk books and make friends with other readers! Plus FREE snacks! This month we will be discussing Bye Forever, I Guess by Jodi Meadows. Copies are available at the information desk at the Dusenberry-River Library. If you aren't able to finish the book in time, you can still come to the meeting, just be aware there will likely be spoilers during the discussion.",
+      "link": "https://pima.bibliocommons.com/events/6b36d8dbf78e139f78f98625",
+      "image": "http://pima.bibliocommons.com/events/uploads/images/full/3e480160a51d6f2ac5f60d5132022108/Teen365Webheader1780X445.png",
+      "start_date": "2027-01-19T23:15:00+00:00",
+      "end_date": "2027-01-20T00:45:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Dusenberry-River Library",
+        "street": "E. River Rd., Ste. 105",
+        "number": "5605",
+        "city": "Tucson",
+        "state": "AZ",
+        "zip": "85750",
+        "details": ""
+      },
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "",
+        "registered": ""
+      },
+      "categories": [
+        "Teen 365",
+        "Book Club",
+        "Teens (14-18 years)",
+        "English"
+      ],
+      "book": {
+        "title": "Bye Forever, I Guess"
+      },
+      "state": "AZ",
+      "state_full": "Arizona",
+      "city": "Tucson"
+    },
+    {
       "id": "6ada70cf901b02002cc46a24",
       "title": "Milton Library: History Book Discussion:  A Walk in the Park",
       "library": "Fulton County Library System",
@@ -22534,7 +22882,7 @@
         "required": true,
         "full": false,
         "capacity": "25",
-        "registered": "5"
+        "registered": "6"
       },
       "categories": [
         "Author Visits & Book Clubs",
@@ -22991,42 +23339,6 @@
       "state": "California",
       "state_full": "California",
       "city": "Oakland"
-    },
-    {
-      "id": "6ab44b8b129d8e0031f49fbb",
-      "title": "Rush Hour Book Club",
-      "library": "San Diego County Library",
-      "library_slug": "sdcl",
-      "description": "Books are available for pickup at Bonita-Sunnyside Library or for request at sdcl.org. You may also obtain a copy through the Libby app. Please ask at service desk if you need assistance doing so.",
-      "link": "https://sdcl.bibliocommons.com/events/6ab44b8b129d8e0031f49fbb",
-      "image": "http://sdcl.bibliocommons.com/events/uploads/images/full/15706881ee52106f7cdf31a7c337fa0d/EventsCalendarBanner-BookDiscussion.png",
-      "start_date": "2027-01-20T02:00:00+00:00",
-      "end_date": "2027-01-20T03:00:00+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "Bonita-Sunnyside",
-        "street": "Bonita Road",
-        "number": "4375",
-        "city": "Bonita",
-        "state": "CA",
-        "zip": "91902",
-        "details": ""
-      },
-      "registration": {
-        "required": false,
-        "full": false,
-        "capacity": "",
-        "registered": ""
-      },
-      "categories": [
-        "Book Club",
-        "Adults",
-        "English"
-      ],
-      "book": null,
-      "state": "CA",
-      "state_full": "California",
-      "city": "Bonita"
     },
     {
       "id": "6afdf8e132ce6d08d54bc5b6",
@@ -24174,7 +24486,7 @@
         "required": true,
         "full": false,
         "capacity": "15",
-        "registered": "2"
+        "registered": "4"
       },
       "categories": [
         "Author Visits & Book Clubs",
@@ -26102,6 +26414,80 @@
       "city": "Byers"
     },
     {
+      "id": "6b36b71dca937b98224c7cce",
+      "title": "Deer Creek Toddler Time at Ken Caryl Ranch Comm. Center",
+      "library": "Jefferson County Public Library",
+      "library_slug": "jeffcolibrary",
+      "description": "Your little one is constantly on the move. Help their mind stay active, too. Get them ready to read by singing, rhyming, dancing and telling stories together.Held at Ken Caryl Ranch Community Center, 1 Club Drive, Littleton, CO. 80127 Keep the fun going with 1000 Books Before Kindergarten! Get your child ready to read by sharing books together. Read anything, even the same story over and over!",
+      "link": "https://jeffcolibrary.bibliocommons.com/events/6b36b71dca937b98224c7cce",
+      "image": "http://jeffcolibrary.bibliocommons.com/events/uploads/images/full/d41185edd016e00736ed6452a19b3bd8/ToddlerTime_FE_760x460.jpg",
+      "start_date": "2027-01-22T17:15:00+00:00",
+      "end_date": "2027-01-22T17:45:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Ken Caryl Ranch Community Center",
+        "street": "Club Drive",
+        "number": "1",
+        "city": "Littleton",
+        "state": "CO",
+        "zip": "80127",
+        "details": "Sunshine Room"
+      },
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "100",
+        "registered": ""
+      },
+      "categories": [
+        "Off-Site",
+        "Story Times",
+        "Toddlers",
+        "English"
+      ],
+      "book": null,
+      "state": "CO",
+      "state_full": "Colorado",
+      "city": "Littleton"
+    },
+    {
+      "id": "6b36b562f0f466a81125bcd2",
+      "title": "Deer Creek Preschool Time at Ken Caryl Ranch Comm. Center",
+      "library": "Jefferson County Public Library",
+      "library_slug": "jeffcolibrary",
+      "description": "Create a lifelong love of reading with interactive Story Time. Sing, rhyme and dance together for added fun!Held at Ken Caryl Ranch Community Center, 1 Club Drive, Littleton, CO. 80127 Keep the fun going with 1000 Books Before Kindergarten! Get your child ready to read by sharing books together. Read anything, even the same story over and over!",
+      "link": "https://jeffcolibrary.bibliocommons.com/events/6b36b562f0f466a81125bcd2",
+      "image": "http://jeffcolibrary.bibliocommons.com/events/uploads/images/full/5f02ec8ebba1fda931a1c76147fff276/06092_K&F_Preschooler%20Time_FE_760x460.png",
+      "start_date": "2027-01-22T17:45:00+00:00",
+      "end_date": "2027-01-22T18:15:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Ken Caryl Ranch Community Center",
+        "street": "Club Drive",
+        "number": "1",
+        "city": "Littleton",
+        "state": "CO",
+        "zip": "80127",
+        "details": "Sunshine Room"
+      },
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "39",
+        "registered": ""
+      },
+      "categories": [
+        "Off-Site",
+        "Story Times",
+        "Preschoolers",
+        "English"
+      ],
+      "book": null,
+      "state": "CO",
+      "state_full": "Colorado",
+      "city": "Littleton"
+    },
+    {
       "id": "6b354eb8118a429cd4b8d6bb",
       "title": "Book Chat: A Non-Traditional Book Club",
       "library": "Fulton County Library System",
@@ -26358,6 +26744,38 @@
       "state": "CA",
       "state_full": "California",
       "city": "Foster City"
+    },
+    {
+      "id": "6b36a7aebc2a2300335b36c7",
+      "title": "Online ESL Book Club",
+      "library": "Santa Clara County Library",
+      "library_slug": "sccl",
+      "description": "Do you want to join a book club but feel uncomfortable with your English skills? Join our ESL Book Club! Practice reading and speaking English while having fun and making new friends. We will be reading Whistler by Ann Patchett. When Daphne Fuller and her husband Jonathan visit the Metropolitan Museum of Art, they notice an older, white-haired gentleman following them. The man turns out to be Eddie Triplett, her former stepfather, who had been married to her mother for a little more than year when Daphne was nine. Now fifty-three, Daphne hasn't seen Eddie for many years, not since the fateful event that changed the direction of both their lives. Meeting again, time falls away; while their relationship was brief, it had a profound impact on them both, and now that they are reunited, they have no intention of ever being separated again. Whistler is a story about two adults looking back over the choices they made, and the choices that were made for them. It's a story about bravery, memory, the often small yet consequential moments that define our lives, and the endless stream of loss that in time comes for us all. Beautiful in its simplicity, it is ultimately about how love endures, and how the feeling of being known by one other person, even for a short period of time, can change everything.Digital and hard copies are available in the catalog. Registration is required. You will receive an email with the Zoom link for the discussion a few days before the discussion and on the day of the discussion a reminder email will also contain a Zoom link. If you are not familiar with Zoom, please review these resources: Getting Started with Zoom Zoom technical requirements",
+      "link": "https://sccl.bibliocommons.com/events/6b36a7aebc2a2300335b36c7",
+      "image": "http://sccl.bibliocommons.com/events/uploads/images/full/37b84eb99a80379c2a9453e33bc811b1/banners.jpg",
+      "start_date": "2027-01-23T00:00:00+00:00",
+      "end_date": "2027-01-23T01:00:00+00:00",
+      "is_virtual": true,
+      "location": {},
+      "registration": {
+        "required": true,
+        "full": false,
+        "capacity": "50",
+        "registered": "0"
+      },
+      "categories": [
+        "Author Visits & Book Clubs",
+        "Arts & Culture",
+        "Adults",
+        "Older Adults",
+        "English"
+      ],
+      "book": {
+        "title": "Whistler"
+      },
+      "state": "",
+      "state_full": "",
+      "city": ""
     },
     {
       "id": "6b2c04e8bc2a2300335945e5",
@@ -26618,43 +27036,6 @@
       "state": "NE",
       "state_full": "Nebraska",
       "city": "Omaha"
-    },
-    {
-      "id": "6adbe64211bbf300684d1940",
-      "title": "Silent Book Club",
-      "library": "San JosÃ© Public Library",
-      "library_slug": "sjpl",
-      "description": "Join our group and read in silence with others in our cozy fireplace/magazine area. Bring your own book and quiet snacks, or select one from our collection here at the Vineland Library. After an hour of quiet reading, everyone can share what they are reading with the group and why they would, or wouldn't, recommend it to others. No registration required.",
-      "link": "https://sjpl.bibliocommons.com/events/6adbe64211bbf300684d1940",
-      "image": "http://sjpl.bibliocommons.com/events/uploads/images/full/eef8bbcc7ae1f8a97f858c71fe3c2851/sjplbet_bookauthor.png",
-      "start_date": "2027-01-23T19:00:00+00:00",
-      "end_date": "2027-01-23T20:30:00+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "Vineland",
-        "street": "Blossom Hill Rd",
-        "number": "1450",
-        "city": "San Jose",
-        "state": "CA",
-        "zip": "95118",
-        "details": "Fireplace/Magazine Area"
-      },
-      "registration": {
-        "required": false,
-        "full": false,
-        "capacity": "20",
-        "registered": ""
-      },
-      "categories": [
-        "Book Clubs & Author Visits",
-        "Adults, ages 18+",
-        "Seniors, ages 65+",
-        "English"
-      ],
-      "book": null,
-      "state": "CA",
-      "state_full": "California",
-      "city": "San Jose"
     },
     {
       "id": "6af36f499bd80b0045188b35",
@@ -26952,47 +27333,6 @@
       "city": "Cinnaminson"
     },
     {
-      "id": "674fa1cbda3a5e3d00c911cb",
-      "title": "Now Read This Book Club at Los Altos Library",
-      "library": "Santa Clara County Library",
-      "library_slug": "sccl",
-      "description": "This month, we will be discussing the three 2027 Silicon Valley Reads books on the topic of Mind, Body, and Beyond. Read anyone of the three, your choice. Body Electric: How to Rewire Your Tech-Tired Life for Health, Vitality, and Real Connection by Manoush Zomorodi (Non-Fiction). The Borrowed Life of Frederick Fife by Anna Johnston (Fiction). In the Shadow of the Mountain: A Memoir of Courage by Silvia Vasquez-Lavado (Memoir). The Los Altos Library Now Read This book club meets on the last Monday of the month to discuss both fiction and non-fiction books that will help us make sense of today’s world.",
-      "link": "https://sccl.bibliocommons.com/events/674fa1cbda3a5e3d00c911cb",
-      "image": "http://sccl.bibliocommons.com/events/uploads/images/full/d7a4587a9d2997eadd6f13eb3dee78e3/NowReadThis.png",
-      "start_date": "2027-01-25T20:00:00+00:00",
-      "end_date": "2027-01-25T21:30:00+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "Los Altos Library",
-        "street": "S. San Antonio Road",
-        "number": "13",
-        "city": "Los Altos",
-        "state": "CA",
-        "zip": "94022",
-        "details": "Orchard Room"
-      },
-      "registration": {
-        "required": false,
-        "full": false,
-        "capacity": "10",
-        "registered": ""
-      },
-      "categories": [
-        "Silicon Valley Reads",
-        "Arts & Culture",
-        "Entertainment & Recreation",
-        "Adults",
-        "Older Adults",
-        "English"
-      ],
-      "book": {
-        "title": "Body Electric: How to Rewire Your Tech-Tired Life for Health, Vitality, and Real Connection"
-      },
-      "state": "CA",
-      "state_full": "California",
-      "city": "Los Altos"
-    },
-    {
       "id": "6af5160c899b61003313186c",
       "title": "My First Book Club",
       "library": "Aurora Public Library",
@@ -27064,6 +27404,37 @@
       "state": "WA",
       "state_full": "Washington",
       "city": "Freeland"
+    },
+    {
+      "id": "6b36dd554fc05a4fbf4af1d0",
+      "title": "Readability Book Group for Adults with Disabilities",
+      "library": "Evanston Public Library",
+      "library_slug": "evanstonlibrary",
+      "description": "The Readability Book Group is a group for adults with disabilities that is run in partnership with Center for Independent Futures. We meet weekly on Mondays via Zoom. We read a new book (or books!) every 3 months. Our sessions run from January-March, April-June, July-September and October-December. Each meeting, we will recap what we have read so far, then the facilitator will read the next part of the book aloud. Afterwards, we will discuss what we just read. Our book for January-March will be: FINLAY DONOVAN IS KILLING IT by Elle Cosimano. Finlay Donovan Is Killing It Registration can be done here on the library website or via Center for Independent Futures.",
+      "link": "https://evanstonlibrary.bibliocommons.com/events/6b36dd554fc05a4fbf4af1d0",
+      "image": "",
+      "start_date": "2027-01-25T23:00:00+00:00",
+      "end_date": "2027-01-26T00:30:00+00:00",
+      "is_virtual": true,
+      "location": {},
+      "registration": {
+        "required": true,
+        "full": false,
+        "capacity": "30",
+        "registered": "0"
+      },
+      "categories": [
+        "Clubs & Gatherings",
+        "Adults",
+        "English"
+      ],
+      "book": {
+        "title": "Group is a group for adults with disabilities that is run in partnership with Center for Independent Futures. We meet weekly on Mondays via Zoom. We read a new book (or books!) every 3 months. Our sessions run from January-March, April-June, July-September and October-December. Each meeting, we will recap what we have read so far, then the facilitator will read the next part of the book aloud. Afterwards, we will discuss what we just read. Our book for January-March will be: FINLAY DONOVAN IS KILLING IT",
+        "author": "Elle Cosimano."
+      },
+      "state": "",
+      "state_full": "",
+      "city": ""
     },
     {
       "id": "6ad7be22a66d123e2bd5539a",
@@ -27141,6 +27512,38 @@
       "state": "OH",
       "state_full": "Ohio",
       "city": "East Canton"
+    },
+    {
+      "id": "6a88a7b4be14820029891144",
+      "title": "Strange New Worlds",
+      "library": "Charlotte Mecklenburg Library",
+      "library_slug": "cmlibrary",
+      "description": "Join us usually, but not always, on the third Monday of each month at 7:00 pm for the Strange New Worlds book club! Due to the library closure on January 18, this month only we will meet on the fourth Monday, January 25. This month's selection is The Lesson by Cadwell Turnbull. From Publishers Weekly: \"Several residents of St. Thomas weather the storms of life before and after the occupation of the alien species Ynaa in Turnbull's rich debut novel about family, love, and loyalty in turbulent times. The story centers on Mera, Ynaa ambassador to the human residents of the Virgin Islands, who has hidden among humans for centuries, and Derrick Reed, her human assistant, who persists despite accusations of betraying his kind. Neither is a perfect fit for the worlds they come from, and the closer they grow to each other, the more adversity they face. When a Ynaa kills a young man and his grieving brother responds by assassinating one of the aliens, a terrible cycle of violent retribution begins, and Mera and Derrick must choose sides. Turnbull uses a beautifully drawn cast of black characters to convey the complexity of ordinary hardship in extraordinary times.\" This program will be provided by Charlotte Mecklenburg Library staff and our wonderful Volunteer leader. Information about this Group The Strange New Worlds Book Club meets on the 3rd Monday of the month to discuss Science Fiction and Fantasy titles. How to Join an Online ProgramThis event will take place Zoom and in person. Please call 704-416-4000 for more information. Looking for more technology resources? Check out this list!",
+      "link": "https://cmlibrary.bibliocommons.com/events/6a88a7b4be14820029891144",
+      "image": "http://cmlibrary.bibliocommons.com/events/uploads/images/full/50485e065cfdcd8d0f39c11c77781167/Eventsheaders(2).jpg",
+      "start_date": "2027-01-26T00:00:00+00:00",
+      "end_date": "2027-01-26T01:00:00+00:00",
+      "is_virtual": true,
+      "location": {},
+      "registration": {
+        "required": true,
+        "full": false,
+        "capacity": "15",
+        "registered": "1"
+      },
+      "categories": [
+        "Book Club",
+        "Books/Literature",
+        "Adults",
+        "Older Adults",
+        "English"
+      ],
+      "book": {
+        "title": "The Lesson"
+      },
+      "state": "",
+      "state_full": "",
+      "city": ""
     },
     {
       "id": "6ac55f9d901b02002cc089ae",
@@ -27867,44 +28270,6 @@
       "city": "Sherwood Park"
     },
     {
-      "id": "6aec89453c35b95bcb29dbb8",
-      "title": "Grown-Ups Only: Bad Authors & Good Books",
-      "library": "Halifax Public Libraries",
-      "library_slug": "halifax",
-      "description": "Just because you are a grown-up doesn't mean you can't have fun and adventure. Each week, you will find an interesting activity to try. No experience, no commitment, and no registration required. It is Freedom to Read Week. Tonight, we will discuss the relationship between a great book and its terrible author. Can we separate the art from the artist? Ages 18+",
-      "link": "https://halifax.bibliocommons.com/events/6aec89453c35b95bcb29dbb8",
-      "image": "http://halifax.bibliocommons.com/events/uploads/images/full/18e2629bdc2c896360f7f6d527b84dd7/Biblio-Events-V2-760x230-Arts&Crafts.jpg",
-      "start_date": "2027-01-26T22:00:00+00:00",
-      "end_date": "2027-01-26T23:30:00+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "Sackville Public Library",
-        "street": "Sackville Drive",
-        "number": "636",
-        "city": "Lower Sackville",
-        "state": "NS",
-        "zip": "B4C 2S4",
-        "details": ""
-      },
-      "registration": {
-        "required": false,
-        "full": false,
-        "capacity": "",
-        "registered": ""
-      },
-      "categories": [
-        "Arts & Crafts",
-        "Hobbies & Interests",
-        "Socials & Clubs",
-        "Adults",
-        "English"
-      ],
-      "book": null,
-      "state": "NS",
-      "state_full": "Nova Scotia",
-      "city": "Lower Sackville"
-    },
-    {
       "id": "6afcbf02f018c30033445bda",
       "title": "Manga and a Movie: Black Clover",
       "library": "Ramsey County Library",
@@ -27967,7 +28332,7 @@
         "required": true,
         "full": false,
         "capacity": "15",
-        "registered": "2"
+        "registered": "3"
       },
       "categories": [
         "Book Groups",
@@ -28004,7 +28369,7 @@
         "required": true,
         "full": false,
         "capacity": "50",
-        "registered": "21"
+        "registered": "24"
       },
       "categories": [
         "Authors, Speakers & Performances",
@@ -28297,7 +28662,7 @@
         "required": true,
         "full": false,
         "capacity": "25",
-        "registered": "20"
+        "registered": "21"
       },
       "categories": [
         "Events",
@@ -29279,7 +29644,7 @@
         "required": true,
         "full": false,
         "capacity": "50",
-        "registered": "1"
+        "registered": "2"
       },
       "categories": [
         "Book Club",
@@ -29503,7 +29868,7 @@
         "required": true,
         "full": false,
         "capacity": "18",
-        "registered": "0"
+        "registered": "4"
       },
       "categories": [
         "Clubs & Gatherings",
@@ -29592,44 +29957,6 @@
       "city": "Red Deer"
     },
     {
-      "id": "6b352e1df344b94fcbe544fa",
-      "title": "Nature Lovers Book Group: Heartwood",
-      "library": "Jefferson County Public Library",
-      "library_slug": "jeffcolibrary",
-      "description": "The Majestic View Nature Center and Jefferson County Public Library go together like campfires and stories at Nature Lovers Book Group. Explore nature through books, lively discussion and expert insights on the last Wednesday of each month at Majestic View Nature Center. The Majestic View Nature Center located at 7030 Garrison St, Arvada, CO 80004. This Month's Book: Heartwood",
-      "link": "https://jeffcolibrary.bibliocommons.com/events/6b352e1df344b94fcbe544fa",
-      "image": "http://jeffcolibrary.bibliocommons.com/events/uploads/images/full/243bfbdc3cb033880821b0faff2ffe51/17559_SL_NatureLoversBookGroup_2027_BE(1).png",
-      "start_date": "2027-01-28T01:30:00+00:00",
-      "end_date": "2027-01-28T03:00:00+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "Standley Lake Library",
-        "street": "Kipling St.",
-        "number": "8485",
-        "city": "Arvada",
-        "state": "CO",
-        "zip": "80005",
-        "details": "Majestic View Nature Center 7030 Garrison St\nArvada, CO 80004"
-      },
-      "registration": {
-        "required": false,
-        "full": false,
-        "capacity": "20",
-        "registered": ""
-      },
-      "categories": [
-        "Book Club",
-        "Off-Site",
-        "60+",
-        "Adults",
-        "English"
-      ],
-      "book": null,
-      "state": "CO",
-      "state_full": "Colorado",
-      "city": "Arvada"
-    },
-    {
       "id": "6ae4bd579dbc2b002c9223a6",
       "title": "Books on Tap at Home",
       "library": "Arapahoe Libraries",
@@ -29700,7 +30027,7 @@
       "title": "Other Worlds: Online Speculative Fiction Book Club",
       "library": "Tacoma Public Library",
       "library_slug": "tacoma",
-      "description": "TPL'S ONLINE SPECULATIVE FICTION BOOK GROUP! Regularly meets the last Wednesday of each month via Zoom to discuss intriguing, mind-expanding books from multiple genres. Register today and join us online. January 2027 Selection: Guards! Guards! a novel of Discworld by Terry Pratchett Journey to the fantastic (and fantastically corrupt) city-state of Ankh-Morpork of Discworld. Something is definitely funny (both the \"Ha-ha!\" and \"Oh my!\" types) in its grim and grimy streets. Magic and murder are afoot, and the Night Watch (what passes for the City Watch in these reduced circumstances) does its best (which, frankly, ain't that great) to maintain something that might be called \"law & order\" in a city where most folks aren't aware that such things even exist. Insurrection is in the air. The Haves and Have-Nots are about to face off. Again. It’s old news to Captain Sam Vimes, Lance Constable Carrot Ironfoundersson, and the rest of the City Watch. But this time, something is different—the Have-Nots have found the key to a dormant, lethal weapon that even they can’t fully control, and they’re about to unleash a campaign of terror on the city. \"A master of laugh-out-loud fiction....Pratchett has created an alternate universe full of trolls, dwarfs, wizards, and other fantasy elements, and he uses that universe to reflect our own culture with entertaining and gloriously funny results....Nothing short of magical!\" — Chicago Tribune Guards! Guards! Speculative Fiction? What's that? Do you like science fiction? That's speculative fiction. Fantasy? OK, that's speculative fiction too. Horror, magical realism, alternate history, slipstream, steampunk, cyberpunk, dystopias, apocalyptic tales, and stories that are just plain weird? Yep. Those are all eligible for our speculative fiction menu!If reading outside the lines of everyday life interests you, we invite you to join our online community as we explore our reading horizons. Other Worlds might be the change of pace you're looking for.",
+      "description": "TPL'S ONLINE SPECULATIVE FICTION BOOK GROUP! Regularly meets the last Wednesday of each month via Zoom to discuss intriguing, mind-expanding books from multiple genres. Register today and join us online. January 2027 Selection: Guards! Guards! a novel of Discworld by Terry Pratchett Journey to the fantastic (and fantastically corrupt) city-state of Ankh-Morpork of the fabled Discworld. Something funny (both in the \"Ha-ha!\" and \"Oh my!\" senses) is definitely going on in its grim, grimy and misleadingly named streets. Magic, thievery and murder are afoot which, admittedly, isn't all that unusual these days. While schemers scheme, the Night Watch -- what passes for the old City Watch in these times of meticulously organized crime -- does its best (which, frankly, ain't that great) to stay alive and maintain something that might be called \"law & order\" if you don't pay too much heed to the fact that you're in a city where most folks aren't aware that such things ever existed. \"The people united can never be ignited!\"Insurrection is in the air. The Unseen University library is missing a rather dangerous volume, and there's a mystic / mythic power struggle in the halls of power and in (and above) the streets. Caught in the middle are fallen Captain Sam Vimes, the rather tall dwarfish Lance Constable Carrot Ironfoundersson, and the rest of the City Watch. But this time, something is different—the Have-Nots have found the key to a dormant, lethal weapon that even they can’t fully control, and they’re about to unleash a campaign of terror on the city. \"A master of laugh-out-loud fiction....Pratchett has created an alternate universe full of trolls, dwarfs, wizards, and other fantasy elements, and he uses that universe to reflect our own culture with entertaining and gloriously funny results....Nothing short of magical!\" — Chicago Tribune Guards! Guards! Speculative Fiction? What's that? Do you like science fiction? That's speculative fiction. Fantasy? OK, that's speculative fiction too. Horror, magical realism, alternate history, slipstream, steampunk, cyberpunk, dystopias, apocalyptic tales, and stories that are just plain weird? Yep. Those are all eligible for our speculative fiction menu!If reading outside the lines of everyday life interests you, we invite you to join our online community as we explore our reading horizons. Other Worlds might be the change of pace you're looking for.",
       "link": "https://tacoma.bibliocommons.com/events/6ae68bfd198b996a80a99a9d",
       "image": "http://tacoma.bibliocommons.com/events/uploads/images/full/428be192d3a51dc5c72c395abb0c58a2/other-worlds_web.png",
       "start_date": "2027-01-28T02:30:00+00:00",
@@ -30274,44 +30601,6 @@
       "city": "San Pablo"
     },
     {
-      "id": "6b342513f344b94fcbe51445",
-      "title": "Deer Creek Fiction Readers at Ken Caryl Ranch Community Center: The Bookbinder",
-      "library": "Jefferson County Public Library",
-      "library_slug": "jeffcolibrary",
-      "description": "Book some time to discuss some great reads! Get to know your neighbors and the Deer Creek Library community as you read and discuss thought-provoking fiction. New members are always welcome. Held at Ken Caryl Ranch Community Center, 1 Club Drive, Littleton, CO. 80127.This month's title: The Bookbinder",
-      "link": "https://jeffcolibrary.bibliocommons.com/events/6b342513f344b94fcbe51445",
-      "image": "http://jeffcolibrary.bibliocommons.com/events/uploads/images/full/0fc1661697733c5279b89bb519737e6e/15886_SC_FictionReadersBookGroupAtDeerCreek_Jan-Jun2026_FE_942x335.png",
-      "start_date": "2027-01-29T01:00:00+00:00",
-      "end_date": "2027-01-29T02:30:00+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "Ken Caryl Ranch Community Center",
-        "street": "Club Drive",
-        "number": "1",
-        "city": "Littleton",
-        "state": "CO",
-        "zip": "80127",
-        "details": ""
-      },
-      "registration": {
-        "required": false,
-        "full": false,
-        "capacity": "",
-        "registered": ""
-      },
-      "categories": [
-        "Book Club",
-        "Off-Site",
-        "60+",
-        "Adults",
-        "English"
-      ],
-      "book": null,
-      "state": "CO",
-      "state_full": "Colorado",
-      "city": "Littleton"
-    },
-    {
       "id": "6ae3ff7f9d27a000455465f5",
       "title": "Online Rainbow Book Club",
       "library": "Contra Costa County Library",
@@ -30785,42 +31074,35 @@
       "city": "Pleasant Hill"
     },
     {
-      "id": "6ad7be22a66d123e2bd5539b",
-      "title": "Kids Club",
-      "library": "Jefferson County Public Library",
-      "library_slug": "jeffcolibrary",
-      "description": "Explore a different activity every Monday afternoon. Have fun with books, STEAM, crafts, games and more! Perfect for kids in kindergarten through fifth grade.",
-      "link": "https://jeffcolibrary.bibliocommons.com/events/6ad7be22a66d123e2bd5539b",
-      "image": "http://jeffcolibrary.bibliocommons.com/events/uploads/images/full/303fe36b253b5fd48a5ece00a7593081/15739_SL_KidsClub_FE_942x335.png",
+      "id": "6b36dd554fc05a4fbf4af1d1",
+      "title": "Readability Book Group for Adults with Disabilities",
+      "library": "Evanston Public Library",
+      "library_slug": "evanstonlibrary",
+      "description": "The Readability Book Group is a group for adults with disabilities that is run in partnership with Center for Independent Futures. We meet weekly on Mondays via Zoom. We read a new book (or books!) every 3 months. Our sessions run from January-March, April-June, July-September and October-December. Each meeting, we will recap what we have read so far, then the facilitator will read the next part of the book aloud. Afterwards, we will discuss what we just read. Our book for January-March will be: FINLAY DONOVAN IS KILLING IT by Elle Cosimano. Finlay Donovan Is Killing It Registration can be done here on the library website or via Center for Independent Futures.",
+      "link": "https://evanstonlibrary.bibliocommons.com/events/6b36dd554fc05a4fbf4af1d1",
+      "image": "",
       "start_date": "2027-02-01T23:00:00+00:00",
-      "end_date": "2027-02-01T23:45:00+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "Standley Lake Library",
-        "street": "Kipling St.",
-        "number": "8485",
-        "city": "Arvada",
-        "state": "CO",
-        "zip": "80005",
-        "details": ""
-      },
+      "end_date": "2027-02-02T00:30:00+00:00",
+      "is_virtual": true,
+      "location": {},
       "registration": {
-        "required": false,
+        "required": true,
         "full": false,
-        "capacity": "",
-        "registered": ""
+        "capacity": "30",
+        "registered": "0"
       },
       "categories": [
-        "DIY and Crafting",
-        "Entertainment",
-        "Science and Technology",
-        "School Age",
+        "Clubs & Gatherings",
+        "Adults",
         "English"
       ],
-      "book": null,
-      "state": "CO",
-      "state_full": "Colorado",
-      "city": "Arvada"
+      "book": {
+        "title": "Group is a group for adults with disabilities that is run in partnership with Center for Independent Futures. We meet weekly on Mondays via Zoom. We read a new book (or books!) every 3 months. Our sessions run from January-March, April-June, July-September and October-December. Each meeting, we will recap what we have read so far, then the facilitator will read the next part of the book aloud. Afterwards, we will discuss what we just read. Our book for January-March will be: FINLAY DONOVAN IS KILLING IT",
+        "author": "Elle Cosimano."
+      },
+      "state": "",
+      "state_full": "",
+      "city": ""
     },
     {
       "id": "6aecde4cfb96d55bb888fc90",
@@ -30922,43 +31204,6 @@
       "state": "IL",
       "state_full": "Illinois",
       "city": "Evanston"
-    },
-    {
-      "id": "6a3d73ef296ea565de2eb920",
-      "title": "BYOB(ook) Group at Vinnola's Italian Market: Spy/Espionage",
-      "library": "Jefferson County Public Library",
-      "library_slug": "jeffcolibrary",
-      "description": "Take book club where stories and specialties come together at Vinnola's Italian Market & Deli! Pair good books with great company and savor every chapter. Meets at: Vinnola's Italian Market, 7750 W 38th Ave, Wheat Ridge, Colorado 80033This Month's Theme: Spy/Espionage",
-      "link": "https://jeffcolibrary.bibliocommons.com/events/6a3d73ef296ea565de2eb920",
-      "image": "http://jeffcolibrary.bibliocommons.com/events/uploads/images/full/de083d7e6a6d0b01ba02e7cf5a36e964/15694_WR_BYOB(ook)Group_FE_942x335.png",
-      "start_date": "2027-02-02T01:00:00+00:00",
-      "end_date": "2027-02-02T02:30:00+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "Wheat Ridge Library",
-        "street": "W. 32nd Ave.",
-        "number": "5475",
-        "city": "Wheat Ridge",
-        "state": "CO",
-        "zip": "80212",
-        "details": "Held at: \nVinnola's Italian Market\n7750 W 38th Ave\nWheat Ridge, Colorado 80033"
-      },
-      "registration": {
-        "required": false,
-        "full": false,
-        "capacity": "",
-        "registered": ""
-      },
-      "categories": [
-        "Book Club",
-        "Off-Site",
-        "Adults",
-        "English"
-      ],
-      "book": null,
-      "state": "CO",
-      "state_full": "Colorado",
-      "city": "Wheat Ridge"
     },
     {
       "id": "6af6237404009d0033881291",
@@ -31401,42 +31646,6 @@
       "city": "Saint Paul"
     },
     {
-      "id": "6b17c4b0821b6e002c10caa7",
-      "title": "Book Group (Tuesday Afternoon): Lady Tremaine",
-      "library": "Jefferson County Public Library",
-      "library_slug": "jeffcolibrary",
-      "description": "Book some time to discuss great reads and connect with fellow book lovers at this monthly group! Monthly Theme: Lady Tremaine",
-      "link": "https://jeffcolibrary.bibliocommons.com/events/6b17c4b0821b6e002c10caa7",
-      "image": "http://jeffcolibrary.bibliocommons.com/events/uploads/images/full/1cf23d20fc6b498993a2fe8d40fcb77c/17452_SL_BookGroup_TuesdayAfternoon_2027_BE_942x335_FINAL.png",
-      "start_date": "2027-02-02T20:00:00+00:00",
-      "end_date": "2027-02-02T21:00:00+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "Standley Lake Library",
-        "street": "Kipling St.",
-        "number": "8485",
-        "city": "Arvada",
-        "state": "CO",
-        "zip": "80005",
-        "details": ""
-      },
-      "registration": {
-        "required": false,
-        "full": false,
-        "capacity": "",
-        "registered": ""
-      },
-      "categories": [
-        "Book Club",
-        "Adults",
-        "English"
-      ],
-      "book": null,
-      "state": "CO",
-      "state_full": "Colorado",
-      "city": "Arvada"
-    },
-    {
       "id": "6b0e71112bec4a0046a70add",
       "title": "1st Tuesdays Book Club",
       "library": "Alameda County Library",
@@ -31463,43 +31672,6 @@
       "state": "",
       "state_full": "",
       "city": ""
-    },
-    {
-      "id": "6b006b5432ce6d08d54c4ab2",
-      "title": "Tuesday Afternoon Book Group: Cowboys & East Indians",
-      "library": "Jefferson County Public Library",
-      "library_slug": "jeffcolibrary",
-      "description": "Enjoy lively discussions of great reads with fellow book lovers at the Tuesday Afternoon Book Group. Monthly Theme: Cowboys & East Indians",
-      "link": "https://jeffcolibrary.bibliocommons.com/events/6b006b5432ce6d08d54c4ab2",
-      "image": "http://jeffcolibrary.bibliocommons.com/events/uploads/images/full/6a3633b155e809fcec07495740161f3a/17410_CL_TuesdayAfternoonBookGroup_FE_942x335.png",
-      "start_date": "2027-02-02T21:00:00+00:00",
-      "end_date": "2027-02-02T23:00:00+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "Columbine Library",
-        "street": "W. Bowles Ave.",
-        "number": "7706",
-        "city": "Littleton",
-        "state": "CO",
-        "zip": "80123",
-        "details": ""
-      },
-      "registration": {
-        "required": false,
-        "full": false,
-        "capacity": "",
-        "registered": ""
-      },
-      "categories": [
-        "Book Club",
-        "60+",
-        "Adults",
-        "English"
-      ],
-      "book": null,
-      "state": "CO",
-      "state_full": "Colorado",
-      "city": "Littleton"
     },
     {
       "id": "6b342e0aa2cc91003a59e8a6",
@@ -31577,42 +31749,6 @@
       "state": "KS",
       "state_full": "Kansas",
       "city": "Shawnee"
-    },
-    {
-      "id": "6b21b88c821b6e002c12b8ea",
-      "title": "Community Meeting: Art Book Club",
-      "library": "Pima County Public Library",
-      "library_slug": "pima",
-      "description": "Community meeting. This is not a library-sponsored event. Date and time may change without notice.",
-      "link": "https://pima.bibliocommons.com/events/6b21b88c821b6e002c12b8ea",
-      "image": "http://pima.bibliocommons.com/events/uploads/images/full/804d2066dbf18af1ccf68d086086e9e3/CommunityMeeting.png",
-      "start_date": "2027-02-02T22:30:00+00:00",
-      "end_date": "2027-02-02T23:30:00+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "Dusenberry-River Library",
-        "street": "E. River Rd., Ste. 105",
-        "number": "5605",
-        "city": "Tucson",
-        "state": "AZ",
-        "zip": "85750",
-        "details": "Meeting Room"
-      },
-      "registration": {
-        "required": false,
-        "full": false,
-        "capacity": "",
-        "registered": ""
-      },
-      "categories": [
-        "Community Meeting",
-        "Adults (18+)",
-        "English"
-      ],
-      "book": null,
-      "state": "AZ",
-      "state_full": "Arizona",
-      "city": "Tucson"
     },
     {
       "id": "6aea13af9b955d531f7cbd18",
@@ -32896,7 +33032,7 @@
         "required": true,
         "full": false,
         "capacity": "15",
-        "registered": "3"
+        "registered": "4"
       },
       "categories": [
         "Book Groups",
@@ -33759,6 +33895,37 @@
       "state": "New Jersey",
       "state_full": "New Jersey",
       "city": "Ocean City"
+    },
+    {
+      "id": "6b36dd554fc05a4fbf4af1d2",
+      "title": "Readability Book Group for Adults with Disabilities",
+      "library": "Evanston Public Library",
+      "library_slug": "evanstonlibrary",
+      "description": "The Readability Book Group is a group for adults with disabilities that is run in partnership with Center for Independent Futures. We meet weekly on Mondays via Zoom. We read a new book (or books!) every 3 months. Our sessions run from January-March, April-June, July-September and October-December. Each meeting, we will recap what we have read so far, then the facilitator will read the next part of the book aloud. Afterwards, we will discuss what we just read. Our book for January-March will be: FINLAY DONOVAN IS KILLING IT by Elle Cosimano. Finlay Donovan Is Killing It Registration can be done here on the library website or via Center for Independent Futures.",
+      "link": "https://evanstonlibrary.bibliocommons.com/events/6b36dd554fc05a4fbf4af1d2",
+      "image": "",
+      "start_date": "2027-02-08T23:00:00+00:00",
+      "end_date": "2027-02-09T00:30:00+00:00",
+      "is_virtual": true,
+      "location": {},
+      "registration": {
+        "required": true,
+        "full": false,
+        "capacity": "30",
+        "registered": "0"
+      },
+      "categories": [
+        "Clubs & Gatherings",
+        "Adults",
+        "English"
+      ],
+      "book": {
+        "title": "Group is a group for adults with disabilities that is run in partnership with Center for Independent Futures. We meet weekly on Mondays via Zoom. We read a new book (or books!) every 3 months. Our sessions run from January-March, April-June, July-September and October-December. Each meeting, we will recap what we have read so far, then the facilitator will read the next part of the book aloud. Afterwards, we will discuss what we just read. Our book for January-March will be: FINLAY DONOVAN IS KILLING IT",
+        "author": "Elle Cosimano."
+      },
+      "state": "",
+      "state_full": "",
+      "city": ""
     },
     {
       "id": "6ab2737c8cf597003f95967b",
@@ -34821,7 +34988,7 @@
         "required": true,
         "full": false,
         "capacity": "10",
-        "registered": "1"
+        "registered": "0"
       },
       "categories": [
         "Book Discussion",
@@ -34922,7 +35089,7 @@
         "required": true,
         "full": false,
         "capacity": "50",
-        "registered": "15"
+        "registered": "21"
       },
       "categories": [
         "Lifelong Learning",
@@ -34993,7 +35160,7 @@
         "required": true,
         "full": false,
         "capacity": "60",
-        "registered": "25"
+        "registered": "33"
       },
       "categories": [
         "Lifelong Learning",
@@ -35630,6 +35797,44 @@
       "city": "Youngstown"
     },
     {
+      "id": "6b36aacf12cb57004512c2e8",
+      "title": "Reading Is Murder Book Group",
+      "library": "Burlington County Library System",
+      "library_slug": "bclsnj",
+      "description": "Join us for our mystery book club, new members always welcome! This month we are reading While Justice Sleeps by Stacy Abrams. This program is presented by library staff.",
+      "link": "https://bclsnj.bibliocommons.com/events/6b36aacf12cb57004512c2e8",
+      "image": "",
+      "start_date": "2027-02-12T00:00:00+00:00",
+      "end_date": "2027-02-12T01:00:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Bordentown Library",
+        "street": "East Union St.",
+        "number": "18",
+        "city": "Bordentown",
+        "state": "NJ",
+        "zip": "08505",
+        "details": "Program Room"
+      },
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "",
+        "registered": ""
+      },
+      "categories": [
+        "Book Groups",
+        "Adults",
+        "English"
+      ],
+      "book": {
+        "title": "While Justice Sleeps"
+      },
+      "state": "NJ",
+      "state_full": "New Jersey",
+      "city": "Bordentown"
+    },
+    {
       "id": "6b188167d1d542002ccc6d0a",
       "title": "Teen Library Club",
       "library": "Sno-Isle Libraries",
@@ -36262,6 +36467,37 @@
       "state": "OH",
       "state_full": "Ohio",
       "city": "Springfield"
+    },
+    {
+      "id": "6b36dd554fc05a4fbf4af1d3",
+      "title": "Readability Book Group for Adults with Disabilities",
+      "library": "Evanston Public Library",
+      "library_slug": "evanstonlibrary",
+      "description": "The Readability Book Group is a group for adults with disabilities that is run in partnership with Center for Independent Futures. We meet weekly on Mondays via Zoom. We read a new book (or books!) every 3 months. Our sessions run from January-March, April-June, July-September and October-December. Each meeting, we will recap what we have read so far, then the facilitator will read the next part of the book aloud. Afterwards, we will discuss what we just read. Our book for January-March will be: FINLAY DONOVAN IS KILLING IT by Elle Cosimano. Finlay Donovan Is Killing It Registration can be done here on the library website or via Center for Independent Futures.",
+      "link": "https://evanstonlibrary.bibliocommons.com/events/6b36dd554fc05a4fbf4af1d3",
+      "image": "",
+      "start_date": "2027-02-15T23:00:00+00:00",
+      "end_date": "2027-02-16T00:30:00+00:00",
+      "is_virtual": true,
+      "location": {},
+      "registration": {
+        "required": true,
+        "full": false,
+        "capacity": "30",
+        "registered": "0"
+      },
+      "categories": [
+        "Clubs & Gatherings",
+        "Adults",
+        "English"
+      ],
+      "book": {
+        "title": "Group is a group for adults with disabilities that is run in partnership with Center for Independent Futures. We meet weekly on Mondays via Zoom. We read a new book (or books!) every 3 months. Our sessions run from January-March, April-June, July-September and October-December. Each meeting, we will recap what we have read so far, then the facilitator will read the next part of the book aloud. Afterwards, we will discuss what we just read. Our book for January-March will be: FINLAY DONOVAN IS KILLING IT",
+        "author": "Elle Cosimano."
+      },
+      "state": "",
+      "state_full": "",
+      "city": ""
     },
     {
       "id": "6b18157681a48c1d779a1e65",
@@ -37422,42 +37658,6 @@
       "state": "Ontario",
       "state_full": "Ontario",
       "city": "Thornhill"
-    },
-    {
-      "id": "6a5fa0fa4523092f00318eee",
-      "title": "Mission Impossible Book Club, 3rd Wednesday, Monthly In-Person Group",
-      "library": "Evanston Public Library",
-      "library_slug": "evanstonlibrary",
-      "description": "This group meets on the third Wednesday of the month from October through May to read and discuss The Books of Jacob by Olga Tokarczuk. Find out more information here: https://epl.org/mission-impossible If registration is full and you wish to join, please contact Heather.",
-      "link": "https://evanstonlibrary.bibliocommons.com/events/6a5fa0fa4523092f00318eee",
-      "image": "",
-      "start_date": "2027-02-17T20:00:00+00:00",
-      "end_date": "2027-02-17T21:15:00+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "Main Library",
-        "street": "Orrington Ave",
-        "number": "1703",
-        "city": "Evanston",
-        "state": "IL",
-        "zip": "60201",
-        "details": ""
-      },
-      "registration": {
-        "required": true,
-        "full": true,
-        "capacity": "14",
-        "registered": "14"
-      },
-      "categories": [
-        "Clubs & Gatherings",
-        "Adults",
-        "English"
-      ],
-      "book": null,
-      "state": "IL",
-      "state_full": "Illinois",
-      "city": "Evanston"
     },
     {
       "id": "6aea3f1e8389bd86bfa461d8",
@@ -38981,6 +39181,43 @@
       "city": "Richmond Hill"
     },
     {
+      "id": "6b368da5bc2a2300335b2d6a",
+      "title": "The Open Book Group (Hybrid)",
+      "library": "Burlington County Library System",
+      "library_slug": "bclsnj",
+      "description": "Come join the Open Book Group! This month, we'll be discussing The 1619 Project by Nikole Hannah-Jones. We have copies from the Borrow a Book Club bag available at the reference desk. We will read and discuss the book in two parts, half for the February meeting, and half for March. This program is presented by library staff.",
+      "link": "https://bclsnj.bibliocommons.com/events/6b368da5bc2a2300335b2d6a",
+      "image": "",
+      "start_date": "2027-02-22T19:00:00+00:00",
+      "end_date": "2027-02-22T20:00:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Cinnaminson Library",
+        "street": "Riverton Road",
+        "number": "1619",
+        "city": "Cinnaminson",
+        "state": "NJ",
+        "zip": "08077",
+        "details": "Meeting Room/Virtual on Zoom"
+      },
+      "registration": {
+        "required": true,
+        "full": false,
+        "capacity": "25",
+        "registered": ""
+      },
+      "categories": [
+        "Book Groups",
+        "Virtual",
+        "Adults",
+        "English"
+      ],
+      "book": null,
+      "state": "NJ",
+      "state_full": "New Jersey",
+      "city": "Cinnaminson"
+    },
+    {
       "id": "6aea253aad40276591560d03",
       "title": "APL Afternoon Book Club",
       "library": "Aurora Public Library",
@@ -39267,6 +39504,42 @@
       "city": "Chandler"
     },
     {
+      "id": "6b1c52bc87ef20256806a838",
+      "title": "Seniors Social",
+      "library": "Halifax Public Libraries",
+      "library_slug": "halifax",
+      "description": "Join us for a relaxed and welcoming Seniors Social designed to support activity, connection, and community. This free program offers a mix of activity, games, and social time in a friendly, inclusive space. Participants can enjoy a variety of activities, games, and sometimes guests, or simply sit back with a coffee or tea and connect with others. We’ll also feature large-print books and recipes for easy browsing. All abilities are welcome, and activities are optional. Come for what interests you and stay for what feels good.",
+      "link": "https://halifax.bibliocommons.com/events/6b1c52bc87ef20256806a838",
+      "image": "http://halifax.bibliocommons.com/events/uploads/images/full/3a2a0d59147c160da0073a68faf973ad/Biblio-Events-V2-760x230-Socials&CLubs.jpg",
+      "start_date": "2027-02-23T14:00:00+00:00",
+      "end_date": "2027-02-23T15:30:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Halifax North Memorial Public Library",
+        "street": "Gottingen Street",
+        "number": "2285",
+        "city": "Halifax",
+        "state": "NS",
+        "zip": "B3K 3B6",
+        "details": ""
+      },
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "",
+        "registered": ""
+      },
+      "categories": [
+        "Socials & Clubs",
+        "Adults",
+        "English"
+      ],
+      "book": null,
+      "state": "NS",
+      "state_full": "Nova Scotia",
+      "city": "Halifax"
+    },
+    {
       "id": "6b32710ebc2a2300335a2f73",
       "title": "Spill the Tea Book Club",
       "library": "Public Library of Youngstown and Mahoning County",
@@ -39364,7 +39637,7 @@
         "required": true,
         "full": false,
         "capacity": "40",
-        "registered": "3"
+        "registered": "4"
       },
       "categories": [
         "Technology Courses",
@@ -39717,42 +39990,40 @@
       "city": "Richmond Hill"
     },
     {
-      "id": "6b0073616d7b4d002c67fbaf",
-      "title": "Virtual True Crime Book Club - The Rent Collectors",
-      "library": "Evanston Public Library",
-      "library_slug": "evanstonlibrary",
-      "description": "Love watching true crime documentaries and tv shows? Can't get enough of true crime podcasts? This is a monthly book group focused on reading and discussing True Crime. Join us on Zoom to discuss The Rent Collectors: Exploitation, Murder, and Redemption in Immigrant LA by Jesse Katz.The Rent Collectors \"Baby-faced teen Giovanni Macedo is desperate to find belonging in one of LA’s most predatory gangs, the Columbia Lil Cycos—so desperate that he agrees to kill an undocumented Mexican street vendor. The vendor, Francisco Clemente, had been refusing to give in to the gang’s shakedown demands. But Giovanni botches the hit, accidentally killing a newborn instead. The overlords who rule the Lil Cycos from a Supermax prison 1,000 miles away must be placated and Giovanni is lured across the border where, in turn, the gang botches his killing. And so, incredibly, Giovanni rises from the dead, determined to both seek redemption for his unforgivable crime and take down the gang who drove him to do it.With The Rent Collectors, Jesse Katz has built a teeth clenching and breathless narrative that explicates the difficult and proud lives of undocumented black market workers who are being extorted by the gangs and fined by the city of LA—in other words, exploited by two sets of rent collectors.\"",
-      "link": "https://evanstonlibrary.bibliocommons.com/events/6b0073616d7b4d002c67fbaf",
-      "image": "http://evanstonlibrary.bibliocommons.com/events/uploads/images/full/dc21b8e63fb594e4017682bf547974fc/Crime-book-group-website-1.png",
-      "start_date": "2027-02-24T00:30:00+00:00",
-      "end_date": "2027-02-24T02:00:00+00:00",
+      "id": "6b36a4ae821b6e002c167ca0",
+      "title": "Rogues and Roses Book Group",
+      "library": "Burlington County Library System",
+      "library_slug": "bclsnj",
+      "description": "Join us for our romance book club. Each month we read on theme. New members are always welcome! This month please read a book in which a character should be guided or rooted in a faith. This program is presented by library staff.",
+      "link": "https://bclsnj.bibliocommons.com/events/6b36a4ae821b6e002c167ca0",
+      "image": "",
+      "start_date": "2027-02-24T00:00:00+00:00",
+      "end_date": "2027-02-24T01:00:00+00:00",
       "is_virtual": false,
       "location": {
-        "name": "Main Library",
-        "street": "Orrington Ave",
-        "number": "1703",
-        "city": "Evanston",
-        "state": "IL",
-        "zip": "60201",
-        "details": ""
+        "name": "Bordentown Library",
+        "street": "East Union St.",
+        "number": "18",
+        "city": "Bordentown",
+        "state": "NJ",
+        "zip": "08505",
+        "details": "Program Room"
       },
       "registration": {
-        "required": true,
+        "required": false,
         "full": false,
-        "capacity": "25",
-        "registered": "0"
+        "capacity": "",
+        "registered": ""
       },
       "categories": [
-        "Clubs & Gatherings",
+        "Book Groups",
         "Adults",
         "English"
       ],
-      "book": {
-        "title": "The Rent Collectors"
-      },
-      "state": "IL",
-      "state_full": "Illinois",
-      "city": "Evanston"
+      "book": null,
+      "state": "NJ",
+      "state_full": "New Jersey",
+      "city": "Bordentown"
     },
     {
       "id": "6b342b793c44772f5f59d275",
@@ -40488,7 +40759,7 @@
       "title": "Other Worlds: Online Speculative Fiction Book Club",
       "library": "Tacoma Public Library",
       "library_slug": "tacoma",
-      "description": "TPL'S ONLINE SPECULATIVE FICTION BOOK GROUP! Regularly meets the last Wednesday of each month via Zoom to discuss intriguing, mind-expanding books from multiple genres. Register today and join us online.February 2027 Selection:The Tainted Cup by Robert Jackson BennettThe Tainted Cup Speculative Fiction? What's that? Do you like science fiction? That's speculative fiction. Fantasy? OK, that's speculative fiction too. Horror, magical realism, alternate history, slipstream, steampunk, cyberpunk, dystopias, apocalyptic tales, and stories that are just plain weird? Yep. Those are all eligible for our speculative fiction menu!If reading outside the lines of everyday life interests you, we invite you to join our online community as we explore our reading horizons. Other Worlds might be the change of pace you're looking for.",
+      "description": "TPL'S ONLINE SPECULATIVE FICTION BOOK GROUP! Regularly meets the last Wednesday of each month via Zoom to discuss intriguing, mind-expanding books from multiple genres. Register today and join us online. February 2027 Selection:The Tainted Cup (Ana and Din Mysteries #1) by Robert Jackson Bennett The Tainted Cup Speculative Fiction? What's that? Do you like science fiction? That's speculative fiction. Fantasy? OK, that's speculative fiction too. Horror, magical realism, alternate history, slipstream, steampunk, cyberpunk, dystopias, apocalyptic tales, and stories that are just plain weird? Yep. Those are all eligible for our speculative fiction menu!If reading outside the lines of everyday life interests you, we invite you to join our online community as we explore our reading horizons. Other Worlds might be the change of pace you're looking for.",
       "link": "https://tacoma.bibliocommons.com/events/6ae68bfd198b996a80a99a9e",
       "image": "",
       "start_date": "2027-02-25T02:30:00+00:00",
@@ -40800,6 +41071,42 @@
       "city": "Richmond Hill"
     },
     {
+      "id": "6b36a328bc2a2300335b35d8",
+      "title": "Silent Book Club®",
+      "library": "Burlington County Library System",
+      "library_slug": "bclsnj",
+      "description": "Spend a quiet hour reading with the library staff! There's no required book or membership--simply bring whatever you're currently reading. The first 15 minutes are set aside to settle in and chat about your books before the organizer starts a one-hour timer. When time is up, you're welcome to continue reading or socialize with fellow attendees. This program is presented by library staff.",
+      "link": "https://bclsnj.bibliocommons.com/events/6b36a328bc2a2300335b35d8",
+      "image": "",
+      "start_date": "2027-02-26T20:00:00+00:00",
+      "end_date": "2027-02-26T21:00:00+00:00",
+      "is_virtual": false,
+      "location": {
+        "name": "Bordentown Library",
+        "street": "East Union St.",
+        "number": "18",
+        "city": "Bordentown",
+        "state": "NJ",
+        "zip": "08505",
+        "details": "Program Room"
+      },
+      "registration": {
+        "required": false,
+        "full": false,
+        "capacity": "",
+        "registered": ""
+      },
+      "categories": [
+        "Book Groups",
+        "Adults",
+        "English"
+      ],
+      "book": null,
+      "state": "NJ",
+      "state_full": "New Jersey",
+      "city": "Bordentown"
+    },
+    {
       "id": "6b1824176aa6bd003a337c35",
       "title": "Hooked on Books",
       "library": "Aurora Public Library",
@@ -40908,71 +41215,6 @@
       "state": "ON",
       "state_full": "Ontario",
       "city": "Guelph"
-    },
-    {
-      "id": "6a5fa10d4523092f00318efe",
-      "title": "Mission Impossible Book Club, 1st Monday, Monthly Virtual Group",
-      "library": "Evanston Public Library",
-      "library_slug": "evanstonlibrary",
-      "description": "This group meets monthly on the first Monday of the month from October through May to read and discuss The Books of Jacob by Olga Tokarczuk. Find out more information here: https://epl.org/mission-impossible If registration is full and you wish to join, please contact Heather.",
-      "link": "https://evanstonlibrary.bibliocommons.com/events/6a5fa10d4523092f00318efe",
-      "image": "",
-      "start_date": "2027-03-02T00:30:00+00:00",
-      "end_date": "2027-03-02T01:45:00+00:00",
-      "is_virtual": true,
-      "location": {},
-      "registration": {
-        "required": true,
-        "full": true,
-        "capacity": "17",
-        "registered": "17"
-      },
-      "categories": [
-        "Clubs & Gatherings",
-        "Adults",
-        "English"
-      ],
-      "book": null,
-      "state": "",
-      "state_full": "",
-      "city": ""
-    },
-    {
-      "id": "6b0a58116aa6bd003a30e42a",
-      "title": "Wicked Creatures: Your Romance After Dark Book Club",
-      "library": "Evanston Public Library",
-      "library_slug": "evanstonlibrary",
-      "description": "Love is pure, love is kind…but sometimes it comes with a little blood, chaos, and horns, too! Are you ready to step into the darker, stranger, and more thrilling side of love? From dangerous mafia bosses to morally gray love interests to supernatural monsters and more, we'll explore romance in all its glorious unconventional forms. Expect forbidden desires, questionable decisions, unexpected love stories, and plenty of deliciously swoony discussions along the way. Whether you're drawn to dark and twisted tales of love, fantastical romances, or simply curious about something outside your usual reading list, this is the place for you! After all, love is love, whether they have a criminal empire, a heartbeat, or raging sharp claws! And here are the three chosen titles for February to April:February 1st - King of Envy by Ana HuangMarch 1st - Bull Moon Rising by Ruby DixonApril 5th - Enigma by RuNyxFor our future reads, please feel free to fill out this form: Recommend Romance Books For Our May - August Reads! Registration is required for this event. For those who are 18 and up only.The City of Evanston is committed to promoting a Citywide culture of accessibility and inclusivity. To request an accommodation for a program, service, or activity, please call 847-866-2919, email disabilityservices@cityofevanston.org or CLICK THIS LINK TO THE COE ACCESSIBILITY PAGE to make an ADA service request.",
-      "link": "https://evanstonlibrary.bibliocommons.com/events/6b0a58116aa6bd003a30e42a",
-      "image": "http://evanstonlibrary.bibliocommons.com/events/uploads/images/full/17b412e555d3293ca9085462cc7c7a40/WickedCreaturesBanner.png",
-      "start_date": "2027-03-02T00:30:00+00:00",
-      "end_date": "2027-03-02T01:30:00+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "Robert Crown Branch Library",
-        "street": "Main Street",
-        "number": "1801",
-        "city": "Evanston",
-        "state": "IL",
-        "zip": "60202",
-        "details": "Multipurpose Room"
-      },
-      "registration": {
-        "required": true,
-        "full": false,
-        "capacity": "15",
-        "registered": "0"
-      },
-      "categories": [
-        "Clubs & Gatherings",
-        "Entertainment",
-        "Adults",
-        "English"
-      ],
-      "book": null,
-      "state": "IL",
-      "state_full": "Illinois",
-      "city": "Evanston"
     },
     {
       "id": "6b2d5f74ee7fa0750ba31d6f",
@@ -42234,70 +42476,6 @@
       "city": "Saint Paul"
     },
     {
-      "id": "6a5fa107e9de6536001d4288",
-      "title": "Mission Impossible Book Club, 2nd Monday, Monthly Virtual Group",
-      "library": "Evanston Public Library",
-      "library_slug": "evanstonlibrary",
-      "description": "This group meets virtually on the second Monday of the month from October - May to read and discuss The Books of Jacob by Olga Tokarczuk. Find out more information here: https://epl.org/mission-impossible If registration is full and you wish to join, please contact Heather.",
-      "link": "https://evanstonlibrary.bibliocommons.com/events/6a5fa107e9de6536001d4288",
-      "image": "",
-      "start_date": "2027-03-09T00:30:00+00:00",
-      "end_date": "2027-03-09T01:45:00+00:00",
-      "is_virtual": true,
-      "location": {},
-      "registration": {
-        "required": true,
-        "full": false,
-        "capacity": "16",
-        "registered": "14"
-      },
-      "categories": [
-        "Clubs & Gatherings",
-        "Adults",
-        "English"
-      ],
-      "book": null,
-      "state": "",
-      "state_full": "",
-      "city": ""
-    },
-    {
-      "id": "6a5fa109f4e5db3d00c33b45",
-      "title": "Mission Impossible Book Club, 2nd Monday, Monthly In-Person Group",
-      "library": "Evanston Public Library",
-      "library_slug": "evanstonlibrary",
-      "description": "This group meets in person on the second Monday of the month from October - May to read and discuss The Books of Jacob by Olga Tokarczuk. Find out more information here: https://epl.org/mission-impossible If registration is full and you wish to join, please contact Heather.",
-      "link": "https://evanstonlibrary.bibliocommons.com/events/6a5fa109f4e5db3d00c33b45",
-      "image": "",
-      "start_date": "2027-03-09T00:30:00+00:00",
-      "end_date": "2027-03-09T01:45:00+00:00",
-      "is_virtual": false,
-      "location": {
-        "name": "Main Library",
-        "street": "Orrington Ave",
-        "number": "1703",
-        "city": "Evanston",
-        "state": "IL",
-        "zip": "60201",
-        "details": "Small Meeting Room, First Floor"
-      },
-      "registration": {
-        "required": true,
-        "full": true,
-        "capacity": "16",
-        "registered": "16"
-      },
-      "categories": [
-        "Clubs & Gatherings",
-        "Adults",
-        "English"
-      ],
-      "book": null,
-      "state": "IL",
-      "state_full": "Illinois",
-      "city": "Evanston"
-    },
-    {
       "id": "6b17431446eae020a0a2dae0",
       "title": "Madisonville Book Club",
       "library": "St. Tammany Parish Library",
@@ -43027,34 +43205,6 @@
       "categories": [
         "Books & Movies",
         "Teens",
-        "English"
-      ],
-      "book": null,
-      "state": "",
-      "state_full": "",
-      "city": ""
-    },
-    {
-      "id": "6b0077184ec0691f07af8ab1",
-      "title": "Mission Impossible Book Club, 2nd Wednesday, Meets 3 Times Virtual Group",
-      "library": "Evanston Public Library",
-      "library_slug": "evanstonlibrary",
-      "description": "This group meets three times virtually to read and discuss The Books of Jacob by Olga Tokarczuk. Meeting Dates are December 9, March 10, and June 9. Find out more information here: https://epl.org/mission-impossible If registration is full and you want to join, please contact Heather.",
-      "link": "https://evanstonlibrary.bibliocommons.com/events/6b0077184ec0691f07af8ab1",
-      "image": "",
-      "start_date": "2027-03-11T00:30:00+00:00",
-      "end_date": "2027-03-11T02:00:00+00:00",
-      "is_virtual": true,
-      "location": {},
-      "registration": {
-        "required": true,
-        "full": false,
-        "capacity": "10",
-        "registered": "8"
-      },
-      "categories": [
-        "Clubs & Gatherings",
-        "Adults",
         "English"
       ],
       "book": null,
